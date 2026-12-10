@@ -18,6 +18,14 @@
   ],
   "author": "arifinson",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arifinson/brand-icons.git"
+  },
+  "homepage": "https://github.com/arifinson/brand-icons#readme",
+  "bugs": {
+    "url": "https://github.com/arifinson/brand-icons/issues"
+  },
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",

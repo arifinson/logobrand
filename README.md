@@ -6,9 +6,13 @@ Works in Next.js (App Router and Pages), Vite and any React 18+ project. It uses
 
 ## Install
 
+This package is installed from GitHub (it is not on the npm registry). You need `git` installed.
+
 ```bash
-npm install brand-icons
+npm install github:arifinson/brand-icons#v1.0.0
 ```
+
+Imports stay `from "brand-icons"`.
 
 ## Quick start
 
@@ -32,13 +36,13 @@ The component renders only logos. It has no `title` prop: write your own heading
 ## CLI
 
 ```bash
-npm install brand-icons
+npm install github:arifinson/brand-icons#v1.0.0
 npx brand-icons list              # 50 brands
 npx brand-icons list --100        # 100 brands
 npx brand-icons search react      # every match
 ```
 
-Without installing first, run `npx brand-icons list`.
+Without installing first, run `npx github:arifinson/brand-icons#v1.0.0 list`.
 
 ## Options
 
