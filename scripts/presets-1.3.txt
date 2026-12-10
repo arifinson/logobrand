@@ -1,0 +1,1643 @@
+# key|Display name|Simple Icons slug|domain|group
+# Names come from Simple Icons (simple-icons 16.40). A brand is listed when its source page is on its own site: sources on Wikipedia, Wikimedia Commons, GitHub, logo aggregators and CDNs are left out, and the link is the source site without press/brand/cdn prefixes.
+abb|ABB|abb|global.abb|more
+abdownloadmanager|AB Download Manager|abdownloadmanager|abdownloadmanager.com|more
+abstract|Abstract|abstract|abstract.com|more
+abusech|abuse.ch|abusedotch|abuse.ch|more
+accenture|Accenture|accenture|accenture.com|more
+accusoft|Accusoft|accusoft|accusoft.com|more
+acm|ACM|acm|identitystandards.acm.org|more
+actigraph|ActiGraph|actigraph|theactigraph.com|more
+activision|Activision|activision|activision.com|more
+acura|Acura|acura|acura.com|more
+ada|Ada|ada|ada-lang-io.github.io|more
+adafruit|Adafruit|adafruit|adafruit.com|more
+adblock|AdBlock|adblock|getadblock.com|more
+addyio|addy.io|addydotio|addy.io|more
+adidas|Adidas|adidas|adidas.com|more
+adminer|Adminer|adminer|adminer.org|more
+adroll|Adroll|adroll|adroll.com|more
+adventofcode|Advent Of Code|adventofcode|adventofcode.com|more
+aegisauthenticator|Aegis Authenticator|aegisauthenticator|getaegis.app|more
+aeromexico|Aeroméxico|aeromexico|aeromexico.com|more
+afdian|AFDIAN|afdian|afdian.com|more
+aframe|A-Frame|aframe|aframe.io|more
+afterpay|Afterpay|afterpay|afterpay.com|more
+aib|AIB|aib|aib.ie|more
+airasia|AirAsia|airasia|airasia.com|more
+airbyte|Airbyte|airbyte|airbyte.com|more
+aircanada|Air Canada|aircanada|aircanada.com|more
+airchina|Air China|airchina|airchina.com.cn|more
+airindia|Air India|airindia|airindia.com|more
+airplayaudio|AirPlay Audio|airplayaudio|apple.com|more
+airplayvideo|AirPlay Video|airplayvideo|apple.com|more
+airserbia|Air Serbia|airserbia|airserbia.com|more
+airtransat|Air Transat|airtransat|airtransat.com|more
+akasaair|Akasa Air|akasaair|akasaair.com|more
+akiflow|Akiflow|akiflow|akiflow.com|more
+alamy|Alamy|alamy|alamy.com|more
+albertheijn|Albert Heijn|albertheijn|ah.nl|more
+aldisud|Aldi Süd|aldisud|aldi-sued.de|more
+alfred|Alfred|alfred|alfredapp.com|more
+algorand|Algorand|algorand|algorand.com|more
+alibabacom|Alibaba.com|alibabadotcom|alibabagroup.com|more
+alienware|Alienware|alienware|dell.com|more
+aliexpress|AliExpress|aliexpress|alibabagroup.com|more
+alipay|Alipay|alipay|alipay.com|more
+alist|AList|alist|alistgo.com|more
+alliedmodders|AlliedModders|alliedmodders|forums.alliedmods.net|more
+alltrails|AllTrails|alltrails|alltrails.com|more
+alternativeto|AlternativeTo|alternativeto|alternativeto.net|more
+alwaysdata|Alwaysdata|alwaysdata|alwaysdata.com|more
+ameba|Ameba|ameba|ameblo.jp|more
+americanairlines|American Airlines|americanairlines|news.aa.com|more
+amg|AMG|amg|mercedes-amg.com|more
+amul|Amul|amul|amul.com|more
+ana|ANA|ana|ana.co.jp|more
+analogue|Analogue|analogue|analogue.co|more
+andela|Andela|andela|andela.com|more
+anichart|AniChart|anichart|anichart.net|more
+animalplanet|Animal Planet|animalplanet|animalplanet.com|more
+ankermake|AnkerMake|ankermake|ankermake.com|more
+ansys|Ansys|ansys|ansys.com|more
+antena3|Antena 3|antena3|antena3.com|more
+antv|AntV|antv|antv.vision|more
+anydesk|AnyDesk|anydesk|anydesk.com|more
+apacheant|Apache Ant|apacheant|apache.org|more
+apachearrow|Apache Arrow|apachearrow|arrow.apache.org|more
+apacheavro|Apache Avro|apacheavro|apache.org|more
+apachecloudstack|Apache CloudStack|apachecloudstack|apache.org|more
+apachecordova|Apache Cordova|apachecordova|cordova.apache.org|more
+apachedolphinscheduler|Apache DolphinScheduler|apachedolphinscheduler|apache.org|more
+apachedoris|Apache Doris|apachedoris|apache.org|more
+apachedruid|Apache Druid|apachedruid|apache.org|more
+apacheecharts|Apache ECharts|apacheecharts|apache.org|more
+apachefreemarker|Apache FreeMarker|apachefreemarker|apache.org|more
+apachegroovy|Apache Groovy|apachegroovy|apache.org|more
+apacheguacamole|Apache Guacamole|apacheguacamole|apache.org|more
+apachehbase|Apache HBase|apachehbase|apache.org|more
+apachehive|Apache Hive|apachehive|apache.org|more
+apachejmeter|Apache JMeter|apachejmeter|apache.org|more
+apachekylin|Apache Kylin|apachekylin|apache.org|more
+apachelucene|Apache Lucene|apachelucene|apache.org|more
+apachemaven|Apache Maven|apachemaven|apache.org|more
+apachenifi|Apache NiFi|apachenifi|apache.org|more
+apacheopenoffice|Apache OpenOffice|apacheopenoffice|apache.org|more
+apacheparquet|Apache Parquet|apacheparquet|apache.org|more
+apachepdfbox|Apache PDFBox|apachepdfbox|apache.org|more
+apachepulsar|Apache Pulsar|apachepulsar|apache.org|more
+apacherocketmq|Apache RocketMQ|apacherocketmq|apache.org|more
+apachesolr|Apache Solr|apachesolr|apache.org|more
+apachestorm|Apache Storm|apachestorm|apache.org|more
+apachesuperset|Apache Superset|apachesuperset|apache.org|more
+aparat|Aparat|aparat|aparat.com|more
+apmterminals|APM Terminals|apmterminals|apmterminals.com|more
+appgallery|AppGallery|appgallery|appgallery.huawei.com|more
+appian|Appian|appian|appian.com|more
+appimage|AppImage|appimage|appimage.org|more
+applearcade|Apple Arcade|applearcade|apple.com|more
+applemusic|Apple Music|applemusic|apple.com|more
+applenews|Apple News|applenews|apple.com|more
+applepay|Apple Pay|applepay|apple.com|more
+applepodcasts|Apple Podcasts|applepodcasts|apple.com|more
+appsmith|Appsmith|appsmith|appsmith.com|more
+appveyor|AppVeyor|appveyor|appveyor.com|more
+aqua|Aqua|aqua|aquasec.com|more
+arc|Arc|arc|arc.net|more
+arcgis|ArcGIS|arcgis|esri.com|more
+archicad|Archicad|archicad|graphisoft.com|more
+archiveofourown|Archive of Our Own|archiveofourown|archiveofourown.org|more
+arkecosystem|ARK Ecosystem|arkecosystem|ark.io|more
+arlo|Arlo|arlo|arlo.com|more
+armkeil|Arm Keil|armkeil|keil.arm.com|more
+arstechnica|Ars Technica|arstechnica|arstechnica.com|more
+artixlinux|Artix Linux|artixlinux|gitea.artixlinux.org|more
+arxiv|arXiv|arxiv|arxiv.org|more
+asda|ASDA|asda|asda.com|more
+assemblyscript|AssemblyScript|assemblyscript|assemblyscript.org|more
+astonmartin|Aston Martin|astonmartin|astonmartin.com|more
+astra|Astra|astra|wpastra.com|more
+astral|Astral|astral|brandpad.io|more
+atandt|AT&T|atandt|att.com|more
+atari|Atari|atari|atarivcs.com|more
+auchan|Auchan|auchan|auchan.fr|more
+audiomack|Audiomack|audiomack|styleguide.audiomack.com|more
+aurelia|Aurelia|aurelia|aurelia.io|more
+autocad|AutoCAD|autocad|autodesk.com|more
+autodesk|Autodesk|autodesk|autodesk.com|more
+autodeskmaya|Autodesk Maya|autodeskmaya|area.autodesk.com|more
+autodeskrevit|Autodesk Revit|autodeskrevit|autodesk.com|more
+autoit|AutoIt|autoit|autoitscript.com|more
+automattic|Automattic|automattic|automattic.com|more
+autozone|AutoZone|autozone|autozone.com|more
+avast|Avast|avast|avast.com|more
+avianca|avianca|avianca|avianca.com|more
+avm|AVM|avm|fritz.com|more
+awesomewm|awesomeWM|awesomewm|awesomewm.org|more
+awwwards|Awwwards|awwwards|awwwards.com|more
+b4x|B4X|b4x|b4x.com|more
+babelio|Babelio|babelio|babelio.com|more
+backbone|Backbone|backbone|backbone.com|more
+badoo|Badoo|badoo|badoo.com|more
+bakalari|Bakaláři|bakalari|konference.bakalari.cz|more
+bambulab|Bambu Lab|bambulab|bambulab.com|more
+bandlab|BandLab|bandlab|bandlab.com|more
+bandrautomation|B&R Automation|bandrautomation|br-automation.com|more
+bandsintown|Bandsintown|bandsintown|company.bandsintown.com|more
+barclays|Barclays|barclays|home.barclays|more
+baremetrics|Baremetrics|baremetrics|baremetrics.com|more
+barmenia|Barmenia|barmenia|barmenia.de|more
+baseui|Base UI|baseui|base-ui.com|more
+basicattentiontoken|Basic Attention Token|basicattentiontoken|brave.com|more
+bata|Bata|bata|bata.com|more
+battlenet|Battle.net|battledotnet|battle.net|more
+beatport|Beatport|beatport|beatport.com|more
+beats|Beats|beats|elastic.co|more
+beatsbydre|Beats by Dre|beatsbydre|beatsbydre.com|more
+beekeeperstudio|Beekeeper Studio|beekeeperstudio|beekeeperstudio.io|more
+bem|BEM|bem|bem.info|more
+bento|Bento|bento|bento.me|more
+bentobox|BentoBox|bentobox|getbento.com|more
+betfair|Betfair|betfair|betfair.com|more
+betterstack|Better Stack|betterstack|betterstack.com|more
+bigcartel|Big Cartel|bigcartel|bigcartel.com|more
+bigcommerce|BigCommerce|bigcommerce|bigcommerce.co.uk|more
+billboard|Billboard|billboard|billboard.com|more
+biolink|Bio Link|biolink|bio.link|more
+bisecthosting|BisectHosting|bisecthosting|bisecthosting.com|more
+bitcoincash|Bitcoin Cash|bitcoincash|bitcoincash.org|more
+bitcoinsv|Bitcoin SV|bitcoinsv|bitcoinsv.com|more
+bitly|Bitly|bitly|bitly.com|more
+bitsy|Bitsy|bitsy|bitsy.org|more
+bittorrent|BitTorrent|bittorrent|bittorrent.com|more
+bitwig|Bitwig|bitwig|bitwig.com|more
+black|Black|black|black.readthedocs.io|more
+blackmagicdesign|Blackmagic Design|blackmagicdesign|blackmagicdesign.com|more
+blazemeter|Blazemeter|blazemeter|blazemeter.com|more
+blockbench|Blockbench|blockbench|blockbench.net|more
+blockchaincom|Blockchain.com|blockchaindotcom|blockchain.com|more
+bloglovin|Bloglovin|bloglovin|bloglovin.com|more
+blueprint|Blueprint|blueprint|blueprintjs.com|more
+bluesound|Bluesound|bluesound|bluesound.com|more
+bmcsoftware|BMC Software|bmcsoftware|bmc.com|more
+bnbchain|BNB Chain|bnbchain|bnbchain.org|more
+boat|boAt|boat|boat-lifestyle.com|more
+boehringeringelheim|Boehringer Ingelheim|boehringeringelheim|boehringer-ingelheim.com|more
+bohemiainteractive|Bohemia Interactive|bohemiainteractive|bohemia.net|more
+bombardier|Bombardier|bombardier|bombardier.com|more
+bookbub|BookBub|bookbub|insights.bookbub.com|more
+bookingcom|Booking.com|bookingdotcom|bookingholdings.com|more
+bookmeter|Bookmeter|bookmeter|bookmeter.com|more
+bookstack|BookStack|bookstack|bookstackapp.com|more
+boost|Boost|boost|boostmobile.com|more
+boosty|Boosty|boosty|boosty.to|more
+boots|Boots|boots|boots-uk.com|more
+borgbackup|BorgBackup|borgbackup|borgbackup.org|more
+bose|Bose|bose|bose.com|more
+botblecms|Botble CMS|botblecms|botble.com|more
+boulanger|boulanger|boulanger|boulanger.com|more
+box|Box|box|box.com|more
+boxysvg|Boxy SVG|boxysvg|boxy-svg.com|more
+brenntag|Brenntag|brenntag|brenntag.com|more
+brex|Brex|brex|brex.com|more
+bricks|Bricks|bricks|bricksbuilder.io|more
+broadcom|Broadcom|broadcom|broadcom.com|more
+bsd|BSD|bsd|freebsdfoundation.org|more
+bt|BT|bt|bt.com|more
+buffer|Buffer|buffer|buffer.com|more
+bugatti|Bugatti|bugatti|bugatti.com|more
+buhl|Buhl|buhl|buhl.de|more
+buildkite|Buildkite|buildkite|buildkite.com|more
+bukalapak|Bukalapak|bukalapak|bukalapak.com|more
+bungie|Bungie|bungie|bungie.net|more
+burgerking|Burger King|burgerking|bk.com|more
+burpsuite|Burp Suite|burpsuite|portswigger.net|more
+burton|Burton|burton|burton.com|more
+buzzfeed|BuzzFeed|buzzfeed|buzzfeed.com|more
+bvg|BVG|bvg|bvg.de|more
+bytedance|ByteDance|bytedance|bytedance.com|more
+cachet|Cachet|cachet|cachethq.io|more
+cadillac|Cadillac|cadillac|cadillac.com|more
+cakephp|CakePHP|cakephp|cakephp.org|more
+calcom|Cal.com|caldotcom|cal.com|more
+camunda|Camunda|camunda|camunda.com|more
+canonical|Canonical|canonical|ubuntu.com|more
+canvas|Canvas|canvas|instructure.com|more
+cardano|Cardano|cardano|cardano.org|more
+carrd|Carrd|carrd|carrd.co|more
+carto|Carto|carto|carto.com|more
+cashapp|Cash App|cashapp|cash.app|more
+castbox|Castbox|castbox|castbox.fm|more
+castro|Castro|castro|supertop.co|more
+cbc|CBC|cbc|cbc.ca|more
+cbs|CBS|cbs|cbs.com|more
+ccc|CCC|ccc|cqc.com.cn|more
+cdprojekt|CD Projekt|cdprojekt|cdprojekt.com|more
+ce|CE|ce|single-market-economy.ec.europa.eu|more
+celestron|Celestron|celestron|celestron.com|more
+cesium|Cesium|cesium|cesium.com|more
+chainguard|Chainguard|chainguard|chainguard.dev|more
+chainlink|Chainlink|chainlink|chain.link|more
+channel4|Channel 4|channel4|mediaassets.channel4.com|more
+charles|Charles|charles|charlesproxy.com|more
+chartmogul|ChartMogul|chartmogul|chartmogul.com|more
+chatwoot|Chatwoot|chatwoot|chatwoot.com|more
+checkmarx|Checkmarx|checkmarx|checkmarx.com|more
+checkmk|Checkmk|checkmk|checkmk.com|more
+chef|Chef|chef|chef.io|more
+chemex|Chemex|chemex|vtlogo.com|more
+chesscom|Chess.com|chessdotcom|chess.com|more
+chianetwork|Chia Network|chianetwork|chia.net|more
+chinaeasternairlines|China Eastern Airlines|chinaeasternairlines|ceair.com|more
+chinasouthernairlines|China Southern Airlines|chinasouthernairlines|csair.com|more
+chocolatey|Chocolatey|chocolatey|chocolatey.org|more
+chromewebstore|Chrome Web Store|chromewebstore|chromewebstore.google.com|more
+chrysler|Chrysler|chrysler|stellantis.com|more
+chupachups|Chupa Chups|chupachups|chupachups.co.uk|more
+cinema4d|Cinema 4D|cinema4d|maxon.net|more
+cinnamon|Cinnamon|cinnamon|projects.linuxmint.com|more
+cinny|Cinny|cinny|cinny.in|more
+circuitverse|CircuitVerse|circuitverse|circuitverse.org|more
+cirrusci|Cirrus CI|cirrusci|cirrus-ci.org|more
+citrix|Citrix|citrix|citrix.com|more
+citroen|Citroën|citroen|stellantis.com|more
+civicrm|CiviCRM|civicrm|civicrm.org|more
+clarifai|Clarifai|clarifai|clarifai.com|more
+clarivate|Clarivate|clarivate|clarivate.com|more
+clevercloud|Clever Cloud|clevercloud|clever-cloud.com|more
+clion|CLion|clion|jetbrains.com|more
+cloud66|Cloud 66|cloud66|cloud66.com|more
+cloudbees|CloudBees|cloudbees|cloudbees.com|more
+cloudera|Cloudera|cloudera|cloudera.com|more
+cloudfoundry|Cloud Foundry|cloudfoundry|cloudfoundry.org|more
+cloudnativebuild|Cloud Native Build|cloudnativebuild|cnb.cool|more
+cloudsmith|Cloudsmith|cloudsmith|cloudsmith.com|more
+cloudways|Cloudways|cloudways|cloudways.com|more
+clubhouse|Clubhouse|clubhouse|clubhouse.com|more
+cmake|CMake|cmake|kitware.com|more
+cnet|CNET|cnet|cnet.com|more
+cnn|CNN|cnn|edition.cnn.com|more
+cocos|Cocos|cocos|cocos.com|more
+coda|Coda|coda|coda.io|more
+codeberg|Codeberg|codeberg|codeberg.org|more
+codeblocks|Code::Blocks|codeblocks|wiki.codeblocks.org|more
+codechef|CodeChef|codechef|codechef.com|more
+codeclimate|Code Climate|codeclimate|codeclimate.com|more
+codeforces|Codeforces|codeforces|codeforces.com|more
+codefresh|Codefresh|codefresh|codefresh.io|more
+codemagic|Codemagic|codemagic|codemagic.io|more
+codenewbie|CodeNewbie|codenewbie|codenewbie.org|more
+codeproject|CodeProject|codeproject|codeproject.com|more
+coderabbit|CodeRabbit|coderabbit|coderabbit.ai|more
+codersrank|CodersRank|codersrank|codersrank.io|more
+codesignal|CodeSignal|codesignal|codesignal.com|more
+codestream|CodeStream|codestream|codestream.com|more
+codingninjas|Coding Ninjas|codingninjas|codingninjas.com|more
+codio|Codio|codio|codio.com|more
+coggle|Coggle|coggle|coggle.it|more
+coinmarketcap|CoinMarketCap|coinmarketcap|coinmarketcap.com|more
+comicfury|ComicFury|comicfury|comicfury.com|more
+commodore|Commodore|commodore|commodore.inc|more
+composer|Composer|composer|getcomposer.org|more
+comptia|CompTIA|comptia|comptia.org|more
+conan|Conan|conan|conan.io|more
+concourse|Concourse|concourse|concourse-ci.org|more
+conekta|Conekta|conekta|conekta.com|more
+construct3|Construct 3|construct3|construct.net|more
+consul|Consul|consul|hashicorp.com|more
+contao|Contao|contao|contao.org|more
+continente|Continente|continente|continente.pt|more
+conventionalcommits|Conventional Commits|conventionalcommits|conventionalcommits.org|more
+convertio|Convertio|convertio|convertio.co|more
+convex|Convex|convex|convex.dev|more
+coop|Co-op|coop|co-operative.coop|more
+copaairlines|Copa Airlines|copaairlines|copaair.com|more
+coppel|Coppel|coppel|coppel.com|more
+coreboot|Coreboot|coreboot|coreboot.org|more
+coreldraw|CorelDRAW|coreldraw|coreldraw.com|more
+coronaengine|Corona Engine|coronaengine|coronalabs.com|more
+coronarenderer|Corona Renderer|coronarenderer|corona-renderer.com|more
+countingworkspro|CountingWorks PRO|countingworkspro|countingworks.com|more
+coursera|Coursera|coursera|coursera.org|more
+coveralls|Coveralls|coveralls|coveralls.io|more
+cplusplusbuilder|C++ Builder|cplusplusbuilder|embarcadero.com|more
+craftsman|Craftsman|craftsman|craftsman.com|more
+crayon|Crayon|crayon|crayon.com|more
+creativecommons|Creative Commons|creativecommons|creativecommons.org|more
+creativetechnology|Creative Technology|creativetechnology|creative.com|more
+credly|Credly|credly|credly.com|more
+crewunited|Crew United|crewunited|crew-united.com|more
+criticalrole|Critical Role|criticalrole|critrole.com|more
+crowdin|Crowdin|crowdin|crowdin.com|more
+crowdsource|Crowdsource|crowdsource|crowdsource.google.com|more
+crunchyroll|Crunchyroll|crunchyroll|crunchyroll.com|more
+cryptpad|CryptPad|cryptpad|cryptpad.org|more
+crystal|Crystal|crystal|crystal-lang.org|more
+csdn|CSDN|csdn|csdn.net|more
+csswizardry|CSS Wizardry|csswizardry|csswizardry.com|more
+cucumber|Cucumber|cucumber|cucumber.io|more
+curl|curl|curl|curl.haxx.se|more
+curseforge|CurseForge|curseforge|curseforge.com|more
+customink|Custom Ink|customink|customink.com|more
+cycling74|Cycling '74|cycling74|cycling74.com|more
+daf|DAF|daf|daf.com|more
+dailymotion|Dailymotion|dailymotion|careers.dailymotion.com|more
+darty|Darty|darty|darty.com|more
+dash0|Dash0|dash0|dash0.com|more
+dassaultsystemes|Dassault Systèmes|dassaultsystemes|3ds.com|more
+dataai|data.ai|datadotai|data.ai|more
+dataiku|Dataiku|dataiku|dataiku.com|more
+datefns|date-fns|datefns|date-fns.org|more
+datocms|DatoCMS|datocms|datocms.com|more
+dazhongdianping|Dazhong Dianping|dazhongdianping|meituan.com|more
+dazn|DAZN|dazn|dazn.com|more
+dbeaver|DBeaver|dbeaver|dbeaver.com|more
+dcentertainment|DC Entertainment|dcentertainment|readdc.com|more
+debridlink|Debrid-Link|debridlink|debrid-link.com|more
+deepcool|DeepCool|deepcool|deepcool.com|more
+deepl|DeepL|deepl|deepl.com|more
+deepnote|Deepnote|deepnote|deepnote.com|more
+deezer|Deezer|deezer|deezerbrand.com|more
+deliveroo|Deliveroo|deliveroo|deliveroo.com|more
+delphi|Delphi|delphi|embarcadero.com|more
+delta|Delta|delta|news.delta.com|more
+denodeploy|Deno Deploy|denodeploy|deno.com|more
+denon|Denon|denon|denon.com|more
+derspiegel|Der Spiegel|derspiegel|spiegel.de|more
+deutschebahn|Deutsche Bahn|deutschebahn|bahn.de|more
+deutschebank|Deutsche Bank|deutschebank|db.com|more
+deutschepost|Deutsche Post|deutschepost|deutschepost.de|more
+deutschetelekom|Deutsche Telekom|deutschetelekom|tmap.t-mobile.com|more
+deutschewelle|Deutsche Welle|deutschewelle|dw.com|more
+devexpress|DevExpress|devexpress|devexpress.com|more
+devrant|devRant|devrant|devrant.com|more
+devuan|Devuan|devuan|git.devuan.org|more
+dgraph|Dgraph|dgraph|dgraph.io|more
+dhl|DHL|dhl|dpdhl-brands.com|more
+dialogflow|Dialogflow|dialogflow|dialogflow.cloud.google.com|more
+diaspora|Diaspora|diaspora|wiki.diasporafoundation.org|more
+digg|Digg|digg|digg.com|more
+digikeyelectronics|Digi-Key Electronics|digikeyelectronics|digikey.com|more
+dinersclub|Diners Club|dinersclub|dinersclub.com|more
+discogs|Discogs|discogs|discogs.com|more
+discover|Discover|discover|discovernetwork.com|more
+disqus|Disqus|disqus|disqus.com|more
+disroot|Disroot|disroot|disroot.org|more
+dji|DJI|dji|dji.com|more
+dm|dm|dm|dm.de|more
+dmm|DMM|dmm|dmm-corp.com|more
+doctrine|Doctrine|doctrine|doctrine-project.org|more
+dodopayments|Dodo Payments|dodopayments|dodopayments.com|more
+dogecoin|Dogecoin|dogecoin|cryptologos.cc|more
+doi|DOI|doi|doi.org|more
+doordash|DoorDash|doordash|doordash.com|more
+douban|Douban|douban|douban.com|more
+doubanread|Douban Read|doubanread|read.douban.com|more
+downdetector|Downdetector|downdetector|downdetector.com|more
+dpd|DPD|dpd|dpd.com|more
+draugiemlv|Draugiem.lv|draugiemdotlv|frype.com|more
+dreamstime|Dreamstime|dreamstime|dreamstime.com|more
+drooble|Drooble|drooble|drooble.com|more
+dsautomobiles|DS Automobiles|dsautomobiles|stellantis.com|more
+dts|DTS|dts|xperi.com|more
+ducati|Ducati|ducati|brandlogos.net|more
+dungeonsanddragons|Dungeons & Dragons|dungeonsanddragons|dnd.wizards.com|more
+dunked|Dunked|dunked|dunked.com|more
+duolingo|Duolingo|duolingo|duolingo.com|more
+duplicati|Duplicati|duplicati|duplicati.com|more
+dvc|DVC|dvc|iterative.ai|more
+dwavesystems|D-Wave Systems|dwavesystems|dwavesys.com|more
+dwm|dwm|dwm|dwm.suckless.org|more
+e|/e/|e|doc.e.foundation|more
+ea|EA|ea|ea.com|more
+easyeda|EasyEDA|easyeda|easyeda.com|more
+easyjet|easyJet|easyjet|easyjet.com|more
+ebox|EBOX|ebox|ebox.ca|more
+eclipseadoptium|Eclipse Adoptium|eclipseadoptium|eclipse.org|more
+eclipseche|Eclipse Che|eclipseche|eclipse.org|more
+ecovacs|Ecovacs|ecovacs|ecovacs.com|more
+edeka|EDEKA|edeka|edeka.de|more
+editorconfig|EditorConfig|editorconfig|editorconfig.org|more
+edotleclerc|E.Leclerc|edotleclerc|e.leclerc|more
+edx|edX|edx|edx.org|more
+effect|Effect|effect|effect.website|more
+egghead|egghead|egghead|egghead.io|more
+eight|Eight|eight|8card.net|more
+eightsleep|Eight Sleep|eightsleep|eightsleep.com|more
+elasticcloud|Elastic Cloud|elasticcloud|elastic.co|more
+elasticstack|Elastic Stack|elasticstack|elastic.co|more
+elavon|Elavon|elavon|elavon.com|more
+electronbuilder|electron-builder|electronbuilder|electron.build|more
+elementary|elementary|elementary|elementary.io|more
+elementor|Elementor|elementor|elementor.com|more
+elsevier|Elsevier|elsevier|elsevier.com|more
+embark|Embark|embark|embark-studios.com|more
+emby|Emby|emby|emby.media|more
+emirates|Emirates|emirates|emirates.com|more
+enpass|Enpass|enpass|enpass.io|more
+ens|ENS|ens|ens.domains|more
+enterprisedb|EnterpriseDB|enterprisedb|enterprisedb.com|more
+envato|Envato|envato|envato.com|more
+epel|EPEL|epel|fedoraproject.org|more
+equinixmetal|Equinix Metal|equinixmetal|metal.equinix.com|more
+eraser|Eraser|eraser|eraser.io|more
+ericsson|Ericsson|ericsson|ericsson.com|more
+eslgaming|ESLGaming|eslgaming|eslgaming.com|more
+esotericsoftware|Esoteric Software|esotericsoftware|esotericsoftware.com|more
+esri|ESRI|esri|esri.com|more
+ethiopianairlines|Ethiopian Airlines|ethiopianairlines|ethiopianairlines.com|more
+etihadairways|Etihad Airways|etihadairways|etihad.com|more
+etsy|Etsy|etsy|etsy.com|more
+europeanunion|European Union|europeanunion|europa.eu|more
+excalidraw|Excalidraw|excalidraw|excalidraw.com|more
+exordo|Exordo|exordo|exordo.com|more
+expensify|Expensify|expensify|use.expensify.com|more
+expertsexchange|Experts Exchange|expertsexchange|experts-exchange.com|more
+expressvpn|ExpressVPN|expressvpn|expressvpn.com|more
+eyeem|EyeEm|eyeem|eyeem.com|more
+f1|F1|f1|formula1.com|more
+facebook|Facebook|facebook|meta.com|more
+facebooklive|Facebook Live|facebooklive|facebookbrand.com|more
+faceit|FACEIT|faceit|faceit.com|more
+fairphone|Fairphone|fairphone|fairphone.com|more
+falco|Falco|falco|falco.org|more
+falcon|Falcon|falcon|falconframework.org|more
+fandango|Fandango|fandango|fandango.com|more
+fandom|Fandom|fandom|fandomdesignsystem.com|more
+fanfou|Fanfou|fanfou|fanfou.com|more
+farcaster|Farcaster|farcaster|farcaster.xyz|more
+fareharbor|FareHarbor|fareharbor|fareharbor.com|more
+fauna|Fauna|fauna|fauna.com|more
+favro|Favro|favro|favro.com|more
+fawry|Fawry|fawry|fawry.com|more
+fdroid|F-Droid|fdroid|f-droid.org|more
+fedex|FedEx|fedex|fedex.com|more
+ferrari|Ferrari|ferrari|ferrari.com|more
+ferrarinv|Ferrari N.V.|ferrarinv|ferrari.com|more
+fiat|Fiat|fiat|fcaci.com|more
+fidoalliance|Fido Alliance|fidoalliance|fidoalliance.org|more
+fig|Fig|fig|fig.io|more
+filament|Filament|filament|filamentphp.com|more
+fileio|File.io|filedotio|file.io|more
+fillout|Fillout|fillout|fillout.com|more
+fineco|Fineco|fineco|finecobank.com|more
+fing|Fing|fing|fing.com|more
+firefish|Firefish|firefish|joinfirefish.org|more
+first|FIRST|first|firstinspires.org|more
+fishaudio|Fish Audio|fishaudio|fish.audio|more
+fitbit|Fitbit|fitbit|fitbit.com|more
+fivem|FiveM|fivem|fivem.net|more
+fizz|Fizz|fizz|fizz.ca|more
+flashforge|Flashforge|flashforge|flashforge.com|more
+flatpak|Flatpak|flatpak|flatpak.org|more
+flickr|Flickr|flickr|flickr.com|more
+flipboard|Flipboard|flipboard|flipboard.com|more
+flood|Flood|flood|flood.io|more
+flower|Flower|flower|flower.ai|more
+fluentd|Fluentd|fluentd|fluentd.org|more
+fluxer|Fluxer|fluxer|fluxer.app|more
+fmod|FMOD|fmod|fmod.com|more
+fnac|Fnac|fnac|fnac.com|more
+folium|Folium|folium|python-visualization.github.io|more
+folo|Folo|folo|app.follow.is|more
+fontbase|FontBase|fontbase|fontba.se|more
+fontforge|FontForge|fontforge|fontforge.org|more
+foobar2000|foobar2000|foobar2000|hydrogenaud.io|more
+foodpanda|foodpanda|foodpanda|foodpanda.com|more
+formbricks|Formbricks|formbricks|formbricks.com|more
+formik|Formik|formik|formik.org|more
+formstack|Formstack|formstack|formstack.com|more
+fortnite|Fortnite|fortnite|fortnite.com|more
+fossa|Fossa|fossa|fossa.com|more
+foursquare|Foursquare|foursquare|foursquare.com|more
+fox|FOX|fox|fox.com|more
+fozzy|Fozzy|fozzy|fozzy.com|more
+framework|Framework|framework|frame.work|more
+franprix|Franprix|franprix|franprix.fr|more
+fraunhofergesellschaft|Fraunhofer-Gesellschaft|fraunhofergesellschaft|fraunhofer.de|more
+freecodecamp|freeCodeCamp|freecodecamp|design-style-guide.freecodecamp.org|more
+freelancer|Freelancer|freelancer|freelancer.com|more
+freenet|freenet|freenet|freenet.ag|more
+freshrss|FreshRSS|freshrss|freshrss.org|more
+fritz|FRITZ!|fritz|fritz.com|more
+fsharp|F#|fsharp|foundation.fsharp.org|more
+fueler|Fueler|fueler|fueler.io|more
+fugacloud|Fuga Cloud|fugacloud|fuga.cloud|more
+fujifilm|Fujifilm|fujifilm|fujifilm.com|more
+furaffinity|Fur Affinity|furaffinity|furaffinity.net|more
+furrynetwork|Furry Network|furrynetwork|furrynetwork.com|more
+futurelearn|FutureLearn|futurelearn|futurelearn.com|more
+fyle|Fyle|fyle|fylehq.com|more
+g2|G2|g2|g2.com|more
+g2g|G2G|g2g|hydron.holdings|more
+galaxus|Galaxus|galaxus|galaxus.de|more
+gamebanana|GameBanana|gamebanana|gamebanana.com|more
+gamejolt|Game Jolt|gamejolt|gamejolt.com|more
+gamemaker|Gamemaker|gamemaker|gamemaker.io|more
+gamescience|Game Science|gamescience|gamesci.cn|more
+gandi|Gandi|gandi|news.gandi.net|more
+gatling|Gatling|gatling|gatling.io|more
+gcore|Gcore|gcore|gcore.com|more
+gdal|GDAL|gdal|osgeo.org|more
+generalelectric|General Electric|generalelectric|ge.com|more
+generalmotors|General Motors|generalmotors|gm.com|more
+genius|Genius|genius|genius.com|more
+gentoo|Gentoo|gentoo|wiki.gentoo.org|more
+geopandas|GeoPandas|geopandas|geopandas.org|more
+gerrit|Gerrit|gerrit|gerrit-review.googlesource.com|more
+ghostery|Ghostery|ghostery|ghostery.com|more
+gitbook|GitBook|gitbook|gitbook.com|more
+gitconnected|Gitconnected|gitconnected|gitconnected.com|more
+gitee|Gitee|gitee|gitee.com|more
+gitkraken|GitKraken|gitkraken|gitkraken.com|more
+gitpod|Gitpod|gitpod|gitpod.io|more
+glassdoor|Glassdoor|glassdoor|glassdoor.com|more
+glinet|GL.iNet|gldotinet|gl-inet.com|more
+gleam|Gleam|gleam|gleam.run|more
+glitch|Glitch|glitch|glitch.com|more
+globus|Globus|globus|globus.de|more
+glovo|Glovo|glovo|glovoapp.com|more
+gltf|glTF|gltf|khronos.org|more
+gmx|GMX|gmx|united-internet.de|more
+gnometerminal|GNOME Terminal|gnometerminal|gitlab.gnome.org|more
+gnu|GNU|gnu|gnu.org|more
+gnuemacs|GNU Emacs|gnuemacs|git.savannah.gnu.org|more
+gnuicecat|GNU IceCat|gnuicecat|git.savannah.gnu.org|more
+gnuprivacyguard|GNU Privacy Guard|gnuprivacyguard|git.gnupg.org|more
+gnusocial|GNU social|gnusocial|gnu.org|more
+gocd|GoCD|gocd|gocd.org|more
+gogcom|GOG.com|gogdotcom|cdprojekt.com|more
+gojek|Gojek|gojek|gojek.com|more
+goldmansachs|Goldman Sachs|goldmansachs|gs.com|more
+googleads|Google Ads|googleads|ads.google.com|more
+googleadsense|Google AdSense|googleadsense|google.com|more
+googleassistant|Google Assistant|googleassistant|assistant.google.com|more
+googlebigtable|Google Bigtable|googlebigtable|cloud.google.com|more
+googlecampaignmanager360|Google Campaign Manager 360|googlecampaignmanager360|google.com|more
+googlecardboard|Google Cardboard|googlecardboard|arvr.google.com|more
+googlechat|Google Chat|googlechat|google.com|more
+googlechrome|Google Chrome|googlechrome|google.com|more
+googlechronicle|Google Chronicle|googlechronicle|chronicle.security|more
+googleclassroom|Google Classroom|googleclassroom|classroom.google.com|more
+googlecloudcomposer|Google Cloud Composer|googlecloudcomposer|cloud.google.com|more
+googlecloudspanner|Google Cloud Spanner|googlecloudspanner|cloud.google.com|more
+googlecloudstorage|Google Cloud Storage|googlecloudstorage|cloud.google.com|more
+googlecolab|Google Colab|googlecolab|colab.research.google.com|more
+googlecontaineroptimizedos|Google Container Optimized OS|googlecontaineroptimizedos|cloud.google.com|more
+googledataflow|Google Dataflow|googledataflow|cloud.google.com|more
+googledataproc|Google Dataproc|googledataproc|cloud.google.com|more
+googledisplayandvideo360|Google Display & Video 360|googledisplayandvideo360|marketingplatform.google.com|more
+googleearth|Google Earth|googleearth|earth.google.com|more
+googleforms|Google Forms|googleforms|about.google|more
+googlehome|Google Home|googlehome|home.google.com|more
+googlejules|Google Jules|googlejules|jules.google|more
+googlekeep|Google Keep|googlekeep|about.google|more
+googlelens|Google Lens|googlelens|google.com|more
+googlemarketingplatform|Google Marketing Platform|googlemarketingplatform|about.google|more
+googlemessages|Google Messages|googlemessages|messages.google.com|more
+googlenearby|Google Nearby|googlenearby|google.com|more
+googlepay|Google Pay|googlepay|pay.google.com|more
+googlepubsub|Google Pub/Sub|googlepubsub|cloud.google.com|more
+googlesearchconsole|Google Search Console|googlesearchconsole|search.google.com|more
+googleslides|Google Slides|googleslides|slides.google.com|more
+googlestreetview|Google Street View|googlestreetview|google.com|more
+googletasks|Google Tasks|googletasks|assistant.google.com|more
+gotomeeting|GoToMeeting|gotomeeting|gotomeeting.com|more
+gplv3|GPLv3|gplv3|gnu.org|more
+gradio|Gradio|gradio|gradio.app|more
+grammarly|Grammarly|grammarly|grammarly.com|more
+grandfrais|Grand Frais|grandfrais|grandfrais.com|more
+grav|Grav|grav|getgrav.org|more
+gravatar|Gravatar|gravatar|automattic.com|more
+graylog|Graylog|graylog|graylog.org|more
+greatlearning|Great Learning|greatlearning|mygreatlearning.com|more
+greenhouse|Greenhouse|greenhouse|greenhouse.io|more
+gridsome|Gridsome|gridsome|gridsome.org|more
+groupme|GroupMe|groupme|groupme.com|more
+gsap|GSAP|gsap|gsap.com|more
+gsk|GSK|gsk|gskbrandhub.com|more
+gsma|GSMA|gsma|gsma.com|more
+gstreamer|GStreamer|gstreamer|gstreamer.freedesktop.org|more
+guilded|Guilded|guilded|guilded.gg|more
+gumtree|Gumtree|gumtree|gumtree.com|more
+gurobi|Gurobi|gurobi|gurobi.com|more
+habr|Habr|habr|kiosk.habr.com|more
+hackaday|Hackaday|hackaday|hackaday.com|more
+hackerearth|HackerEarth|hackerearth|hackerearth.com|more
+hackernoon|Hacker Noon|hackernoon|sponsor.hackernoon.com|more
+hackerrank|HackerRank|hackerrank|hackerrank.com|more
+hackmd|HackMD|hackmd|hackmd.io|more
+hackster|Hackster|hackster|hackster.io|more
+hal|HAL|hal|ccsd.cnrs.fr|more
+handm|H&M|handm|www2.hm.com|more
+handshake|Handshake|handshake|joinhandshake.com|more
+happycow|HappyCow|happycow|happycow.net|more
+hashcat|Hashcat|hashcat|hashcat.net|more
+hashicorp|HashiCorp|hashicorp|hashicorp.com|more
+hatenabookmark|Hatena Bookmark|hatenabookmark|hatenacorp.jp|more
+haxe|Haxe|haxe|haxe.org|more
+hbo|HBO|hbo|hbo.com|more
+hdfcbank|HDFC Bank|hdfcbank|hdfcsales.com|more
+headlessui|Headless UI|headlessui|headlessui.dev|more
+headphonezone|Headphone Zone|headphonezone|headphonezone.in|more
+hearth|Hearth|hearth|gethearth.com|more
+hearthisat|hearthis.at|hearthisdotat|hearthis.at|more
+hedera|Hedera|hedera|hedera.com|more
+hellofresh|HelloFresh|hellofresh|hellofreshgroup.com|more
+hellyhansen|Helly Hansen|hellyhansen|hellyhansen.com|more
+hepsiemlak|Hepsiemlak|hepsiemlak|hepsiemlak.com|more
+hermes|Hermes|hermes|myhermes.de|more
+heroui|HeroUI|heroui|heroui.com|more
+hevy|Hevy|hevy|hevyapp.com|more
+hexlet|Hexlet|hexlet|hexlet.io|more
+hey|HEY|hey|hey.com|more
+hibernate|Hibernate|hibernate|hibernate.org|more
+hilton|Hilton|hilton|hilton.com|more
+hiltonhotelsandresorts|Hilton Hotels & Resorts|hiltonhotelsandresorts|hilton.com|more
+hive|Hive|hive|hivehome.com|more
+hivemq|HiveMQ|hivemq|hivemq.com|more
+homeassistantcommunitystore|Home Assistant Community Store|homeassistantcommunitystore|hacs.xyz|more
+homify|homify|homify|homify.com|more
+honey|Honey|honey|joinhoney.com|more
+honeybadger|Honeybadger|honeybadger|honeybadger.io|more
+honor|Honor|honor|hihonor.com|more
+hootsuite|Hootsuite|hootsuite|hootsuite.widencollective.com|more
+hoppscotch|Hoppscotch|hoppscotch|hoppscotch.com|more
+hotelscom|Hotels.com|hotelsdotcom|hotels.com|more
+hotwire|Hotwire|hotwire|hotwired.dev|more
+houdini|Houdini|houdini|sidefx.com|more
+hsbc|HSBC|hsbc|hsbc.com|more
+htcvive|HTC Vive|htcvive|vive.com|more
+htmlacademy|HTML Academy|htmlacademy|htmlacademy.ru|more
+humblebundle|Humble Bundle|humblebundle|humblebundle.com|more
+husqvarna|Husqvarna|husqvarna|husqvarna.com|more
+hyper|Hyper|hyper|hyper.is|more
+hyperx|HyperX|hyperx|ca.hyperx.com|more
+hypothesis|Hypothesis|hypothesis|web.hypothes.is|more
+hyprland|Hyprland|hyprland|hyprland.org|more
+ibeacon|iBeacon|ibeacon|apple.com|more
+iberia|Iberia|iberia|iberia.com|more
+iced|Iced|iced|iced.rs|more
+icicibank|ICICI Bank|icicibank|icicibank.com|more
+icon|ICON|icon|icon.foundation|more
+iconfinder|Iconfinder|iconfinder|iconfinder.com|more
+ieee|IEEE|ieee|ieee.org|more
+ifixit|iFixit|ifixit|ifixit.com|more
+ign|IGN|ign|ign.com|more
+iheartradio|iHeartRadio|iheartradio|iheart.com|more
+ikea|IKEA|ikea|ikea.com|more
+ilovepdf|iLovePDF|ilovepdf|ilovepdf.com|more
+imagesc|Image.sc|imagedotsc|forum.image.sc|more
+imgur|Imgur|imgur|imgurinc.com|more
+immersivetranslate|Immersive Translate|immersivetranslate|immersivetranslate.com|more
+imou|Imou|imou|imoulife.com|more
+improvmx|ImprovMX|improvmx|improvmx.com|more
+indiansuperleague|Indian Super League|indiansuperleague|indiansuperleague.com|more
+indieweb|IndieWeb|indieweb|indieweb.org|more
+indigo|IndiGo|indigo|goindigo.in|more
+inductiveautomation|Inductive Automation|inductiveautomation|inductiveautomation.com|more
+inertia|Inertia|inertia|inertiajs.com|more
+infiniti|INFINITI|infiniti|infiniti.com|more
+infomaniak|Infomaniak|infomaniak|infomaniak.com|more
+infoq|InfoQ|infoq|infoq.com|more
+infracost|Infracost|infracost|infracost.io|more
+infuse|Infuse|infuse|firecore.com|more
+ingress|Ingress|ingress|ingress.com|more
+inoreader|Inoreader|inoreader|inoreader.com|more
+insomnia|Insomnia|insomnia|insomnia.rest|more
+inspire|INSPIRE|inspire|inspirehep.net|more
+instacart|Instacart|instacart|instacart.com|more
+instagram|Instagram|instagram|meta.com|more
+instapaper|Instapaper|instapaper|instapaper.com|more
+instructables|Instructables|instructables|instructables.com|more
+interactiondesignfoundation|Interaction Design Foundation|interactiondesignfoundation|interaction-design.org|more
+interbase|Interbase|interbase|embarcadero.com|more
+intermarche|Intermarche|intermarche|intermarche.com|more
+intigriti|Intigriti|intigriti|intigriti.com|more
+ionos|Ionos|ionos|ionos.de|more
+iota|IOTA|iota|iota.org|more
+irobot|iRobot|irobot|irobot.com|more
+isc2|ISC2|isc2|isc2.org|more
+issuu|Issuu|issuu|issuu.com|more
+itchio|Itch.io|itchdotio|itch.io|more
+itvx|ITVx|itvx|itvmedia.co.uk|more
+jameson|Jameson|jameson|jamesonwhiskey.com|more
+japanairlines|Japan Airlines|japanairlines|jal.co.jp|more
+jbl|JBL|jbl|jbl.com|more
+jcb|JCB|jcb|global.jcb|more
+jellyfin|Jellyfin|jellyfin|jellyfin.org|more
+jetblue|JetBlue|jetblue|jetblue.com|more
+jfrogpipelines|JFrog Pipelines|jfrogpipelines|jfrog.com|more
+jinja|Jinja|jinja|jinja.palletsprojects.com|more
+jirasoftware|Jira Software|jirasoftware|atlassian.com|more
+jitpack|JitPack|jitpack|jitpack.io|more
+jordan|Jordan|jordan|nike.com|more
+jouav|JOUAV|jouav|jouav.com|more
+jpeg|JPEG|jpeg|jpeg.org|more
+jrgroup|JR Group|jrgroup|jrhokkaido.co.jp|more
+jsfiddle|JSFiddle|jsfiddle|jsfiddle.net|more
+jsonwebtokens|JSON Web Tokens|jsonwebtokens|jwt.io|more
+jss|JSS|jss|cssinjs.org|more
+juejin|Juejin|juejin|juejin.cn|more
+juke|JUKE|juke|juke.nl|more
+junipernetworks|Juniper Networks|junipernetworks|juniper.net|more
+just|Just|just|just.systems|more
+justgiving|JustGiving|justgiving|justgiving.com|more
+k3s|K3s|k3s|k3s.io|more
+kahoot|Kahoot!|kahoot|kahoot.com|more
+kaios|KaiOS|kaios|kaiostech.com|more
+kakao|Kakao|kakao|kakaocorp.com|more
+karakeep|Karakeep|karakeep|karakeep.app|more
+kasasmart|Kasa Smart|kasasmart|tp-link.com|more
+kashflow|KashFlow|kashflow|kashflow.com|more
+kaspersky|Kaspersky|kaspersky|kaspersky.com|more
+katana|Katana|katana|foundry.com|more
+kde|KDE|kde|kde.org|more
+kdeneon|KDE neon|kdeneon|kde.org|more
+kdenlive|Kdenlive|kdenlive|kdenlive.org|more
+kdeplasma|KDE Plasma|kdeplasma|kde.org|more
+keepachangelog|Keep a Changelog|keepachangelog|keepachangelog.com|more
+keeper|Keeper|keeper|keeper.io|more
+kentico|Kentico|kentico|kentico.com|more
+keploy|Keploy|keploy|keploy.io|more
+kfc|KFC|kfc|kfc.com|more
+khanacademy|Khan Academy|khanacademy|khanacademy.zendesk.com|more
+khronosgroup|Khronos Group|khronosgroup|khronos.org|more
+kia|Kia|kia|kia.com|more
+kick|Kick|kick|kick.com|more
+kik|Kik|kik|kik.com|more
+kingstontechnology|Kingston Technology|kingstontechnology|kingston.com|more
+kinopoisk|Kinopoisk|kinopoisk|kinopoisk.ru|more
+kirby|Kirby|kirby|getkirby.com|more
+kit|Kit|kit|kit.co|more
+kitsu|Kitsu|kitsu|kitsu.io|more
+kleinanzeigen|Kleinanzeigen|kleinanzeigen|kleinanzeigen.de|more
+klm|KLM|klm|klm.com|more
+knime|KNIME|knime|knime.com|more
+knip|Knip|knip|knip.dev|more
+koc|Koc|koc|koc.com.tr|more
+kodi|Kodi|kodi|kodi.tv|more
+kodular|Kodular|kodular|kodular.io|more
+koenigsegg|Koenigsegg|koenigsegg|koenigsegg.com|more
+komoot|Komoot|komoot|komoot.com|more
+kongregate|Kongregate|kongregate|kongregate.com|more
+kred|Kred|kred|home.kred|more
+ktor|Ktor|ktor|jetbrains.com|more
+kuaishou|Kuaishou|kuaishou|kuaishou.com|more
+kubuntu|Kubuntu|kubuntu|kubuntu.org|more
+kueski|Kueski|kueski|kueski.com|more
+kununu|Kununu|kununu|kununu.com|more
+kx|KX|kx|kx.com|more
+kyocera|Kyocera|kyocera|kyocera.com|more
+labview|LabVIEW|labview|forums.ni.com|more
+lada|LADA|lada|lada.ru|more
+langchaincorporate|LangChain Corporate|langchaincorporate|langchain.com|more
+langgraph|LangGraph|langgraph|langchain.com|more
+languagetool|LanguageTool|languagetool|languagetool.org|more
+laragon|Laragon|laragon|laragon.org|more
+laravelnova|Laravel Nova|laravelnova|nova.laravel.com|more
+lbry|LBRY|lbry|lbry.com|more
+leaderprice|Leader Price|leaderprice|leaderprice.fr|more
+leanpub|Leanpub|leanpub|leanpub.com|more
+leetcode|LeetCode|leetcode|leetcode.com|more
+leica|Leica|leica|leica-camera.com|more
+lemmy|Lemmy|lemmy|join-lemmy.org|more
+leroymerlin|Leroy Merlin|leroymerlin|leroymerlin.fr|more
+leslibraires|Les libraires|leslibraires|leslibraires.ca|more
+levelsfyi|levels.fyi|levelsdotfyi|levels.fyi|more
+liberachat|Libera.Chat|liberadotchat|libera.chat|more
+libreoffice|LibreOffice|libreoffice|wiki.documentfoundation.org|more
+libretranslate|LibreTranslate|libretranslate|libretranslate.com|more
+lichess|Lichess|lichess|lichess.org|more
+lidl|Lidl|lidl|lidl.de|more
+lightburn|LightBurn|lightburn|lightburnsoftware.com|more
+limesurvey|LimeSurvey|limesurvey|limesurvey.org|more
+line|LINE|line|line.me|more
+lining|Li-Ning|lining|lining.com|more
+linkfire|Linkfire|linkfire|linkfire.com|more
+linktree|Linktree|linktree|linktr.ee|more
+linkvertise|Linkvertise|linkvertise|linkvertise.com|more
+linphone|Linphone|linphone|gitlab.linphone.org|more
+lintcode|LintCode|lintcode|lintcode.com|more
+linuxprofessionalinstitute|Linux Professional Institute|linuxprofessionalinstitute|lpi.org|more
+lionair|Lion Air|lionair|lionairthai.com|more
+liquibase|Liquibase|liquibase|liquibase.com|more
+listenhub|ListenHub|listenhub|listenhub.ai|more
+litecoin|Litecoin|litecoin|litecoin-foundation.org|more
+literal|Literal|literal|literal.club|more
+livejournal|LiveJournal|livejournal|livejournal.com|more
+livewire|Livewire|livewire|laravel-livewire.com|more
+lmms|LMMS|lmms|lmms.io|more
+local|Local|local|localwp.com|more
+localxpose|LocalXpose|localxpose|localxpose.io|more
+loom|Loom|loom|loom.com|more
+loop|Loop|loop|loop.frontiersin.org|more
+loopback|LoopBack|loopback|loopback.io|more
+lospec|Lospec|lospec|lospec.com|more
+lotpolishairlines|LOT Polish Airlines|lotpolishairlines|lot.com|more
+ltspice|LTspice|ltspice|analog.com|more
+luanti|Luanti|luanti|luanti.org|more
+lubuntu|Lubuntu|lubuntu|lubuntu.net|more
+lucia|Lucia|lucia|v2.lucia-auth.com|more
+lufthansa|Lufthansa|lufthansa|lufthansa.com|more
+lumen|Lumen|lumen|lumen.laravel.com|more
+lvgl|LVGL|lvgl|lvgl.io|more
+lydia|Lydia|lydia|lydia-app.com|more
+lyft|Lyft|lyft|lyft.com|more
+m5stack|M5Stack|m5stack|m5stack.com|more
+maas|MAAS|maas|ubuntu.com|more
+macys|Macy's|macys|macysinc.com|more
+magasinsu|Magasins U|magasinsu|magasins-u.com|more
+magic|Magic|magic|magic.link|more
+mailbox|mailbox|mailbox|mailbox.org|more
+mailcom|mail.com|maildotcom|mail.com|more
+mailru|Mail.Ru|maildotru|my.mail.ru|more
+mainwp|MainWP|mainwp|mainwp.com|more
+majorleaguehacking|Major League Hacking|majorleaguehacking|mlh.io|more
+makerbot|MakerBot|makerbot|makerbot.com|more
+malwarebytes|Malwarebytes|malwarebytes|malwarebytes.com|more
+mamp|MAMP|mamp|mamp.info|more
+manageiq|ManageIQ|manageiq|manageiq.org|more
+mangacollec|Mangacollec|mangacollec|mangacollec.com|more
+manjaro|Manjaro|manjaro|manjaro.org|more
+mapillary|Mapillary|mapillary|mapillary.com|more
+mariadbfoundation|MariaDB Foundation|mariadbfoundation|mariadb.org|more
+marriott|Marriott|marriott|marriott-hotels.marriott.com|more
+marvelapp|MarvelApp|marvelapp|marvelapp.com|more
+maserati|Maserati|maserati|stellantis.com|more
+materialdesign|Material Design|materialdesign|m3.material.io|more
+matillion|Matillion|matillion|matillion.com|more
+matterjs|Matter.js|matterdotjs|brm.io|more
+matternet|Matternet|matternet|mttr.net|more
+mautic|Mautic|mautic|mautic.org|more
+max|Max|max|cycling74.com|more
+maxplanckgesellschaft|Max-Planck-Gesellschaft|maxplanckgesellschaft|mpg.de|more
+maytag|Maytag|maytag|maytagcommerciallaundry.com|more
+mcafee|McAfee|mcafee|mcafee.com|more
+mcdonalds|McDonald's|mcdonalds|mcdonalds.com|more
+mdblist|MDBList|mdblist|mdblist.com|more
+mediafire|MediaFire|mediafire|mediafire.com|productivity
+mediamarkt|MediaMarkt|mediamarkt|mediamarkt.de|more
+mediapipe|MediaPipe|mediapipe|google.com|more
+medibangpaint|MediBang Paint|medibangpaint|medibangpaint.com|more
+mega|MEGA|mega|mega.io|more
+meituan|Meituan|meituan|meituan.com|more
+mentorcruise|MentorCruise|mentorcruise|mentorcruise.com|more
+mercadopago|Mercado Pago|mercadopago|mercadopago.com|more
+mercurial|Mercurial|mercurial|mercurial-scm.org|more
+messenger|Messenger|messenger|meta.com|more
+metaai|Meta AI|metaai|meta.ai|more
+metacritic|Metacritic|metacritic|metacritic.com|more
+metafilter|MetaFilter|metafilter|metafilter.com|more
+meteor|Meteor|meteor|meteor.com|more
+metro|Metro|metro|facebook.github.io|more
+metrodeparis|Métro de Paris|metrodeparis|ratp.fr|more
+mewe|MeWe|mewe|mewe.com|more
+mg|MG|mg|mg.co.uk|more
+microblog|Micro.blog|microdotblog|micro.blog|more
+microstation|Microstation|microstation|bentley.com|more
+microstrategy|MicroStrategy|microstrategy|microstrategy.com|more
+mikrotik|MikroTik|mikrotik|mikrotik.com|more
+milanote|Milanote|milanote|milanote.com|more
+mingww64|MinGW-w64|mingww64|mingw-w64.org|more
+mini|Mini|mini|mini.com|more
+minio|MinIO|minio|min.io|more
+minutemailer|Minutemailer|minutemailer|minutemailer.com|more
+miraheze|Miraheze|miraheze|miraheze.org|more
+misskey|Misskey|misskey|misskey-hub.net|more
+mix|Mix|mix|mix.com|more
+mixcloud|Mixcloud|mixcloud|mixcloud.com|more
+modal|Modal|modal|modal.com|more
+modelscope|ModelScope|modelscope|modelscope.cn|more
+modx|MODX|modx|modx.com|more
+mojeek|Mojeek|mojeek|mojeek.com|more
+momenteo|Momenteo|momenteo|momenteo.com|more
+monero|Monero|monero|getmonero.org|more
+moneygram|MoneyGram|moneygram|moneygram.com|more
+monogame|MonoGame|monogame|monogame.net|more
+monoprix|Monoprix|monoprix|monoprix.fr|more
+monzo|Monzo|monzo|monzo.com|more
+moo|Moo|moo|moo.com|more
+moonrepo|Moonrepo|moonrepo|moonrepo.dev|more
+moonshotai|Moonshot AI|moonshotai|moonshot.cn|more
+moqups|Moqups|moqups|app.moqups.com|more
+moscowmetro|Moscow Metro|moscowmetro|mosmetro.ru|more
+motorola|Motorola|motorola|motorola-global-portal-de.custhelp.com|more
+movistar|Movistar|movistar|movistar.com.co|more
+mqtt|MQTT|mqtt|mqtt.org|more
+msi|MSI|msi|msi.com|more
+msibusiness|MSI Business|msibusiness|msi.com|more
+mubi|MUBI|mubi|mubi.com|more
+muller|Müller|muller|mueller.de|more
+mullvad|Mullvad|mullvad|mullvad.net|more
+muo|MUO|muo|makeuseof.com|more
+mural|Mural|mural|mural.co|more
+musicbrainz|MusicBrainz|musicbrainz|metabrainz.org|more
+mxlinux|MX Linux|mxlinux|mxlinux.org|more
+myget|MyGet|myget|myget.org|more
+myob|MYOB|myob|myob.com|more
+myspace|Myspace|myspace|myspace.com|more
+namebase|Namebase|namebase|namebase.io|more
+namemc|NameMC|namemc|namemc.com|more
+nano|Nano|nano|nano.org|more
+napster|Napster|napster|napster.com|more
+nationalrail|National Rail|nationalrail|nationalrailguidelines.co.uk|more
+naver|Naver|naver|naver.com|more
+nba|NBA|nba|nba.com|more
+nbb|NBB|nbb|notebooksbilliger.de|more
+nbc|NBC|nbc|nbcnews.com|more
+ndi|NDI|ndi|ndi.video|more
+near|NEAR|near|near.org|more
+nebula|Nebula|nebula|nebula.tv|more
+nederlandsespoorwegen|Nederlandse Spoorwegen|nederlandsespoorwegen|ns.nl|more
+netapp|NetApp|netapp|netapp.com|more
+netbsd|NetBSD|netbsd|netbsd.org|more
+netdata|Netdata|netdata|netdata.cloud|more
+neteasecloudmusic|NetEase Cloud Music|neteasecloudmusic|y.music.163.com|more
+netim|Netim|netim|netim.com|more
+nette|Nette|nette|nette.org|more
+netto|Netto|netto|netto-online.de|more
+newegg|Newegg|newegg|newegg.com|more
+newgrounds|Newgrounds|newgrounds|newgrounds.com|more
+newyorktimes|New York Times|newyorktimes|nytimes.com|more
+nexon|NEXON|nexon|nexon.com|more
+nextbillionai|NextBillion.ai|nextbilliondotai|nextbillion.ai|more
+nextdoor|Nextdoor|nextdoor|nextdoor.com|more
+nfc|NFC|nfc|nfc-forum.org|more
+ngrok|ngrok|ngrok|ngrok.com|more
+ngrx|NgRx|ngrx|ngrx.io|more
+nhost|Nhost|nhost|nhost.io|more
+nicehash|NiceHash|nicehash|nicehash.com|more
+niconico|niconico|niconico|nicovideo.jp|more
+nikon|Nikon|nikon|nikon.com|more
+nim|Nim|nim|nim-lang.org|more
+niri|niri|niri|yalter.github.io|more
+nobaralinux|Nobara Linux|nobaralinux|wiki.nobaraproject.org|more
+nodemon|Nodemon|nodemon|nodemon.io|more
+nodered|Node-RED|nodered|nodered.org|more
+nomad|Nomad|nomad|hashicorp.com|more
+norco|Norco|norco|norco.com|more
+nordicsemiconductor|Nordic Semiconductor|nordicsemiconductor|nordicsemi.com|more
+norton|Norton|norton|norton.com|more
+note|Note|note|help-note.com|more
+notebooklm|NotebookLM|notebooklm|notebooklm.google|more
+notist|Notist|notist|noti.st|more
+nounproject|Noun Project|nounproject|thenounproject.com|more
+novu|Novu|novu|handbook.novu.co|more
+now|NOW|now|nowtv.com|more
+ntfy|ntfy|ntfy|ntfy.sh|more
+nubank|Nubank|nubank|nubank.com.br|more
+nucleo|Nucleo|nucleo|nucleoapp.com|more
+nuke|Nuke|nuke|foundry.com|more
+nxp|NXP|nxp|nxp.com|more
+o2|O2|o2|telefonica.de|more
+obb|ÖBB|obb|oebb.at|more
+observable|Observable|observable|observablehq.com|more
+oclc|OCLC|oclc|oclc.org|more
+octanerender|Octane Render|octanerender|render.otoy.com|more
+octave|Octave|octave|gnu.org|more
+octobercms|October CMS|octobercms|octobercms.com|more
+octopusdeploy|Octopus Deploy|octopusdeploy|octopus.com|more
+oculus|Oculus|oculus|facebookbrand.com|more
+odido|Odido|odido|odido.nl|more
+odnoklassniki|Odnoklassniki|odnoklassniki|insideok.ru|more
+odysee|Odysee|odysee|odysee.com|more
+ohdear|Oh Dear|ohdear|ohdear.app|more
+omadacloud|Omada Cloud|omadacloud|omada.tplinkcloud.com|more
+omarchy|Omarchy|omarchy|omarchy.org|more
+oneplus|OnePlus|oneplus|oneplus.com|more
+onestream|OneStream|onestream|onestream.com|more
+onstar|OnStar|onstar|onstar.com|more
+opel|Opel|opel|stellantis.com|more
+openaigym|OpenAI Gym|openaigym|gym.openai.com|more
+openbadges|Open Badges|openbadges|backpack.openbadges.org|more
+opencage|OpenCage|opencage|opencagedata.com|more
+openfaas|OpenFaaS|openfaas|openfaas.com|more
+opengl|OpenGL|opengl|khronos.org|more
+openhab|openHAB|openhab|openhab.org|more
+openmined|OpenMined|openmined|openmined.org|more
+openproject|OpenProject|openproject|openproject.org|more
+opensourcehardware|Open Source Hardware|opensourcehardware|oshwa.org|more
+opensourceinitiative|Open Source Initiative|opensourceinitiative|opensource.org|more
+openstreetmap|OpenStreetMap|openstreetmap|openstreetmap.org|more
+opentext|OpenText|opentext|opentext.com|more
+openzeppelin|OpenZeppelin|openzeppelin|openzeppelin.com|more
+operagx|Opera GX|operagx|opera.com|more
+opsgenie|Opsgenie|opsgenie|atlassian.com|more
+opslevel|OpsLevel|opslevel|opslevel.com|more
+orchardcore|Orchard Core|orchardcore|orchardcore.net|more
+orcid|ORCID|orcid|orcid.figshare.com|more
+oreilly|O'Reilly|oreilly|oreilly.com|more
+org|Org|org|orgmode.org|more
+organicmaps|Organic Maps|organicmaps|organicmaps.app|more
+ory|Ory|ory|ory.com|more
+osano|Osano|osano|osano.com|more
+osgeo|OSGeo|osgeo|osgeo.org|more
+oshkosh|Oshkosh|oshkosh|oshkoshdefense.com|more
+osu|osu!|osu|osu.ppy.sh|more
+otto|Otto|otto|ottogroup.com|more
+outline|Outline|outline|getoutline.com|more
+overleaf|Overleaf|overleaf|overleaf.com|more
+oxygen|Oxygen|oxygen|oxygenbuilder.com|more
+oyo|OYO|oyo|oyorooms.com|more
+p5js|p5.js|p5dotjs|p5js.org|more
+packer|Packer|packer|hashicorp.com|more
+packt|Packt|packt|packtpub.com|more
+paddlepaddle|PaddlePaddle|paddlepaddle|paddlepaddle.org.cn|more
+paddypower|Paddy Power|paddypower|paddypower.com|more
+pagekit|Pagekit|pagekit|pagekit.com|more
+pagespeedinsights|PageSpeed Insights|pagespeedinsights|google.com|more
+pagseguro|PagSeguro|pagseguro|pagseguro.uol.com.br|more
+paloaltonetworks|Palo Alto Networks|paloaltonetworks|paloaltonetworks.com|more
+paloaltosoftware|Palo Alto Software|paloaltosoftware|paloalto.com|more
+pandora|Pandora|pandora|pandoraforbrands.com|more
+pantheon|Pantheon|pantheon|projects.invisionapp.com|more
+paperspace|Paperspace|paperspace|paperspace.com|more
+paperswithcode|Papers With Code|paperswithcode|paperswithcode.com|more
+paramountplus|Paramount+|paramountplus|paramount.com|more
+paritysubstrate|Parity Substrate|paritysubstrate|substrate.dev|more
+parsedotly|Parse.ly|parsedotly|parse.ly|more
+passbolt|Passbolt|passbolt|passbolt.com|more
+passport|Passport|passport|passportjs.org|more
+pastebin|Pastebin|pastebin|pastebin.com|more
+paychex|Paychex|paychex|paychex.com|more
+payoneer|Payoneer|payoneer|payoneer.com|more
+paysafe|Paysafe|paysafe|paysafe.com|more
+pcgamingwiki|PCGamingWiki|pcgamingwiki|pcgamingwiki.com|more
+pdq|PDQ|pdq|pdq.com|more
+pearson|Pearson|pearson|pearson.com|more
+peerlist|Peerlist|peerlist|peerlist.io|more
+peertube|PeerTube|peertube|joinpeertube.org|more
+pegasusairlines|Pegasus Airlines|pegasusairlines|flypgs.com|more
+pelican|Pelican|pelican|getpelican.com|more
+peloton|Peloton|peloton|onepeloton.com|more
+percy|Percy|percy|percy.io|more
+persistent|Persistent|persistent|persistent.com|more
+petsathome|Pets at Home|petsathome|petsathome.com|more
+peugeot|Peugeot|peugeot|peugeot.co.uk|more
+pfsense|pfSense|pfsense|pfsense.org|more
+phonepe|PhonePe|phonepe|phonepe.com|more
+phosphoricons|Phosphor Icons|phosphoricons|phosphoricons.com|more
+photocrowd|Photocrowd|photocrowd|photocrowd.com|more
+photon|Photon|photon|photonengine.com|more
+phpbb|phpBB|phpbb|phpbb.com|more
+pi|Pi|pi|pi.dev|more
+piapro|Piapro|piapro|magicalmirai.com|more
+picardsurgeles|Picard Surgelés|picardsurgeles|picard.fr|more
+picartotv|Picarto.TV|picartodottv|picarto.tv|more
+picnic|Picnic|picnic|picnic.app|more
+picrew|Picrew|picrew|picrew.me|more
+picsart|Picsart|picsart|picsart.com|more
+pihole|Pi-hole|pihole|pi-hole.net|more
+pimcore|Pimcore|pimcore|pimcore.com|more
+pinetwork|Pi Network|pinetwork|blockexplorer.minepi.com|more
+pioneerdj|Pioneer DJ|pioneerdj|pioneerdj.com|more
+pipecat|Pipecat|pipecat|pipecat.ai|more
+pix|Pix|pix|bcb.gov.br|more
+pixabay|Pixabay|pixabay|pixabay.com|more
+pixelfed|Pixelfed|pixelfed|pixelfed.org|more
+pixlr|Pixlr|pixlr|pixlr.com|more
+pkgsrc|pkgsrc|pkgsrc|pkgsrc.org|more
+plane|Plane|plane|plane.so|more
+plangrid|PlanGrid|plangrid|app.plangrid.com|more
+platformdotsh|Platform.sh|platformdotsh|platform.sh|more
+platformio|PlatformIO|platformio|piolabs.com|more
+playerme|Player.me|playerdotme|player.me|more
+playerfm|Player FM|playerfm|player.fm|more
+playstation5|PlayStation 5|playstation5|playstation.com|more
+pleroma|Pleroma|pleroma|pleroma.social|more
+plotly|Plotly|plotly|plotly.com|more
+pluralsight|Pluralsight|pluralsight|pluralsight.com|more
+plurk|Plurk|plurk|plurk.com|more
+pm2|PM2|pm2|pm2.keymetrics.io|more
+podcastaddict|Podcast Addict|podcastaddict|podcastaddict.com|more
+podcastindex|Podcast Index|podcastindex|podcastindex.org|more
+poetry|Poetry|poetry|python-poetry.org|more
+polars|Polars|polars|pola.rs|more
+polkadot|Polkadot|polkadot|polkadot.network|more
+poly|Poly|poly|poly.com|more
+polywork|Polywork|polywork|polywork.com|more
+pomerium|Pomerium|pomerium|pomerium.com|more
+pond5|Pond5|pond5|pond5.com|more
+portswigger|PortSwigger|portswigger|portswigger.net|more
+posit|Posit|posit|posit.co|more
+postiz|Postiz|postiz|postiz.com|more
+powers|POWERS|powers|powerswhiskey.com|more
+prdotco|pr.co|prdotco|news.pr.co|more
+premierleague|Premier League|premierleague|premierleague.com|more
+prepbytes|PrepBytes|prepbytes|prepbytes.com|more
+pretzel|Pretzel|pretzel|pretzel.rocks|more
+prevention|Prevention|prevention|prevention.com|more
+primefaces|PrimeFaces|primefaces|primefaces.org|more
+primeng|PrimeNG|primeng|primefaces.org|more
+primereact|PrimeReact|primereact|primefaces.org|more
+primevue|PrimeVue|primevue|primefaces.org|more
+printables|Printables|printables|printables.com|more
+privateinternetaccess|Private Internet Access|privateinternetaccess|privateinternetaccess.com|more
+processingfoundation|Processing Foundation|processingfoundation|processingfoundation.org|more
+processwire|ProcessWire|processwire|processwire.com|more
+producthunt|Product Hunt|producthunt|producthunt.com|more
+progress|Progress|progress|progress.com|more
+prosieben|ProSieben|prosieben|prosieben.de|more
+proteus|Proteus|proteus|labcenter.com|more
+protocolsio|protocols.io|protocolsdotio|protocols.io|more
+proton|Proton|proton|proton.me|more
+protoncalendar|Proton Calendar|protoncalendar|proton.me|more
+protondb|ProtonDB|protondb|protondb.com|more
+protondrive|Proton Drive|protondrive|proton.me|more
+protools|Pro Tools|protools|avid.com|more
+pubg|PUBG|pubg|krafton.com|more
+pubmed|PubMed|pubmed|pubmed.ncbi.nlm.nih.gov|more
+puma|Puma|puma|puma.com|more
+puppet|Puppet|puppet|puppet.com|more
+purism|Purism|purism|puri.sm|more
+pypy|PyPy|pypy|pypy.org|more
+pythonanywhere|PythonAnywhere|pythonanywhere|pythonanywhere.com|more
+qantas|Qantas|qantas|qantas.com|more
+qatarairways|Qatar Airways|qatarairways|qatarairways.com|more
+qemu|QEMU|qemu|wiki.qemu.org|more
+qi|Qi|qi|wirelesspowerconsortium.com|more
+qiita|Qiita|qiita|qiita.com|more
+qiskit|Qiskit|qiskit|qiskit.org|more
+qlik|Qlik|qlik|qlik.com|more
+qnap|QNAP|qnap|marketing.qnap.com|more
+qt|Qt|qt|qt.io|more
+qualcomm|Qualcomm|qualcomm|qualcomm.com|more
+qualys|Qualys|qualys|qualys.com|more
+quantcast|Quantcast|quantcast|quantcast.com|more
+quarkus|Quarkus|quarkus|jboss.org|more
+quest|Quest|quest|quest.com|more
+quickbooks|QuickBooks|quickbooks|intuit.com|more
+quicktime|QuickTime|quicktime|apple.com|more
+qwant|Qwant|qwant|qwant.com|more
+qwiklabs|Qwiklabs|qwiklabs|cloudskillsboost.google|more
+qzone|Qzone|qzone|qzone.qq.com|more
+r3|R3|r3|r3.com|more
+racket|Racket|racket|racket-lang.org|more
+radiantearth|Radiant Earth|radiantearth|radiant.earth|more
+radiofrance|Radio France|radiofrance|charte.radiofrance.fr|more
+radstudio|RAD Studio|radstudio|embarcadero.com|more
+rainyun|RainYun|rainyun|rainyun.com|more
+rakutenkobo|Rakuten Kobo|rakutenkobo|kobo.com|more
+ram|Ram|ram|fcaci.com|more
+rapid|Rapid|rapid|rapidapi.com|more
+rarible|Rarible|rarible|rarible.com|more
+rasa|Rasa|rasa|rasa.com|more
+raycast|Raycast|raycast|raycast.com|more
+readdotcv|Read.cv|readdotcv|read.cv|more
+reasonstudios|Reason Studios|reasonstudios|reasonstudios.com|more
+recoil|Recoil|recoil|recoiljs.org|more
+red|Red|red|red-lang.org|more
+redbubble|Redbubble|redbubble|redbubble.com|more
+redcandlegames|Red Candle Games|redcandlegames|shop.redcandlegames.com|more
+redragon|Redragon|redragon|redragonshop.com|more
+redsys|Redsys|redsys|redsys.es|more
+redwoodjs|RedwoodJS|redwoodjs|redwoodjs.com|more
+refine|Refine|refine|s.refine.dev|more
+reflex|Reflex|reflex|reflex.dev|more
+rekaui|Reka UI|rekaui|reka-ui.com|more
+relay|Relay|relay|relay.dev|more
+relianceindustrieslimited|Reliance Industries Limited|relianceindustrieslimited|ril.com|more
+remedyentertainment|Remedy Entertainment|remedyentertainment|remedygames.com|more
+renault|Renault|renault|renaultgroup.com|more
+renpy|Ren'Py|renpy|renpy.org|more
+republicofgamers|Republic of Gamers|republicofgamers|rog.asus.com|more
+rescript|ReScript|rescript|rescript-lang.org|more
+rescuetime|RescueTime|rescuetime|rescuetime.com|more
+resharper|ReSharper|resharper|jetbrains.com|more
+retool|Retool|retool|retool.com|more
+revanced|ReVanced|revanced|revanced.app|more
+revealjs|reveal.js|revealdotjs|revealjs.com|more
+revoltchat|Revolt.chat|revoltdotchat|app.revolt.chat|more
+rewe|REWE|rewe|rewe.de|more
+rezgo|Rezgo|rezgo|rezgo.com|more
+ring|Ring|ring|store.ring.com|more
+riotgames|Riot Games|riotgames|riotgames.com|more
+riscv|RISC-V|riscv|riscv.org|more
+riseup|Riseup|riseup|riseup.net|more
+roadmapdotsh|roadmap.sh|roadmapdotsh|roadmap.sh|more
+roamresearch|Roam Research|roamresearch|roamresearch.com|more
+roboflow|Roboflow|roboflow|roboflow.com|more
+rocket|Rocket|rocket|rocket.rs|more
+rockwellautomation|Rockwell Automation|rockwellautomation|rockwellautomation.com|more
+roll20|Roll20|roll20|roll20.net|more
+rollsroyce|Rolls-Royce|rollsroyce|rolls-roycemotorcars.com|more
+roon|Roon|roon|roonlabs.com|more
+rootme|Root Me|rootme|root-me.org|more
+roots|Roots|roots|roots.io|more
+rootsbedrock|Roots Bedrock|rootsbedrock|roots.io|more
+rootssage|Roots Sage|rootssage|roots.io|more
+rossmann|Rossmann|rossmann|rossmann.de|more
+rotaryinternational|Rotary International|rotaryinternational|rotary.org|more
+roundcube|Roundcube|roundcube|roundcube.net|more
+rstudioide|RStudio IDE|rstudioide|rstudio.com|more
+rte|RTÉ|rte|rte.ie|more
+rtl|RTL|rtl|rtl.de|more
+rtlzwei|RTLZWEI|rtlzwei|rtl2.de|more
+rubygems|RubyGems|rubygems|rubygems.org|more
+rubymine|RubyMine|rubymine|jetbrains.com|more
+ruff|Ruff|ruff|astral.sh|more
+rumahweb|Rumahweb|rumahweb|rumahweb.com|more
+runkeeper|Runkeeper|runkeeper|runkeeper.com|more
+ryanair|Ryanair|ryanair|ryanair.com|more
+s7airlines|S7 Airlines|s7airlines|s7.ru|more
+sabanci|Sabanci|sabanci|sabanci.com|more
+sahibinden|Sahibinden|sahibinden|sahibinden.com|more
+sailfishos|Sailfish OS|sailfishos|sailfishos.org|more
+sailsjs|Sails.js|sailsdotjs|sailsjs.com|more
+saltproject|Salt Project|saltproject|saltproject.io|more
+samsclub|Sam's Club|samsclub|samsclub.com|more
+samsungpay|Samsung Pay|samsungpay|pay.samsung.com|more
+sanfranciscomunicipalrailway|San Francisco Municipal Railway|sanfranciscomunicipalrailway|actransit.org|more
+sartorius|Sartorius|sartorius|sartorius.com|more
+sat1|Sat.1|sat1|prosiebensat1.com|more
+satellite|Satellite|satellite|satellite.me|more
+saudia|Saudia|saudia|saudiatechnic.com|more
+scalar|Scalar|scalar|scalar.com|more
+scan|Scan|scan|scan.co.uk|more
+schneiderelectric|Schneider Electric|schneiderelectric|se.com|more
+scopus|Scopus|scopus|scopus.com|more
+scrapbox|Scrapbox|scrapbox|scrapbox.io|more
+scrimba|Scrimba|scrimba|scrimba.com|more
+scrollreveal|ScrollReveal|scrollreveal|scrollrevealjs.org|more
+scrumalliance|Scrum Alliance|scrumalliance|scrumalliance.org|more
+scylladb|ScyllaDB|scylladb|scylladb.com|more
+seafile|Seafile|seafile|de.seafile.com|more
+searxng|SearXNG|searxng|searxng.org|more
+seat|SEAT|seat|seat.es|more
+securityscorecard|SecurityScorecard|securityscorecard|securityscorecard.com|more
+sellfy|Sellfy|sellfy|sellfy.com|more
+semanticui|Semantic UI|semanticui|semantic-ui.com|more
+semanticuireact|Semantic UI React|semanticuireact|react.semantic-ui.com|more
+semanticweb|Semantic Web|semanticweb|w3.org|more
+semrush|Semrush|semrush|semrush.com|more
+sencha|Sencha|sencha|sencha.com|more
+sepa|SEPA|sepa|europeanpaymentscouncil.eu|more
+servbay|ServBay|servbay|servbay.com|more
+serverfault|Server Fault|serverfault|stackoverflow.com|more
+serverless|Serverless|serverless|serverless.com|more
+session|Session|session|getsession.org|more
+setapp|Setapp|setapp|setapp.com|more
+sfml|SFML|sfml|sfml-dev.org|more
+shadow|Shadow|shadow|shadow.tech|more
+sharex|ShareX|sharex|getsharex.com|more
+shelly|Shelly|shelly|shelly.com|more
+shikimori|Shikimori|shikimori|shikimori.one|more
+shortcut|Shortcut|shortcut|shortcut.com|more
+showpad|Showpad|showpad|showpad.com|more
+sidekiq|Sidekiq|sidekiq|sidekiq.org|more
+sidequest|SideQuest|sidequest|sidequestvr.com|more
+sifive|SiFive|sifive|sifive.com|more
+silverairways|Silver Airways|silverairways|silverairways.com|more
+simkl|Simkl|simkl|simkl.com|more
+simpleanalytics|Simple Analytics|simpleanalytics|simpleanalytics.com|more
+simplelocalize|SimpleLocalize|simplelocalize|simplelocalize.io|more
+simplelogin|SimpleLogin|simplelogin|simplelogin.io|more
+singaporeairlines|Singapore Airlines|singaporeairlines|singaporeair.com|more
+sitecore|Sitecore|sitecore|sitecore.com|more
+sitepoint|SitePoint|sitepoint|sitepoint.com|more
+siyuan|SiYuan|siyuan|b3log.org|more
+sketchup|SketchUp|sketchup|sketchup.com|more
+skoda|ŠKODA|skoda|skoda-connect.com|more
+sky|Sky|sky|skysports.com|more
+skypack|Skypack|skypack|skypack.dev|more
+slickpic|SlickPic|slickpic|slickpic.com|more
+smart|smart|smart|smart.com|more
+smashingmagazine|Smashing Magazine|smashingmagazine|smashingmagazine.com|more
+smoothcomp|Smoothcomp|smoothcomp|smoothcomp.com|more
+smugmug|SmugMug|smugmug|smugmughelp.com|more
+snapcraft|Snapcraft|snapcraft|ubuntu.com|more
+snort|Snort|snort|snort.org|more
+snowpack|Snowpack|snowpack|snowpack.dev|more
+society6|Society6|society6|society6.com|more
+softcatala|Softcatalà|softcatala|softcatala.org|more
+solidity|Solidity|solidity|soliditylang.org|more
+sololearn|Sololearn|sololearn|sololearn.com|more
+solus|Solus|solus|getsol.us|more
+solveddotac|solved.ac|solveddotac|solved.ac|more
+sonar|Sonar|sonar|sonarsource.com|more
+sonarqubecloud|SonarQube Cloud|sonarqubecloud|sonarsource.com|more
+sonarqubeforide|SonarQube for IDE|sonarqubeforide|sonarsource.com|more
+songkick|Songkick|songkick|songkick.com|more
+songoda|Songoda|songoda|songoda.com|more
+soriana|Soriana|soriana|soriana.com|more
+soundcharts|Soundcharts|soundcharts|soundcharts.com|more
+sourceengine|Source Engine|sourceengine|valvesoftware.com|more
+sourcehut|SourceHut|sourcehut|sourcehut.org|more
+southwestairlines|Southwest Airlines|southwestairlines|southwest.com|more
+spacemacs|Spacemacs|spacemacs|spacemacs.org|more
+spacex|SpaceX|spacex|spacex.com|more
+sparkasse|Sparkasse|sparkasse|sparkasse.de|more
+sparkpost|SparkPost|sparkpost|sparkpost.com|more
+spdx|SPDX|spdx|spdx.org|more
+spectrum|Spectrum|spectrum|spectrum.chat|more
+speedypage|SpeedyPage|speedypage|speedypage.com|more
+spigotmc|SpigotMC|spigotmc|spigotmc.org|more
+spine|Spine|spine|esotericsoftware.com|more
+spond|Spond|spond|spond.com|more
+spotlight|Spotlight|spotlight|spotlight.com|more
+spreaker|Spreaker|spreaker|spreaker.com|more
+springsecurity|Spring Security|springsecurity|spring.io|more
+squareenix|Square Enix|squareenix|square-enix.com|more
+srgssr|SRG SSR|srgssr|srgssr.ch|more
+ssrn|SSRN|ssrn|ssrn.com|more
+stackbit|Stackbit|stackbit|stackbit.com|more
+stackexchange|Stack Exchange|stackexchange|stackoverflow.com|more
+stackshare|StackShare|stackshare|stackshare.io|more
+stadia|Stadia|stadia|stadia.google.com|more
+staffbase|Staffbase|staffbase|staffbase.com|more
+standardresume|Standard Resume|standardresume|standardresume.co|more
+starbucks|Starbucks|starbucks|starbucks.com|more
+starlingbank|Starling Bank|starlingbank|starlingbank.com|more
+starship|Starship|starship|starship.rs|more
+startpage|Startpage|startpage|startpage.com|more
+startrek|Star Trek|startrek|intl.startrek.com|more
+statamic|Statamic|statamic|statamic.com|more
+statista|Statista|statista|statista.com|more
+statuspage|Statuspage|statuspage|atlassian.com|more
+steam|Steam|steam|partner.steamgames.com|more
+steamdb|SteamDB|steamdb|steamdb.info|more
+steamdeck|Steam Deck|steamdeck|partner.steamgames.com|more
+steamworks|Steamworks|steamworks|partner.steamgames.com|more
+steem|Steem|steem|steem.com|more
+steemit|Steemit|steemit|steemit.com|more
+stellar|Stellar|stellar|stellar.org|more
+stencyl|Stencyl|stencyl|stencyl.com|more
+stimulus|Stimulus|stimulus|stimulus.hotwire.dev|more
+stmicroelectronics|STMicroelectronics|stmicroelectronics|st.com|more
+streamlabs|Streamlabs|streamlabs|streamlabs.com|more
+streamlit|Streamlit|streamlit|streamlit.io|more
+strongswan|strongSwan|strongswan|strongswan.org|more
+stryker|Stryker|stryker|stryker-mutator.io|more
+stubhub|StubHub|stubhub|stubhub.com|more
+styleshare|StyleShare|styleshare|stylesha.re|more
+subversion|Subversion|subversion|subversion.apache.org|more
+suckless|suckless|suckless|suckless.org|more
+sui|Sui|sui|sui.io|more
+suitest|Suitest|suitest|suite.st|more
+sunrise|Sunrise|sunrise|sunrise.ch|more
+supercell|Supercell|supercell|supercell.com|more
+supermicro|Supermicro|supermicro|supermicro.com|more
+surfshark|Surfshark|surfshark|surfshark.com|more
+suse|SUSE|suse|suse.com|more
+suzuki|Suzuki|suzuki|suzuki.ie|more
+svg|SVG|svg|w3.org|more
+swarm|Swarm|swarm|foursquare.com|more
+swiggy|Swiggy|swiggy|swiggy.com|more
+swiper|Swiper|swiper|swiperjs.com|more
+swisscows|Swisscows|swisscows|swisscows.com|more
+symphony|Symphony|symphony|symphony.com|more
+synology|Synology|synology|synology.com|more
+tablecheck|TableCheck|tablecheck|tablecheck.com|more
+tado|tado°|tado|tado.com|more
+taichigraphics|Taichi Graphics|taichigraphics|taichi.graphics|more
+taichilang|Taichi Lang|taichilang|taichi-lang.org|more
+tails|Tails|tails|tails.boum.org|more
+taketwointeractivesoftware|Take-Two Interactive Software|taketwointeractivesoftware|take2games.com|more
+talend|Talend|talend|talend.com|more
+talenthouse|Talenthouse|talenthouse|talenthouse.com|more
+tangled|Tangled|tangled|tangled.org|more
+tanstack|TanStack|tanstack|tanstack.com|more
+taobao|Taobao|taobao|alibabagroup.com|more
+target|Target|target|target.com|more
+tarom|TAROM|tarom|tarom.ro|more
+tarteaucitron|Tarteaucitron|tarteaucitron|tarteaucitron.io|more
+tata|Tata|tata|tatasteel.com|more
+tcs|Tata Consultancy Services|tcs|tcs.com|more
+teal|Teal|teal|tealhq.com|more
+teamspeak|TeamSpeak|teamspeak|teamspeak.com|more
+ted|TED|ted|ted.com|more
+telegraph|Telegraph|telegraph|telegra.ph|more
+telenor|Telenor|telenor|telenor.no|more
+teratail|teratail|teratail|teratail.com|more
+termius|Termius|termius|termius.com|more
+testin|Testin|testin|testin.cn|more
+testrail|TestRail|testrail|testrail.com|more
+textpattern|Textpattern|textpattern|textpattern.com|more
+tga|TGA|tga|thegameawards.com|more
+thangs|Thangs|thangs|thangs.com|more
+theconversation|The Conversation|theconversation|theconversation.com|more
+thefinals|THE FINALS|thefinals|embark-studios.com|more
+theguardian|The Guardian|theguardian|theguardian.com|more
+theirishtimes|The Irish Times|theirishtimes|irishtimes.com|more
+themodelsresource|The Models Resource|themodelsresource|models-resource.com|more
+themoviedatabase|The Movie Database|themoviedatabase|themoviedb.org|more
+thenorthface|The North Face|thenorthface|thenorthface.com|more
+theodinproject|The Odin Project|theodinproject|theodinproject.com|more
+theplanetarysociety|The Planetary Society|theplanetarysociety|planetary.org|more
+thesoundsresource|The Sounds Resource|thesoundsresource|sounds-resource.com|more
+thespritersresource|The Spriters Resource|thespritersresource|spriters-resource.com|more
+thestorygraph|The StoryGraph|thestorygraph|thestorygraph.com|more
+thewashingtonpost|The Washington Post|thewashingtonpost|washingtonpost.com|more
+theweatherchannel|The Weather Channel|theweatherchannel|weather.com|more
+things|Things|things|culturedcode.com|more
+thinkpad|ThinkPad|thinkpad|lenovo.com|more
+thirdweb|thirdweb|thirdweb|thirdweb.com|more
+threadless|Threadless|threadless|threadless.com|more
+threads|Threads|threads|meta.com|more
+thumbtack|Thumbtack|thumbtack|thumbtack.com|more
+thurgauerkantonalbank|Thurgauer Kantonalbank|thurgauerkantonalbank|tkb.ch|more
+ticketmaster|Ticketmaster|ticketmaster|ticketmaster.com|more
+tickettailor|Ticket Tailor|tickettailor|tickettailor.com|more
+tidal|TIDAL|tidal|tidal.com|more
+tidb|TiDB|tidb|pingcap.com|more
+tiddlywiki|TiddlyWiki|tiddlywiki|tiddlywiki.com|more
+tietoevry|TietoEVRY|tietoevry|tietoevry.com|more
+tildapublishing|Tilda Publishing|tildapublishing|tilda.cc|more
+tile|Tile|tile|thetileapp.com|more
+tinder|Tinder|tinder|gotinder.com|more
+tindie|Tindie|tindie|tindie.com|more
+tinyletter|TinyLetter|tinyletter|tinyletter.com|more
+tldraw|tldraw|tldraw|tldraw.dev|more
+toggl|Toggl|toggl|toggl.com|more
+toggltrack|Toggl Track|toggltrack|toggl.com|more
+toll|Toll|toll|tollgroup.com|more
+tomorrowland|Tomorrowland|tomorrowland|tomorrowland.com|more
+tomtom|TomTom|tomtom|tomtom.com|more
+topcoder|Topcoder|topcoder|topcoder.com|more
+topdotgg|Top.gg|topdotgg|top.gg|more
+torbrowser|Tor Browser|torbrowser|styleguide.torproject.org|more
+torizon|Torizon|torizon|toradex.com|more
+totvs|TOTVS|totvs|marca.totvs.com|more
+tourbox|TourBox|tourbox|tourboxtech.com|more
+tower|Tower|tower|git-tower.com|more
+tplink|TP-Link|tplink|tp-link.com|more
+tradingview|TradingView|tradingview|tradingview.com|more
+trailforks|Trailforks|trailforks|trailforks.com|more
+trakt|Trakt|trakt|trakt.tv|more
+transportforireland|Transport for Ireland|transportforireland|transportforireland.ie|more
+transportforlondon|Transport for London|transportforlondon|tfl.gov.uk|more
+treehouse|Treehouse|treehouse|teamtreehouse.com|more
+trendmicro|Trend Micro|trendmicro|trendmicro.com|more
+trezor|Trezor|trezor|satoshilabs.visualbook.pro|more
+tricentis|Tricentis|tricentis|tricentis.com|more
+triller|Triller|triller|triller.co|more
+trillertv|TrillerTV|trillertv|fite.tv|more
+tripadvisor|Tripadvisor|tripadvisor|tripadvisor.mediaroom.com|more
+tripcom|Trip.com|tripdotcom|careers.trip.com|more
+trivago|trivago|trivago|company.trivago.com|more
+trivy|Trivy|trivy|aquasec.com|more
+trmnl|TRMNL|trmnl|trmnl.com|more
+trove|Trove|trove|trove.nla.gov.au|more
+trueup|TrueUp|trueup|trueup.io|more
+trulia|trulia|trulia|trulia.com|more
+trustpilot|Trustpilot|trustpilot|trustpilot.com|more
+tryhackme|TryHackMe|tryhackme|tryhackme.com|more
+tryitonline|Try It Online|tryitonline|tio.run|more
+tsnode|ts-node|tsnode|typestrong.org|more
+tui|TUI|tui|design.tui|more
+turbo|Turbo|turbo|turbo.hotwired.dev|more
+turkishairlines|Turkish Airlines|turkishairlines|turkishairlines.com|more
+tuxedocomputers|TUXEDO Computers|tuxedocomputers|tuxedocomputers.com|more
+tvtime|TV Time|tvtime|tvtime.com|more
+twenty|Twenty|twenty|twenty.com|more
+twinmotion|Twinmotion|twinmotion|twinmotion.com|more
+ty|ty|ty|astral.sh|more
+typer|Typer|typer|typer.tiangolo.com|more
+typo3|TYPO3|typo3|styleguide.typo3.com|more
+ubereats|Uber Eats|ubereats|uber.com|more
+ubiquiti|Ubiquiti|ubiquiti|ui.com|more
+ubisoft|Ubisoft|ubisoft|ubisoft.com|more
+ubuntumate|Ubuntu MATE|ubuntumate|ubuntu-mate.org|more
+udemy|Udemy|udemy|udemy.com|more
+udotsdotnews|U.S. News|udotsdotnews|usnews.com|more
+uikit|UIkit|uikit|getuikit.com|more
+uipath|UiPath|uipath|uipath.com|more
+ultralytics|Ultralytics|ultralytics|ultralytics.com|more
+umbrel|Umbrel|umbrel|umbrel.com|more
+uml|UML|uml|uml.org|more
+underarmour|Under Armour|underarmour|underarmour.com|more
+undertale|Undertale|undertale|undertale.com|more
+uniqlo|Uniqlo|uniqlo|uniqlo.com|more
+unitedairlines|United Airlines|unitedairlines|united.com|more
+unitednations|United Nations|unitednations|un.org|more
+unjs|UnJS|unjs|unjs.io|more
+unsplash|Unsplash|unsplash|unsplash.com|more
+unstop|Unstop|unstop|unstop.com|more
+upcloud|UpCloud|upcloud|upcloud.com|more
+uplabs|UpLabs|uplabs|uplabs.com|more
+upptime|Upptime|upptime|upptime.js.org|more
+ups|UPS|ups|ups.com|more
+uservoice|UserVoice|uservoice|uservoice.com|more
+usps|USPS|usps|usps.com|more
+uv|uv|uv|astral.sh|more
+v2ex|V2EX|v2ex|v2ex.com|more
+vaadin|Vaadin|vaadin|vaadin.com|more
+valve|Valve|valve|valvesoftware.com|more
+vapor|Vapor|vapor|vapor.codes|more
+vauxhall|Vauxhall|vauxhall|stellantis.com|more
+vectorworks|Vectorworks|vectorworks|vectorworks.net|more
+veeam|Veeam|veeam|veeam.com|more
+veepee|Veepee|veepee|veepee.fr|more
+vegas|VEGAS|vegas|vegascreativesoftware.com|more
+verdaccio|Verdaccio|verdaccio|verdaccio.org|more
+veritas|Veritas|veritas|my.veritas.com|more
+verizon|Verizon|verizon|verizondigitalmedia.com|more
+vespa|Vespa|vespa|piaggiogroup.com|more
+vfairs|vFairs|vfairs|vfairs.com|more
+viadeo|Viadeo|viadeo|viadeo.journaldunet.com|more
+viber|Viber|viber|viber.com|more
+victronenergy|Victron Energy|victronenergy|victronenergy.com|more
+vimeolivestream|Vimeo Livestream|vimeolivestream|livestream.com|more
+vinted|Vinted|vinted|vinted.com|more
+virginatlantic|Virgin Atlantic|virginatlantic|virginatlantic.com|more
+virtualbox|VirtualBox|virtualbox|virtualbox.org|more
+visualparadigm|Visual Paradigm|visualparadigm|forums.visual-paradigm.com|more
+visx|visx|visx|airbnb.io|more
+vivawallet|Viva Wallet|vivawallet|vivawallet.com|more
+vivino|Vivino|vivino|vivino.com|more
+vk|VK|vk|vk.com|more
+vlcmediaplayer|VLC media player|vlcmediaplayer|code.videolan.org|more
+vodafone|Vodafone|vodafone|web.vodafone.com.eg|more
+voidlinux|Void Linux|voidlinux|alpha.de.repo.voidlinux.org|more
+voipdotms|VoIP.ms|voipdotms|voip.ms|more
+volkswagen|Volkswagen|volkswagen|vw.com|more
+volvo|Volvo|volvo|volvocars.com|more
+vrchat|VRChat|vrchat|hello.vrchat.com|more
+vsco|VSCO|vsco|vsco.co|more
+vulkan|Vulkan|vulkan|khronos.org|more
+vyond|Vyond|vyond|vyond.com|more
+w3schools|W3Schools|w3schools|profile.w3schools.com|more
+wagmi|Wagmi|wagmi|wagmi.sh|more
+wakatime|WakaTime|wakatime|wakatime.com|more
+walletconnect|WalletConnect|walletconnect|walletconnect.com|more
+wantedly|Wantedly|wantedly|wantedlyinc.com|more
+warp|Warp|warp|warp.dev|more
+watchtower|Watchtower|watchtower|containrrr.dev|more
+wattpad|Wattpad|wattpad|company.wattpad.com|more
+wayland|Wayland|wayland|gitlab.freedesktop.org|more
+wazirx|WazirX|wazirx|wazirx.com|more
+weasyl|Weasyl|weasyl|weasyl.com|more
+webawesome|Web Awesome|webawesome|fontawesome.com|more
+webdotde|WEB.DE|webdotde|web.de|more
+webgl|WebGL|webgl|khronos.org|more
+webgpu|WebGPU|webgpu|w3.org|more
+webmoney|WebMoney|webmoney|webmoney.ru|more
+webtoon|WEBTOON|webtoon|webtoons.com|more
+wegame|WeGame|wegame|wegame.com.cn|more
+wellfound|Wellfound|wellfound|wellfound.com|more
+weread|WeRead|weread|weread.qq.com|more
+westernunion|Western Union|westernunion|westernunion.com|more
+wetransfer|WeTransfer|wetransfer|wetransfer.com|more
+what3words|what3words|what3words|what3words.com|more
+wheniwork|When I Work|wheniwork|wheniwork.com|more
+winamp|Winamp|winamp|winamp.com|more
+wine|Wine|wine|gitlab.winehq.org|more
+wipro|Wipro|wipro|wipro.com|more
+wish|Wish|wish|wish.com|more
+wistia|Wistia|wistia|wistia.com|more
+wolfram|Wolfram|wolfram|company.wolfram.com|more
+wolframlanguage|Wolfram Language|wolframlanguage|company.wolfram.com|more
+wolframmathematica|Wolfram Mathematica|wolframmathematica|company.wolfram.com|more
+wondersharefilmora|Wondershare Filmora|wondersharefilmora|filmora.wondershare.com|more
+woo|Woo|woo|woocommerce.com|more
+woocommerce|WooCommerce|woocommerce|woocommerce.com|more
+workplace|Workplace|workplace|meta.com|more
+worldhealthorganization|World Health Organization|worldhealthorganization|who.int|more
+wpengine|WP Engine|wpengine|wpengine.com|more
+wprocket|WP Rocket|wprocket|wp-rocket.me|more
+writedotas|Write.as|writedotas|write.as|more
+wwise|Wwise|wwise|audiokinetic.com|more
+wyze|Wyze|wyze|wyze.com|more
+xampp|XAMPP|xampp|apachefriends.org|more
+xdadevelopers|XDA Developers|xdadevelopers|xda-developers.com|more
+xero|Xero|xero|xero.com|more
+xfce|XFCE|xfce|xfce.org|more
+xiaomi|Xiaomi|xiaomi|mi.com|more
+xing|Xing|xing|dev.xing.com|more
+xml|XML|xml|w3.org|more
+xrp|XRP|xrp|xrpl.org|more
+xsplit|XSplit|xsplit|xsplit.com|more
+yale|Yale|yale|yalehome.com|more
+yamahacorporation|Yamaha Corporation|yamahacorporation|yamaha.com|more
+yandexcloud|Yandex Cloud|yandexcloud|cloud.yandex.com|more
+ycombinator|Y Combinator|ycombinator|ycombinator.com|more
+yeti|Yeti|yeti|yeti.com|more
+yii|Yii|yii|yiiframework.com|more
+yoast|Yoast|yoast|yoast.com|more
+yolo|YOLO|yolo|ultralytics.com|more
+yr|Yr|yr|yr.no|more
+yubico|Yubico|yubico|yubico.com|more
+zaim|Zaim|zaim|zaim.net|more
+zalando|Zalando|zalando|zalando.co.uk|more
+zap|ZAP|zap|zaproxy.org|more
+zara|Zara|zara|zara.com|more
+zazzle|Zazzle|zazzle|zazzle.com|more
+zcash|Zcash|zcash|z.cash|more
+zdf|ZDF|zdf|zdf.de|more
+zebpay|ZebPay|zebpay|zebpay.com|more
+zebratechnologies|Zebra Technologies|zebratechnologies|zebra.com|more
+zelle|Zelle|zelle|zellepay.com|more
+zenn|Zenn|zenn|zenn.dev|more
+zensar|Zensar|zensar|zensar.com|more
+zerodha|Zerodha|zerodha|zerodha.com|more
+zettlr|Zettlr|zettlr|zettlr.com|more
+zhihu|Zhihu|zhihu|zhihu.com|more
+zigbee|Zigbee|zigbee|csa-iot.org|more
+ziggo|Ziggo|ziggo|ziggosport.nl|more
+zillow|Zillow|zillow|zillow.com|more
+zingat|Zingat|zingat|zingat.com|more
+zoiper|Zoiper|zoiper|zoiper.com|more
+zomato|Zomato|zomato|zomato.com|more
+zotero|Zotero|zotero|zotero.org|more
+zyte|Zyte|zyte|zyte.com|more

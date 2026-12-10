@@ -1,0 +1,402 @@
+# key|Display name|Simple Icons slug|domain|group
+# 400 presets. Keys are valid JS identifiers. Slugs are checked against react-icons at gen time.
+preact|Preact|preact|preactjs.com|frontend
+alpinejs|Alpine.js|alpinedotjs|alpinejs.dev|frontend
+emberjs|Ember.js|emberdotjs|emberjs.com|frontend
+jquery|jQuery|jquery|jquery.com|frontend
+lit|Lit|lit|lit.dev|frontend
+stencil|Stencil|stencil|stenciljs.com|frontend
+gatsby|Gatsby|gatsby|gatsbyjs.com|frontend
+eleventy|Eleventy|eleventy|11ty.dev|frontend
+hugo|Hugo|hugo|gohugo.io|frontend
+jekyll|Jekyll|jekyll|jekyllrb.com|frontend
+docusaurus|Docusaurus|docusaurus|docusaurus.io|frontend
+storybook|Storybook|storybook|storybook.js.org|frontend
+redux|Redux|redux|redux.js.org|frontend
+reactrouter|React Router|reactrouter|reactrouter.com|frontend
+reactquery|TanStack Query|reactquery|tanstack.com/query|frontend
+threejs|Three.js|threedotjs|threejs.org|frontend
+chartjs|Chart.js|chartdotjs|chartjs.org|frontend
+framer|Framer|framer|framer.com|frontend
+sass|Sass|sass|sass-lang.com|frontend
+postcss|PostCSS|postcss|postcss.org|frontend
+styledcomponents|styled-components|styledcomponents|styled-components.com|frontend
+mui|MUI|mui|mui.com|frontend
+chakraui|Chakra UI|chakraui|chakra-ui.com|frontend
+antdesign|Ant Design|antdesign|ant.design|frontend
+daisyui|daisyUI|daisyui|daisyui.com|frontend
+radixui|Radix UI|radixui|radix-ui.com|frontend
+bulma|Bulma|bulma|bulma.io|frontend
+mantine|Mantine|mantine|mantine.dev|frontend
+babel|Babel|babel|babeljs.io|frontend
+rollupjs|Rollup|rollupdotjs|rollupjs.org|frontend
+esbuild|esbuild|esbuild|esbuild.github.io|frontend
+turborepo|Turborepo|turborepo|turborepo.dev|frontend
+nx|Nx|nx|nx.dev|frontend
+vuetify|Vuetify|vuetify|vuetifyjs.com|frontend
+quasar|Quasar|quasar|quasar.dev|frontend
+ionic|Ionic|ionic|ionicframework.com|frontend
+capacitor|Capacitor|capacitor|capacitorjs.com|frontend
+electron|Electron|electron|electronjs.org|frontend
+tauri|Tauri|tauri|tauri.app|frontend
+html5|HTML5|html5|developer.mozilla.org/docs/Web/HTML|frontend
+css|CSS|css|developer.mozilla.org/docs/Web/CSS|frontend
+webassembly|WebAssembly|webassembly|webassembly.org|frontend
+trpc|tRPC|trpc|trpc.io|frontend
+zod|Zod|zod|zod.dev|frontend
+axios|Axios|axios|axios-http.com|frontend
+mobx|MobX|mobx|mobx.js.org|frontend
+rxjs|RxJS|reactivex|rxjs.dev|frontend
+leaflet|Leaflet|leaflet|leafletjs.com|frontend
+mapbox|Mapbox|mapbox|mapbox.com|frontend
+biome|Biome|biome|biomejs.dev|frontend
+prettier|Prettier|prettier|prettier.io|frontend
+stylelint|Stylelint|stylelint|stylelint.io|frontend
+wix|Wix|wix|wix.com|frontend
+webflow|Webflow|webflow|webflow.com|frontend
+shopify|Shopify|shopify|shopify.com|frontend
+androidstudio|Android Studio|androidstudio|developer.android.com/studio|mobile
+android|Android|android|android.com|mobile
+ios|iOS|ios|apple.com/ios|mobile
+xcode|Xcode|xcode|developer.apple.com/xcode|mobile
+dart|Dart|dart|dart.dev|mobile
+nativescript|NativeScript|nativescript|nativescript.org|mobile
+jetpackcompose|Jetpack Compose|jetpackcompose|developer.android.com/compose|mobile
+fastlane|Fastlane|fastlane|fastlane.tools|mobile
+googleplay|Google Play|googleplay|play.google.com|mobile
+appstore|App Store|appstore|apple.com/app-store|mobile
+revenuecat|RevenueCat|revenuecat|revenuecat.com|mobile
+unity|Unity|unity|unity.com|mobile
+unrealengine|Unreal Engine|unrealengine|unrealengine.com|mobile
+godotengine|Godot Engine|godotengine|godotengine.org|mobile
+flask|Flask|flask|flask.palletsprojects.com|backend
+symfony|Symfony|symfony|symfony.com|backend
+spring|Spring|spring|spring.io|backend
+springboot|Spring Boot|springboot|spring.io/projects/spring-boot|backend
+gin|Gin|gin|gin-gonic.com|backend
+phoenix|Phoenix|phoenixframework|phoenixframework.org|backend
+elixir|Elixir|elixir|elixir-lang.org|backend
+erlang|Erlang|erlang|erlang.org|backend
+scala|Scala|scala|scala-lang.org|backend
+clojure|Clojure|clojure|clojure.org|backend
+haskell|Haskell|haskell|haskell.org|backend
+ocaml|OCaml|ocaml|ocaml.org|backend
+zig|Zig|zig|ziglang.org|backend
+julia|Julia|julia|julialang.org|backend
+r|R|r|r-project.org|backend
+perl|Perl|perl|perl.org|backend
+lua|Lua|lua|lua.org|backend
+cplusplus|C++|cplusplus|isocpp.org|backend
+c|C|c|en.cppreference.com/w/c|backend
+gnubash|Bash|gnubash|gnu.org/software/bash|backend
+webrtc|WebRTC|webrtc|webrtc.org|backend
+socketio|Socket.IO|socketdotio|socket.io|backend
+apollographql|Apollo GraphQL|apollographql|apollographql.com|backend
+openapiinitiative|OpenAPI|openapiinitiative|openapis.org|backend
+swagger|Swagger|swagger|swagger.io|backend
+kong|Kong|kong|konghq.com|backend
+traefikproxy|Traefik|traefikproxy|traefik.io|backend
+caddy|Caddy|caddy|caddyserver.com|backend
+apache|Apache|apache|apache.org|backend
+tomcat|Apache Tomcat|apachetomcat|tomcat.apache.org|backend
+rabbitmq|RabbitMQ|rabbitmq|rabbitmq.com|backend
+apachekafka|Apache Kafka|apachekafka|kafka.apache.org|backend
+nats|NATS|natsdotio|nats.io|backend
+celery|Celery|celery|docs.celeryq.dev|backend
+pydantic|Pydantic|pydantic|pydantic.dev|backend
+sqlalchemy|SQLAlchemy|sqlalchemy|sqlalchemy.org|backend
+adonisjs|AdonisJS|adonisjs|adonisjs.com|backend
+koajs|Koa|koa|koajs.com|backend
+fastify|Fastify|fastify|fastify.dev|backend
+cloudflareworkers|Cloudflare Workers|cloudflareworkers|workers.cloudflare.com|backend
+cockroachdb|CockroachDB|cockroachlabs|cockroachlabs.com|database
+clickhouse|ClickHouse|clickhouse|clickhouse.com|database
+duckdb|DuckDB|duckdb|duckdb.org|database
+elasticsearch|Elasticsearch|elasticsearch|elastic.co/elasticsearch|database
+opensearch|OpenSearch|opensearch|opensearch.org|database
+meilisearch|Meilisearch|meilisearch|meilisearch.com|database
+algolia|Algolia|algolia|algolia.com|database
+neo4j|Neo4j|neo4j|neo4j.com|database
+cassandra|Apache Cassandra|apachecassandra|cassandra.apache.org|database
+couchdb|Apache CouchDB|apachecouchdb|couchdb.apache.org|database
+influxdb|InfluxDB|influxdb|influxdata.com|database
+timescaledb|Timescale|timescale|timescale.com|database
+snowflake|Snowflake|snowflake|snowflake.com|database
+databricks|Databricks|databricks|databricks.com|database
+bigquery|BigQuery|googlebigquery|cloud.google.com/bigquery|database
+appwrite|Appwrite|appwrite|appwrite.io|database
+pocketbase|PocketBase|pocketbase|pocketbase.io|database
+hasura|Hasura|hasura|hasura.io|database
+directus|Directus|directus|directus.io|database
+airtable|Airtable|airtable|airtable.com|database
+couchbase|Couchbase|couchbase|couchbase.com|database
+surrealdb|SurrealDB|surrealdb|surrealdb.com|database
+typeorm|TypeORM|typeorm|typeorm.io|database
+sequelize|Sequelize|sequelize|sequelize.org|database
+mongoose|Mongoose|mongoose|mongoosejs.com|database
+apacheairflow|Apache Airflow|apacheairflow|airflow.apache.org|database
+apachespark|Apache Spark|apachespark|spark.apache.org|database
+apacheflink|Apache Flink|apacheflink|flink.apache.org|database
+apachehadoop|Apache Hadoop|apachehadoop|hadoop.apache.org|database
+metabase|Metabase|metabase|metabase.com|database
+looker|Looker|looker|cloud.google.com/looker|database
+redash|Redash|redash|redash.io|database
+cloudflarepages|Cloudflare Pages|cloudflarepages|pages.cloudflare.com|hosting
+githubpages|GitHub Pages|githubpages|pages.github.com|hosting
+koyeb|Koyeb|koyeb|koyeb.com|hosting
+hetzner|Hetzner|hetzner|hetzner.com|hosting
+vultr|Vultr|vultr|vultr.com|hosting
+ovhcloud|OVHcloud|ovh|ovhcloud.com|hosting
+scaleway|Scaleway|scaleway|scaleway.com|hosting
+hostinger|Hostinger|hostinger|hostinger.com|hosting
+namecheap|Namecheap|namecheap|namecheap.com|hosting
+godaddy|GoDaddy|godaddy|godaddy.com|hosting
+porkbun|Porkbun|porkbun|porkbun.com|hosting
+bunny|bunny.net|bunnydotnet|bunny.net|hosting
+fastly|Fastly|fastly|fastly.com|hosting
+akamai|Akamai|akamai|akamai.com|hosting
+backblaze|Backblaze|backblaze|backblaze.com|hosting
+wasabi|Wasabi|wasabi|wasabi.com|hosting
+cpanel|cPanel|cpanel|cpanel.net|hosting
+plesk|Plesk|plesk|plesk.com|hosting
+alibabacloud|Alibaba Cloud|alibabacloud|alibabacloud.com|hosting
+openstack|OpenStack|openstack|openstack.org|hosting
+proxmox|Proxmox|proxmox|proxmox.com|hosting
+vmware|VMware|vmware|vmware.com|hosting
+coolify|Coolify|coolify|coolify.io|hosting
+vagrant|Vagrant|vagrant|vagrantup.com|devops
+podman|Podman|podman|podman.io|devops
+helm|Helm|helm|helm.sh|devops
+argo|Argo|argo|argoproj.github.io|devops
+istio|Istio|istio|istio.io|devops
+prometheus|Prometheus|prometheus|prometheus.io|devops
+grafana|Grafana|grafana|grafana.com|devops
+opentelemetry|OpenTelemetry|opentelemetry|opentelemetry.io|devops
+newrelic|New Relic|newrelic|newrelic.com|devops
+splunk|Splunk|splunk|splunk.com|devops
+pagerduty|PagerDuty|pagerduty|pagerduty.com|devops
+elastic|Elastic|elastic|elastic.co|devops
+kibana|Kibana|kibana|elastic.co/kibana|devops
+logstash|Logstash|logstash|elastic.co/logstash|devops
+jaeger|Jaeger|jaeger|jaegertracing.io|devops
+circleci|CircleCI|circleci|circleci.com|devops
+jenkins|Jenkins|jenkins|jenkins.io|devops
+travisci|Travis CI|travisci|travis-ci.com|devops
+teamcity|TeamCity|teamcity|jetbrains.com/teamcity|devops
+gitea|Gitea|gitea|gitea.com|devops
+forgejo|Forgejo|forgejo|forgejo.org|devops
+sonarqube|SonarQube|sonarqubeserver|sonarsource.com/products/sonarqube|devops
+snyk|Snyk|snyk|snyk.io|devops
+dependabot|Dependabot|dependabot|github.com/dependabot|devops
+renovate|Renovate|renovate|docs.renovatebot.com|devops
+codecov|Codecov|codecov|codecov.io|devops
+yarn|Yarn|yarn|yarnpkg.com|devops
+pypi|PyPI|pypi|pypi.org|devops
+homebrew|Homebrew|homebrew|brew.sh|devops
+nixos|NixOS|nixos|nixos.org|devops
+pulumi|Pulumi|pulumi|pulumi.com|devops
+openshift|Red Hat OpenShift|redhatopenshift|redhat.com/openshift|devops
+rancher|Rancher|rancher|rancher.com|devops
+portainer|Portainer|portainer|portainer.io|devops
+vault|Vault|vault|vaultproject.io|devops
+puppeteer|Puppeteer|puppeteer|pptr.dev|testing
+selenium|Selenium|selenium|selenium.dev|testing
+testinglibrary|Testing Library|testinglibrary|testing-library.com|testing
+mocha|Mocha|mocha|mochajs.org|testing
+chai|Chai|chai|chaijs.com|testing
+junit5|JUnit 5|junit5|junit.org/junit5|testing
+pytest|pytest|pytest|pytest.org|testing
+k6|Grafana k6|k6|k6.io|testing
+locust|Locust|locust|locust.io|testing
+mockserviceworker|Mock Service Worker|mockserviceworker|mswjs.io|testing
+chromatic|Chromatic|chromatic|chromatic.com|testing
+saucelabs|Sauce Labs|saucelabs|saucelabs.com|testing
+lighthouse|Lighthouse|lighthouse|developer.chrome.com/docs/lighthouse|testing
+webdriverio|WebdriverIO|webdriverio|webdriver.io|testing
+appium|Appium|appium|appium.io|testing
+claude|Claude|claude|claude.ai|ai
+googlegemini|Google Gemini|googlegemini|gemini.google.com|ai
+mistralai|Mistral AI|mistralai|mistral.ai|ai
+perplexity|Perplexity|perplexity|perplexity.ai|ai
+meta|Meta|meta|meta.com|ai
+nvidia|NVIDIA|nvidia|nvidia.com|ai
+langchain|LangChain|langchain|langchain.com|ai
+pytorch|PyTorch|pytorch|pytorch.org|ai
+tensorflow|TensorFlow|tensorflow|tensorflow.org|ai
+keras|Keras|keras|keras.io|ai
+scikitlearn|scikit-learn|scikitlearn|scikit-learn.org|ai
+numpy|NumPy|numpy|numpy.org|ai
+pandas|pandas|pandas|pandas.pydata.org|ai
+jupyter|Jupyter|jupyter|jupyter.org|ai
+kaggle|Kaggle|kaggle|kaggle.com|ai
+opencv|OpenCV|opencv|opencv.org|ai
+onnx|ONNX|onnx|onnx.ai|ai
+wandb|Weights & Biases|weightsandbiases|wandb.ai|ai
+mlflow|MLflow|mlflow|mlflow.org|ai
+replicate|Replicate|replicate|replicate.com|ai
+elevenlabs|ElevenLabs|elevenlabs|elevenlabs.io|ai
+githubcopilot|GitHub Copilot|githubcopilot|github.com/features/copilot|ai
+cursor|Cursor|cursor|cursor.com|ai
+windsurf|Windsurf|windsurf|windsurf.com|ai
+qdrant|Qdrant|qdrant|qdrant.tech|ai
+deepseek|DeepSeek|deepseek|deepseek.com|ai
+mcp|Model Context Protocol|modelcontextprotocol|modelcontextprotocol.io|ai
+n8n|n8n|n8n|n8n.io|ai
+zapier|Zapier|zapier|zapier.com|services
+makecom|Make|make|make.com|services
+ifttt|IFTTT|ifttt|ifttt.com|services
+mailgun|Mailgun|mailgun|mailgun.com|services
+mailchimp|Mailchimp|mailchimp|mailchimp.com|services
+brevo|Brevo|brevo|brevo.com|services
+loops|Loops|loops|loops.so|services
+pusher|Pusher|pusher|pusher.com|services
+livekit|LiveKit|livekit|livekit.io|services
+agora|Agora|agora|agora.io|services
+zoom|Zoom|zoom|zoom.com|services
+googlemeet|Google Meet|googlemeet|meet.google.com|services
+cloudinary|Cloudinary|cloudinary|cloudinary.com|services
+paddle|Paddle|paddle|paddle.com|payments
+wise|Wise|wise|wise.com|payments
+square|Square|square|squareup.com|payments
+adyen|Adyen|adyen|adyen.com|payments
+klarna|Klarna|klarna|klarna.com|payments
+razorpay|Razorpay|razorpay|razorpay.com|payments
+braintree|Braintree|braintree|braintreepayments.com|payments
+gumroad|Gumroad|gumroad|gumroad.com|payments
+patreon|Patreon|patreon|patreon.com|payments
+kofi|Ko-fi|kofi|ko-fi.com|payments
+buymeacoffee|Buy Me a Coffee|buymeacoffee|buymeacoffee.com|payments
+githubsponsors|GitHub Sponsors|githubsponsors|github.com/sponsors|payments
+opencollective|Open Collective|opencollective|opencollective.com|payments
+bitcoin|Bitcoin|bitcoin|bitcoin.org|payments
+ethereum|Ethereum|ethereum|ethereum.org|payments
+solana|Solana|solana|solana.com|payments
+okta|Okta|okta|okta.com|security
+keycloak|Keycloak|keycloak|keycloak.org|security
+betterauth|Better Auth|betterauth|better-auth.com|security
+lastpass|LastPass|lastpass|lastpass.com|security
+bitwarden|Bitwarden|bitwarden|bitwarden.com|security
+onepassword|1Password|1password|1password.com|security
+letsencrypt|Let's Encrypt|letsencrypt|letsencrypt.org|security
+openssl|OpenSSL|openssl|openssl.org|security
+wireguard|WireGuard|wireguard|wireguard.com|security
+openvpn|OpenVPN|openvpn|openvpn.net|security
+tailscale|Tailscale|tailscale|tailscale.com|security
+nordvpn|NordVPN|nordvpn|nordvpn.com|security
+protonvpn|Proton VPN|protonvpn|protonvpn.com|security
+protonmail|Proton Mail|protonmail|proton.me/mail|security
+signal|Signal|signal|signal.org|security
+tor|Tor|torproject|torproject.org|security
+kalilinux|Kali Linux|kalilinux|kali.org|security
+metasploit|Metasploit|metasploit|metasploit.com|security
+owasp|OWASP|owasp|owasp.org|security
+plausible|Plausible|plausibleanalytics|plausible.io|analytics
+googleanalytics|Google Analytics|googleanalytics|analytics.google.com|analytics
+googletagmanager|Google Tag Manager|googletagmanager|tagmanager.google.com|analytics
+mixpanel|Mixpanel|mixpanel|mixpanel.com|analytics
+hotjar|Hotjar|hotjar|hotjar.com|analytics
+matomo|Matomo|matomo|matomo.org|analytics
+umami|Umami|umami|umami.is|analytics
+fathom|Fathom|fathom|usefathom.com|analytics
+rollbar|Rollbar|rollbar|rollbar.com|analytics
+uptimekuma|Uptime Kuma|uptimekuma|uptime.kuma.pet|analytics
+telegram|Telegram|telegram|telegram.org|communication
+whatsapp|WhatsApp|whatsapp|whatsapp.com|communication
+matrix|Matrix|matrix|matrix.org|communication
+element|Element|element|element.io|communication
+mattermost|Mattermost|mattermost|mattermost.com|communication
+rocketdotchat|Rocket.Chat|rocketdotchat|rocket.chat|communication
+zulip|Zulip|zulip|zulip.com|communication
+intercom|Intercom|intercom|intercom.com|communication
+zendesk|Zendesk|zendesk|zendesk.com|communication
+hubspot|HubSpot|hubspot|hubspot.com|communication
+gmail|Gmail|gmail|mail.google.com|communication
+thunderbird|Thunderbird|thunderbird|thunderbird.net|communication
+notion|Notion|notion|notion.com|productivity
+obsidian|Obsidian|obsidian|obsidian.md|productivity
+linear|Linear|linear|linear.app|productivity
+jira|Jira|jira|atlassian.com/software/jira|productivity
+confluence|Confluence|confluence|atlassian.com/software/confluence|productivity
+trello|Trello|trello|trello.com|productivity
+asana|Asana|asana|asana.com|productivity
+clickup|ClickUp|clickup|clickup.com|productivity
+basecamp|Basecamp|basecamp|basecamp.com|productivity
+todoist|Todoist|todoist|todoist.com|productivity
+evernote|Evernote|evernote|evernote.com|productivity
+logseq|Logseq|logseq|logseq.com|productivity
+googledrive|Google Drive|googledrive|drive.google.com|productivity
+googlecalendar|Google Calendar|googlecalendar|calendar.google.com|productivity
+googledocs|Google Docs|googledocs|docs.google.com|productivity
+googlesheets|Google Sheets|googlesheets|sheets.google.com|productivity
+dropbox|Dropbox|dropbox|dropbox.com|productivity
+nextcloud|Nextcloud|nextcloud|nextcloud.com|productivity
+calendly|Calendly|calendly|calendly.com|productivity
+typeform|Typeform|typeform|typeform.com|productivity
+miro|Miro|miro|miro.com|productivity
+sketch|Sketch|sketch|sketch.com|design
+inkscape|Inkscape|inkscape|inkscape.org|design
+gimp|GIMP|gimp|gimp.org|design
+blender|Blender|blender|blender.org|design
+krita|Krita|krita|krita.org|design
+davinciresolve|DaVinci Resolve|davinciresolve|blackmagicdesign.com/products/davinciresolve|design
+obsstudio|OBS Studio|obsstudio|obsproject.com|design
+googlefonts|Google Fonts|googlefonts|fonts.google.com|design
+fontawesome|Font Awesome|fontawesome|fontawesome.com|design
+iconify|Iconify|iconify|iconify.design|design
+lottiefiles|LottieFiles|lottiefiles|lottiefiles.com|design
+rive|Rive|rive|rive.app|design
+penpot|Penpot|penpot|penpot.app|design
+linux|Linux|linux|kernel.org|os
+ubuntu|Ubuntu|ubuntu|ubuntu.com|os
+debian|Debian|debian|debian.org|os
+fedora|Fedora|fedora|fedoraproject.org|os
+archlinux|Arch Linux|archlinux|archlinux.org|os
+redhat|Red Hat|redhat|redhat.com|os
+opensuse|openSUSE|opensuse|opensuse.org|os
+alpinelinux|Alpine Linux|alpinelinux|alpinelinux.org|os
+freebsd|FreeBSD|freebsd|freebsd.org|os
+macos|macOS|macos|apple.com/macos|os
+apple|Apple|apple|apple.com|os
+raspberrypi|Raspberry Pi|raspberrypi|raspberrypi.com|os
+arduino|Arduino|arduino|arduino.cc|os
+espressif|Espressif|espressif|espressif.com|os
+vscodium|VSCodium|vscodium|vscodium.com|editors
+jetbrains|JetBrains|jetbrains|jetbrains.com|editors
+intellijidea|IntelliJ IDEA|intellijidea|jetbrains.com/idea|editors
+pycharm|PyCharm|pycharm|jetbrains.com/pycharm|editors
+webstorm|WebStorm|webstorm|jetbrains.com/webstorm|editors
+phpstorm|PhpStorm|phpstorm|jetbrains.com/phpstorm|editors
+goland|GoLand|goland|jetbrains.com/go|editors
+rider|Rider|rider|jetbrains.com/rider|editors
+datagrip|DataGrip|datagrip|jetbrains.com/datagrip|editors
+neovim|Neovim|neovim|neovim.io|editors
+vim|Vim|vim|vim.org|editors
+sublimetext|Sublime Text|sublimetext|sublimetext.com|editors
+helix|Helix|helix|helix-editor.com|editors
+eclipseide|Eclipse IDE|eclipseide|eclipse.org|editors
+netbeans|Apache NetBeans|apachenetbeanside|netbeans.apache.org|editors
+codesandbox|CodeSandbox|codesandbox|codesandbox.io|editors
+stackblitz|StackBlitz|stackblitz|stackblitz.com|editors
+replit|Replit|replit|replit.com|editors
+bruno|Bruno|bruno|usebruno.com|backend
+stackoverflow|Stack Overflow|stackoverflow|stackoverflow.com|community
+reddit|Reddit|reddit|reddit.com|community
+x|X|x|x.com|community
+bluesky|Bluesky|bluesky|bsky.app|community
+mastodon|Mastodon|mastodon|joinmastodon.org|community
+medium|Medium|medium|medium.com|community
+devdotto|Dev.to|devdotto|dev.to|community
+hashnode|Hashnode|hashnode|hashnode.com|community
+substack|Substack|substack|substack.com|community
+ghost|Ghost|ghost|ghost.org|cms
+contentful|Contentful|contentful|contentful.com|cms
+prismic|Prismic|prismic|prismic.io|cms
+storyblok|Storyblok|storyblok|storyblok.com|cms
+payloadcms|Payload|payloadcms|payloadcms.com|cms
+keystonejs|KeystoneJS|keystone|keystonejs.com|cms
+drupal|Drupal|drupal|drupal.org|cms
+joomla|Joomla|joomla|joomla.org|cms
+craftcms|Craft CMS|craftcms|craftcms.com|cms
+tinacms|TinaCMS|tina|tina.io|cms
+decapcms|Decap CMS|decapcms|decapcms.org|cms
+contentstack|Contentstack|contentstack|contentstack.com|cms

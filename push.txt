@@ -1,0 +1,19 @@
+Force
+git config --global user.name "arifinson"
+git config --global user.email "arifiinson.dev@gmail.com"
+git init
+git add .
+git commit -m "Initial commit Brand Icons"
+git branch -M main
+git remote add origin https://github.com/arifinson/brand-icons.git
+git push -u origin main --force
+
+Normal
+git config --global user.name "arifinson"
+git config --global user.email "arifiinson.dev@gmail.com"
+git init
+git add .
+git commit -m "Initial commit Brand Icons"
+git branch -M main
+git remote add origin https://github.com/telosforgeinc/brand-icons.git
+git push -u origin main

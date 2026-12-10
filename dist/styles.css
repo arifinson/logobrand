@@ -1,0 +1,177 @@
+.bi {
+  --bi-bg: #141414;
+  --bi-color: #737373;
+  --bi-hover: #fff;
+  --bi-line: rgba(255, 255, 255, 0.1);
+  --bi-cols: 6;
+  --bi-cols-md: 3;
+  --bi-cols-sm: 2;
+  --bi-icon: 24px;
+  --bi-speed: 40s;
+  --bi-gap: 56px;
+  box-sizing: border-box;
+  background: var(--bi-bg);
+  padding: 48px 0;
+}
+.bi *, .bi *::before, .bi *::after { box-sizing: border-box; }
+
+.bi[data-theme="light"] {
+  --bi-bg: #fff;
+  --bi-color: #8a8a8a;
+  --bi-hover: #111;
+  --bi-line: rgba(0, 0, 0, 0.1);
+}
+@media (prefers-color-scheme: light) {
+  .bi[data-theme="auto"] {
+    --bi-bg: #fff;
+    --bi-color: #8a8a8a;
+    --bi-hover: #111;
+    --bi-line: rgba(0, 0, 0, 0.1);
+  }
+}
+.bi[data-theme="transparent"] {
+  --bi-bg: transparent;
+  --bi-color: inherit;
+  --bi-hover: inherit;
+  --bi-line: rgba(128, 128, 128, 0.3);
+}
+.bi[data-transparent="true"] { --bi-bg: transparent; }
+.bi[data-theme="transparent"] .bi-item { opacity: 0.55; }
+.bi[data-theme="transparent"] a.bi-item:focus-visible,
+.bi[data-theme="transparent"] a.bi-item:active { opacity: 1; }
+/* Hover only where a pointer can really hover. On touch screens a tap leaves :hover stuck until the next tap. */
+@media (hover: hover) and (pointer: fine) {
+  .bi[data-theme="transparent"] .bi-item:hover { opacity: 1; }
+}
+
+.bi-wall { border-block: 1px solid var(--bi-line); }
+.bi[data-bordered="false"] .bi-wall { border: 0; }
+
+/* grid */
+.bi-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 48px;
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 48px 16px;
+  list-style: none;
+}
+.bi-list > li {
+  display: flex;
+  flex: 0 0 calc(100% / var(--bi-cols-sm));
+  justify-content: center;
+  min-width: 0;
+  padding-inline: 8px;
+}
+@media (min-width: 640px) {
+  .bi-list > li { flex-basis: calc(100% / var(--bi-cols-md)); }
+}
+@media (min-width: 1024px) {
+  .bi-list > li { flex-basis: calc(100% / var(--bi-cols)); }
+}
+
+/* item */
+.bi-item {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--bi-icon) / 3);
+  max-width: 100%;
+  color: var(--bi-color);
+  font-size: calc(var(--bi-icon) * 0.75);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.15s, opacity 0.15s;
+}
+@media (hover: hover) and (pointer: fine) {
+  .bi-item:hover { color: var(--bi-hover); }
+  .bi-item:hover .bi-icon img { filter: none; opacity: 1; }
+}
+a.bi-item:active { color: var(--bi-hover); }
+a.bi-item:active .bi-icon img { filter: none; opacity: 1; }
+a.bi-item:focus-visible {
+  color: var(--bi-hover);
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.bi-icon {
+  display: inline-flex;
+  flex: none;
+  width: var(--bi-icon);
+  height: var(--bi-icon);
+}
+.bi-icon svg, .bi-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.bi-icon img { filter: grayscale(1); opacity: 0.6; transition: filter 0.15s, opacity 0.15s; }
+a.bi-item:focus-visible .bi-icon img { filter: none; opacity: 1; }
+.bi-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+/* long names wrap in the grid instead of being cut off */
+.bi-list .bi-name { white-space: normal; }
+
+/* marquee */
+.bi-marquee {
+  direction: ltr;
+  overflow: hidden;
+  padding: 48px 0;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent);
+}
+.bi-track {
+  display: flex;
+  width: max-content;
+  animation: bi-scroll var(--bi-speed) linear infinite;
+}
+.bi[data-reverse="true"] .bi-track { animation-direction: reverse; }
+/*
+ * Pause rules. A touch tap leaves :hover and :focus-within "stuck" on the tapped logo, which froze the
+ * marquee until the next tap somewhere else. So: hover pauses only on devices that can really hover,
+ * and focus pauses only for keyboard focus (:focus-visible), which a tap never triggers.
+ */
+@media (hover: hover) and (pointer: fine) {
+  .bi:not([data-pause="false"]) .bi-marquee:hover .bi-track { animation-play-state: paused; }
+}
+.bi-track:has(:focus-visible) { animation-play-state: paused; }
+@supports not selector(:has(*)) {
+  @media (hover: hover) and (pointer: fine) {
+    .bi-marquee:focus-within .bi-track { animation-play-state: paused; }
+  }
+}
+.bi-unit {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--bi-gap);
+  margin: 0;
+  padding: 0 var(--bi-gap) 0 0;
+  list-style: none;
+}
+.bi-unit > li { flex: none; }
+@keyframes bi-scroll {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce), print {
+  .bi-marquee { -webkit-mask-image: none; mask-image: none; }
+  .bi-track {
+    display: block;
+    width: auto;
+    animation: none;
+  }
+  .bi-unit {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px var(--bi-gap);
+    max-width: 1152px;
+    margin-inline: auto;
+    padding: 0 16px;
+  }
+  .bi-unit[aria-hidden="true"] { display: none; }
+}
