@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1
+- Fix: `url` values starting with `./`, `../` or `?` are now rendered as links, as the docs already said. Before, only `/path` and `#anchor` worked. Unsafe links (`javascript:`, `data:`, `//host`, bare hosts) are still blocked.
+
 ## 1.0.0
 - First release.
 - `BrandIcons` component: grid or endless marquee, `display="cover"` (logo with name) or `"icon"` (logo only), `transparent` background, themes `dark`, `light`, `auto`, `transparent`. No heading is rendered; write your own above the component.

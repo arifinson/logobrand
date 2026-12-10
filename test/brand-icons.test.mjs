@@ -53,7 +53,7 @@ test("blocks unsafe URLs but keeps safe ones", () => {
     assert.doesNotMatch(html, /href=/, `blocked: ${url}`);
     assert.match(html, /<span class="bi-item"/);
   }
-  const good = ["https://a.com", "http://a.com", " https://a.com ", "mailto:a@b.com", "/docs", "#top"];
+  const good = ["https://a.com", "http://a.com", " https://a.com ", "mailto:a@b.com", "/docs", "#top", "./docs", "../docs", "?tab=1"];
   for (const url of good) {
     assert.match(render({ items: [{ name: "X", url }] }), /href="/, `allowed: ${url}`);
   }

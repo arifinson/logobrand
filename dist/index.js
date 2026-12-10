@@ -3,7 +3,7 @@ import { jsx, jsxs } from "react/jsx-runtime";
 const THEMES = new Set(["dark", "light", "auto", "transparent"]);
 const VARIANTS = new Set(["grid", "marquee"]);
 // Only plain web links are allowed (blocks javascript:, data:, protocol-relative URLs...).
-const SAFE_URL = /^(https?:\/\/|mailto:|\/(?!\/)|#)/i;
+const SAFE_URL = /^(https?:\/\/|mailto:|\/(?!\/)|\.{1,2}\/|[#?])/i;
 // Only absolute web links open in a new tab. Anchors, relative paths and mailto: stay in the same tab.
 const EXTERNAL_URL = /^https?:\/\//i;
 const MIN_MARQUEE_ITEMS = 12; // the strip the `speed` prop was always measured against
