@@ -498,7 +498,7 @@ export function brand(input, overrides) {
   if (key === null) {
     const hints = suggest(input);
     throw new Error(
-      \`[brand-icons] Unknown brand "\${input}".\` + (hints.length ? \` Did you mean: \${hints.join(", ")}?\` : ""),
+      \`[logobrand] Unknown brand "\${input}".\` + (hints.length ? \` Did you mean: \${hints.join(", ")}?\` : ""),
     );
   }
   const [name, viewBox, html, url] = data[key];

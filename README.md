@@ -1,4 +1,4 @@
-# brand-icons
+# logobrand
 
 A logo wall for React and Next.js. Grid or endless marquee, logos with names ("cover") or icons only, dark, light or transparent background, 2,778 ready-made presets in 22 groups and 3,400+ brand icons.
 
@@ -6,20 +6,16 @@ Works in Next.js (App Router and Pages), Vite and any React 18+ project. It uses
 
 ## Install
 
-This package is installed from GitHub (it is not on the npm registry). You need `git` installed.
-
 ```bash
-npm install github:arifinson/brand-icons#v1.0.0
+npm install logobrand
 ```
-
-Imports stay `from "brand-icons"`.
 
 ## Quick start
 
 ```tsx
-import { BrandIcons } from "brand-icons";
-import { nextjs, react, tailwindcss, polarsh, supabase, vercel } from "brand-icons/platforms";
-import "brand-icons/styles.css";
+import { BrandIcons } from "logobrand";
+import { nextjs, react, tailwindcss, polarsh, supabase, vercel } from "logobrand/platforms";
+import "logobrand/styles.css";
 
 export default function Page() {
   return (
@@ -36,18 +32,18 @@ The component renders only logos. It has no `title` prop: write your own heading
 ## CLI
 
 ```bash
-npm install github:arifinson/brand-icons#v1.0.0
-npx brand-icons list              # 50 brands
-npx brand-icons list --100        # 100 brands
-npx brand-icons search react      # every match
+npm install logobrand
+npx logobrand list              # 50 brands
+npx logobrand list --100        # 100 brands
+npx logobrand search react      # every match
 ```
 
-Without installing first, run `npx github:arifinson/brand-icons#v1.0.0 list`.
+Without installing first, run `npx logobrand list`.
 
 ## Options
 
 ```tsx
-import { groups } from "brand-icons/platforms";
+import { groups } from "logobrand/platforms";
 
 <BrandIcons items={groups.frontend} columns={4} theme="light" />        {/* logos with names (default) */}
 <BrandIcons items={groups.database} display="icon" size={32} />         {/* icons only */}
@@ -117,7 +113,7 @@ Brands that Simple Icons no longer ships (Slack, Twilio, Adobe and others) are n
 ## Any brand (`/all`)
 
 ```tsx
-import { brand, brands, searchBrands } from "brand-icons/all";
+import { brand, brands, searchBrands } from "logobrand/all";
 
 <BrandIcons items={[brand("Next.js"), brand("nodedotjs"), brand("lucide", { name: "Lucide Icons", url: "https://lucide.dev" })]} />
 <BrandIcons items={brands(["react", "vue", "svelte"])} />
@@ -157,7 +153,7 @@ Override CSS variables on the component or a parent:
 
 ## TypeScript
 
-Types are included. `brand-icons/platforms`, `/all` and `/styles.css` also resolve with the older `moduleResolution: "node"`. `import "brand-icons/styles.css"` type-checks without a global `*.css` declaration (TypeScript 6 checks side-effect imports by default).
+Types are included. `logobrand/platforms`, `/all` and `/styles.css` also resolve with the older `moduleResolution: "node"`. `import "logobrand/styles.css"` type-checks without a global `*.css` declaration (TypeScript 6 checks side-effect imports by default).
 
 ## License and credits
 

@@ -1,5 +1,5 @@
 {
-  "name": "brand-icons",
+  "name": "logobrand",
   "version": "1.0.0",
   "description": "A logo wall for React and Next.js: grid or marquee, icon or cover, transparent backgrounds, 2,778 platform presets in 22 groups and 3,400+ brand icons.",
   "keywords": [
@@ -22,7 +22,7 @@
     "type": "git",
     "url": "git+https://github.com/arifinson/brand-icons.git"
   },
-  "homepage": "https://github.com/arifinson/brand-icons#readme",
+  "homepage": "https://brand.is-cool.dev",
   "bugs": {
     "url": "https://github.com/arifinson/brand-icons/issues"
   },
@@ -91,6 +91,6 @@
     "access": "public"
   },
   "bin": {
-    "brand-icons": "bin/cli.js"
+    "logobrand": "bin/cli.js"
   }
 }

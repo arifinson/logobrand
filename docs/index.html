@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>brand-icons: a logo wall for React and Next.js</title>
-<meta name="description" content="brand-icons shows your tech stack as a grid or marquee. 2,778 presets, 3,400+ brand icons, TypeScript types.">
+<title>logobrand: a logo wall for React and Next.js</title>
+<meta name="description" content="logobrand shows your tech stack as a grid or marquee. 2,778 presets, 3,400+ brand icons, TypeScript types.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%232f4bd8' d='M0 0h3v3H0zM5 0h3v3H5zM0 5h3v3H0zM5 5h3v3H5z'/%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&display=swap" rel="stylesheet">
 <style>
@@ -223,7 +223,7 @@ footer{border-top:1px solid var(--line);padding-block:28px calc(28px + env(safe-
 </style>
 </head>
 <body>
-<header><div class="w"><b>brand-icons 1.0.0</b><a href="#try">Playground</a><a href="#use">Usage</a><a href="#cli">CLI</a><a href="#api">API</a><a href="#faq">FAQ</a><a href="#changelog">Changelog</a><a href="https://www.npmjs.com/package/brand-icons">npm</a></div></header>
+<header><div class="w"><b>logobrand 1.0.0</b><a href="#try">Playground</a><a href="#use">Usage</a><a href="#cli">CLI</a><a href="#api">API</a><a href="#faq">FAQ</a><a href="#changelog">Changelog</a><a href="https://www.npmjs.com/package/logobrand">npm</a></div></header>
 <main>
 <div class="w">
 <h1>Your tech stack, as a logo wall</h1>
@@ -256,15 +256,15 @@ footer{border-top:1px solid var(--line);padding-block:28px calc(28px + env(safe-
 <section class="w" id="use">
 <h2>Usage</h2>
 <p>Import the stylesheet once. The component renders only logos, so write your own heading.</p>
-<pre><button type="button" data-copy>Copy</button><code>import { BrandIcons } from "brand-icons";
-import { nextjs, react, supabase } from "brand-icons/platforms";
-import "brand-icons/styles.css";
+<pre><button type="button" data-copy>Copy</button><code>import { BrandIcons } from "logobrand";
+import { nextjs, react, supabase } from "logobrand/platforms";
+import "logobrand/styles.css";
 
 export default function Page() {
   return &lt;BrandIcons items={[nextjs, react, supabase]} transparent /&gt;;
 }</code></pre>
 <p>For other brands use <code>/all</code>. It is about 4.8 MB, so keep it out of files marked <code>"use client"</code>. React 18 or newer is required and the package is ESM only.</p>
-<pre><button type="button" data-copy>Copy</button><code>import { brand } from "brand-icons/all";
+<pre><button type="button" data-copy>Copy</button><code>import { brand } from "logobrand/all";
 
 const items = [
   brand("Next.js"),                                              // bundled logo, bundled link
@@ -277,11 +277,11 @@ const items = [
 </section>
 <section class="w" id="cli">
 <h2>Command line</h2>
-<p>After installing the package, find a brand slug from your terminal. Without installing, run <code>npx brand-icons list</code>.</p>
-<pre><button type="button" data-copy>Copy</button><code>npx brand-icons list
-npx brand-icons list --100
-npx brand-icons list --100 --page 2
-npx brand-icons search react</code></pre>
+<p>After installing the package, find a brand slug from your terminal. Without installing, run <code>npx logobrand list</code>.</p>
+<pre><button type="button" data-copy>Copy</button><code>npx logobrand list
+npx logobrand list --100
+npx logobrand list --100 --page 2
+npx logobrand search react</code></pre>
 </section>
 <section class="w" id="api">
 <h2>Props</h2>
@@ -290,14 +290,14 @@ npx brand-icons search react</code></pre>
 </section>
 <section class="w" id="faq">
 <h2>FAQ</h2>
-<details><summary>The logos have no styling</summary><p>Add <code>import "brand-icons/styles.css"</code>.</p></details>
+<details><summary>The logos have no styling</summary><p>Add <code>import "logobrand/styles.css"</code>.</p></details>
 <details><summary>My site switches themes with a class</summary><p>Use <code>theme="transparent"</code> and set the text color on a parent.</p></details>
 <details><summary>Slack or Adobe is missing</summary><p>Simple Icons no longer ships them. Pass your own file with <code>image</code> (a URL or a path). You can also use your own link with <code>url</code> on any brand, bundled or custom.</p></details>
 <details><summary>Can I use these logos?</summary><p>The code is MIT. Each logo belongs to its owner, so check their brand guidelines.</p></details>
 </section>
 <section class="w" id="changelog">
 <h2>Changelog</h2>
-<details open><summary>1.0.0</summary><ul><li>First release.</li><li><code>BrandIcons</code> component: grid or endless marquee, <code>display="cover"</code> (logo with name) or <code>"icon"</code> (logo only), <code>transparent</code> background, themes <code>dark</code>, <code>light</code>, <code>auto</code>, <code>transparent</code>. No heading is rendered; write your own above the component.</li><li>Props <code>gap</code> (marquee spacing in px) and <code>pauseOnHover</code> (default <code>true</code>). <code>image</code> accepts a URL or an imported image object with a <code>src</code>.</li><li><code>/platforms</code>: 2,778 ready-made presets in 22 groups. <code>/all</code>: 3,400+ brand icons with <code>brand()</code>, <code>brands()</code>, <code>searchBrands()</code>, <code>hasBrand()</code>.</li><li>CLI: <code>brand-icons list</code> and <code>brand-icons search &lt;name&gt;</code>.</li><li>Safe links (<code>http(s)</code>, <code>mailto:</code>, relative, <code>#</code>), reduced-motion support, TypeScript types.</li></ul></details>
+<details open><summary>1.0.0</summary><ul><li>First release.</li><li><code>BrandIcons</code> component: grid or endless marquee, <code>display="cover"</code> (logo with name) or <code>"icon"</code> (logo only), <code>transparent</code> background, themes <code>dark</code>, <code>light</code>, <code>auto</code>, <code>transparent</code>. No heading is rendered; write your own above the component.</li><li>Props <code>gap</code> (marquee spacing in px) and <code>pauseOnHover</code> (default <code>true</code>). <code>image</code> accepts a URL or an imported image object with a <code>src</code>.</li><li><code>/platforms</code>: 2,778 ready-made presets in 22 groups. <code>/all</code>: 3,400+ brand icons with <code>brand()</code>, <code>brands()</code>, <code>searchBrands()</code>, <code>hasBrand()</code>.</li><li>CLI: <code>logobrand list</code> and <code>logobrand search &lt;name&gt;</code>.</li><li>Safe links (<code>http(s)</code>, <code>mailto:</code>, relative, <code>#</code>), reduced-motion support, TypeScript types.</li></ul></details>
 </section>
 </main>
 <footer class="w">MIT license. Icons from Simple Icons, Iconoir (Polar, MIT), Font Awesome Free (AWS, CC BY 4.0) and LobeHub Icons (MIT).</footer>
@@ -495,7 +495,7 @@ $("#hero").innerHTML = wall({ items: START.map(k => ITEMS[k]), variant: "marquee
 
 const PM = { npm: "npm install", pnpm: "pnpm add", yarn: "yarn add", bun: "bun add" };
 function setPm(n) {
-  $("#cmd").textContent = PM[n] + " brand-icons";
+  $("#cmd").textContent = PM[n] + " logobrand";
   all("#pm button").forEach(b => b.setAttribute("aria-pressed", b.textContent === n));
 }
 $("#pm").innerHTML = Object.keys(PM).map(n => `<button type="button">${n}</button>`).join("");
@@ -524,9 +524,9 @@ function code(s, keys) {
   const props = Object.entries(s)
     .filter(([k, v]) => v !== DEF[k] && !(s.variant === "grid" && marqueeOnly.includes(k)) && !(s.variant === "marquee" && k === "columns"))
     .map(([k, v]) => v === true ? k : typeof v === "string" ? `${k}="${v}"` : `${k}={${v}}`);
-  return `import { BrandIcons } from "brand-icons";
-import {\n  ${names}\n} from "brand-icons/platforms";
-import "brand-icons/styles.css";
+  return `import { BrandIcons } from "logobrand";
+import {\n  ${names}\n} from "logobrand/platforms";
+import "logobrand/styles.css";
 
 export default function Stack() {
   return (

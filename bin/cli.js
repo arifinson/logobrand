@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { readFileSync } from "node:fs";
 
-const HELP = `brand-icons
+const HELP = `logobrand
 
   list                 first 50 brands
   list --100           first 100 (any number, or --limit 100)
