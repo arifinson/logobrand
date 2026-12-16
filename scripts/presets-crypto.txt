@@ -1,0 +1,444 @@
+# key|Display name|crypto:<symbol from @iconify-json/cryptocurrency, CC0>|domain (empty)|group
+n0xbitcoin|0xBitcoin|crypto:0xbtc||crypto
+n1inchnetwork|1inch Network|crypto:1inch||crypto
+n2give|2Give|crypto:2give||crypto
+aave|AAVE|crypto:aave||crypto
+arcblock|Arcblock|crypto:abt||crypto
+achain|Achain|crypto:act||crypto
+actioncoin|Action Coin|crypto:actn||crypto
+addtoken|ADD Token|crypto:add||crypto
+adex|AdEx|crypto:adx||crypto
+aeternity|Aeternity|crypto:ae||crypto
+aeon|Aeon|crypto:aeon||crypto
+augminteurotoken|Augmint Euro Token|crypto:aeur||crypto
+singularitynet|SingularityNET|crypto:agi||crypto
+agorastauchain|Agoras Tauchain|crypto:agrs||crypto
+aion|Aion|crypto:aion||crypto
+ambrosus|Ambrosus|crypto:amb||crypto
+hyperspacesynereo|HyperSpace (Synereo)|crypto:amp||crypto
+ampleforth|Ampleforth|crypto:ampl||crypto
+ankrnetwork|Ankr Network|crypto:ankr||crypto
+aragon|Aragon|crypto:ant||crypto
+apecoin|ApeCoin|crypto:ape||crypto
+appcoins|AppCoins|crypto:appc||crypto
+ardor|Ardor|crypto:ardr||crypto
+argentum|Argentum|crypto:arg||crypto
+ark|Ark|crypto:ark||crypto
+aeron|Aeron|crypto:arn||crypto
+blockarray|Block Array|crypto:ary||crypto
+airswap|AirSwap|crypto:ast||crypto
+staratlas|Star Atlas|crypto:atlas||crypto
+atmchain|ATMChain|crypto:atm||crypto
+cosmos|Cosmos|crypto:atom||crypto
+audramp|AUDRamp|crypto:audr||crypto
+aurory|Aurory|crypto:aury||crypto
+cube|Cube|crypto:auto||crypto
+avalanche|Avalanche|crypto:avax||crypto
+aywa|Aywa|crypto:aywa||crypto
+bitcoincashabc|Bitcoin Cash ABC|crypto:bab||crypto
+balancer|Balancer|crypto:bal||crypto
+bandprotocol|Band Protocol|crypto:band||crypto
+bitbay|BitBay|crypto:bay||crypto
+bcbc|BCBC|crypto:bcbc||crypto
+bcc|BCC|crypto:bcc||crypto
+bitcoindiamond|Bitcoin Diamond|crypto:bcd||crypto
+blockchainio|Blockchain.io|crypto:bcio||crypto
+bytecoin|Bytecoin|crypto:bcn||crypto
+bananacoin|BananaCoin|crypto:bco||crypto
+blockmasoncreditprotocol|BlockMason Credit Protocol|crypto:bcpt||crypto
+bitdeal|Bitdeal|crypto:bdl||crypto
+beam|Beam|crypto:beam||crypto
+belacoin|Belacoin|crypto:bela||crypto
+biboxtoken|Bibox Token|crypto:bix||crypto
+blcn|BLCN|crypto:blcn||crypto
+blackcoin|BlackCoin|crypto:blk||crypto
+blocknet|Blocknet|crypto:block||crypto
+blazecoin|Blazecoin|crypto:blz||crypto
+binancecoin|Binance Coin|crypto:bnb||crypto
+bancornetworktoken|Bancor Network Token|crypto:bnt||crypto
+bounty0x|Bounty0x|crypto:bnty||crypto
+booty|Booty|crypto:booty||crypto
+boscoin|BOScoin|crypto:bos||crypto
+blockport|Blockport|crypto:bpt||crypto
+bitqy|bitqy|crypto:bq||crypto
+bread|Bread|crypto:brd||crypto
+bitsend|BitSend|crypto:bsd||crypto
+bitcoindark|BitcoinDark|crypto:btcd||crypto
+bitcoinhush|Bitcoin Hush|crypto:btch||crypto
+bitcoinprivate|Bitcoin Private|crypto:btcp||crypto
+bitcoinz|BitcoinZ|crypto:btcz||crypto
+bitcloud|Bitcloud|crypto:btdx||crypto
+bitcoingold|Bitcoin Gold|crypto:btg||crypto
+bytom|Bytom|crypto:btm||crypto
+bitshares|BitShares|crypto:bts||crypto
+bitcore|Bitcore|crypto:btx||crypto
+burst|Burst|crypto:burst||crypto
+bzedge|BZEdge|crypto:bze||crypto
+capital|Capital|crypto:call||crypto
+coincollect|CoinCollect|crypto:cc||crypto
+canadaecoin|Canada eCoin|crypto:cdn||crypto
+blox|Blox|crypto:cdt||crypto
+chainmakers|Chainmakers|crypto:chain||crypto
+chatcoin|ChatCoin|crypto:chat||crypto
+chips|CHIPS|crypto:chips||crypto
+swissborg|SwissBorg|crypto:chsb||crypto
+chiliz|Chiliz|crypto:chz||crypto
+cryptonetix|Cryptonetix|crypto:cix||crypto
+clams|Clams|crypto:clam||crypto
+cloakcoin|Cloakcoin|crypto:cloak||crypto
+commercium|Commercium|crypto:cmm||crypto
+comet|Comet|crypto:cmt||crypto
+cindicator|Cindicator|crypto:cnd||crypto
+cryptonex|Cryptonex|crypto:cnx||crypto
+cny|CNY|crypto:cny||crypto
+cobinhood|Cobinhood|crypto:cob||crypto
+colossusxt|ColossusXT|crypto:colx||crypto
+compound|Compound|crypto:comp||crypto
+coquicash|COQUI Cash|crypto:coqui||crypto
+verify|Verify|crypto:cred||crypto
+crypterium|Crypterium|crypto:crpt||crypto
+curvedaotoken|Curve DAO Token|crypto:crv||crypto
+crown|Crown|crypto:crw||crypto
+credits|CREDITS|crypto:cs||crypto
+centra|Centra|crypto:ctr||crypto
+cortex|Cortex|crypto:ctxc||crypto
+civic|Civic|crypto:cvc||crypto
+denarius|Denarius|crypto:d||crypto
+dai|Dai|crypto:dai||crypto
+datum|Datum|crypto:dat||crypto
+streamrdatacoin|Streamr DATAcoin|crypto:data||crypto
+deepbrainchain|DeepBrain Chain|crypto:dbc||crypto
+dentacoin|Dentacoin|crypto:dcn||crypto
+decred|Decred|crypto:dcr||crypto
+deeznuts|DeezNuts|crypto:deez||crypto
+dent|Dent|crypto:dent||crypto
+dew|DEW|crypto:dew||crypto
+digibyte|DigiByte|crypto:dgb||crypto
+digixdao|DigixDAO|crypto:dgd||crypto
+agrello|Agrello|crypto:dlt||crypto
+district0x|district0x|crypto:dnt||crypto
+dock|Dock|crypto:dock||crypto
+dragonchain|Dragonchain|crypto:drgn||crypto
+dropil|Dropil|crypto:drop||crypto
+data|DATA|crypto:dta||crypto
+dether|Dether|crypto:dth||crypto
+dynamictradingrights|Dynamic Trading Rights|crypto:dtr||crypto
+eboost|eBoost|crypto:ebst||crypto
+electra|Electra|crypto:eca||crypto
+edgeless|Edgeless|crypto:edg||crypto
+eidoo|Eidoo|crypto:edo||crypto
+etherdoge|EtherDoge|crypto:edoge||crypto
+elastos|Elastos|crypto:ela||crypto
+electrifyasia|Electrify.Asia|crypto:elec||crypto
+aelf|aelf|crypto:elf||crypto
+ellaism|Ellaism|crypto:ella||crypto
+emblem|Emblem|crypto:emb||crypto
+emercoin|EmerCoin|crypto:emc||crypto
+einsteinium|Einsteinium|crypto:emc2||crypto
+enigma|Enigma|crypto:eng||crypto
+enjincoin|Enjin Coin|crypto:enj||crypto
+hut34entropy|Hut34 Entropy|crypto:entrp||crypto
+eosnetwork|EOS Network|crypto:eon||crypto
+eop|EOP|crypto:eop||crypto
+eos|EOS|crypto:eos||crypto
+equaliser|Equaliser|crypto:eqli||crypto
+equa|EQUA|crypto:equa||crypto
+ethereumclassic|Ethereum Classic|crypto:etc||crypto
+ethos|Ethos|crypto:ethos||crypto
+electroneum|Electroneum|crypto:etn||crypto
+metaverseetp|Metaverse ETP|crypto:etp||crypto
+eur|EUR|crypto:eur||crypto
+everex|Everex|crypto:evx||crypto
+exmo|EXMO|crypto:exmo||crypto
+expanse|Expanse|crypto:exp||crypto
+faircoin|Faircoin|crypto:fair||crypto
+factom|Factom|crypto:fct||crypto
+bonfida|Bonfida|crypto:fida||crypto
+filecoiniou|Filecoin [IOU]|crypto:fil||crypto
+fujicoin|Fujicoin|crypto:fjc||crypto
+foldingcoin|Foldingcoin|crypto:fldc||crypto
+flo|FLO|crypto:flo||crypto
+fusion|FUSION|crypto:fsn||crypto
+feathercoin|Feathercoin|crypto:ftc||crypto
+etherparty|Etherparty|crypto:fuel||crypto
+funfair|FunFair|crypto:fun||crypto
+gamecredits|GameCredits|crypto:game||crypto
+gbp|GBP|crypto:gbp||crypto
+globitex|Globitex|crypto:gbx||crypto
+obyte|Obyte|crypto:gbyte||crypto
+generic|GENERIC|crypto:generic||crypto
+gincoin|GINcoin|crypto:gin||crypto
+glxtoken|GLX Token|crypto:glxt||crypto
+gimmer|Gimmer|crypto:gmr||crypto
+stepn|STEPN|crypto:gmt||crypto
+gnosis|Gnosis|crypto:gno||crypto
+golem|Golem|crypto:gnt||crypto
+dragonereumgold|Dragonereum Gold|crypto:gold||crypto
+gridcoin|Gridcoin|crypto:grc||crypto
+grin|Grin|crypto:grin||crypto
+groestlcoin|Groestlcoin|crypto:grs||crypto
+thegraph|The Graph|crypto:grt||crypto
+globalsocialchain|Global Social Chain|crypto:gsc||crypto
+gifto|Gifto|crypto:gto||crypto
+guppy|Guppy|crypto:gup||crypto
+geminidollar|Gemini dollar|crypto:gusd||crypto
+genesisvision|Genesis Vision|crypto:gvt||crypto
+gxchain|GXChain|crypto:gxs||crypto
+gizer|Gizer|crypto:gzr||crypto
+highcoin|Highcoin|crypto:hight||crypto
+hodlcoin|HOdlcoin|crypto:hodl||crypto
+holo|Holo|crypto:hot||crypto
+highperformanceblockchain|High Performance Blockchain|crypto:hpb||crypto
+hshare|HShare|crypto:hsr||crypto
+hotto|HOTTO|crypto:ht||crypto
+htmlcoin|HTMLCOIN|crypto:html||crypto
+huntercoin|Huntercoin|crypto:huc||crypto
+husd|HUSD|crypto:husd||crypto
+hush|Hush|crypto:hush||crypto
+iconomi|Iconomi|crypto:icn||crypto
+ignis|Ignis|crypto:ignis||crypto
+inlocktoken|Inlock Token|crypto:ilk||crypto
+ink|Ink|crypto:ink||crypto
+insolar|Insolar|crypto:ins||crypto
+ion|ION|crypto:ion||crypto
+internetofpeople|Internet of People|crypto:iop||crypto
+iostoken|IOStoken|crypto:iost||crypto
+iotex|IoTeX|crypto:iotx||crypto
+everipedia|Everipedia|crypto:iq||crypto
+iotchain|IoT Chain|crypto:itc||crypto
+jibrelnetwork|Jibrel Network|crypto:jnt||crypto
+jpy|JPY|crypto:jpy||crypto
+kucoinshares|KuCoin Shares|crypto:kcs||crypto
+kin|Kin|crypto:kin||crypto
+etherclown|Ether Clown|crypto:klown||crypto
+komodo|Komodo|crypto:kmd||crypto
+kybernetwork|Kyber Network|crypto:knc||crypto
+karbo|Karbo|crypto:krb||crypto
+kusama|Kusama|crypto:ksm||crypto
+lbrycredits|LBRY Credits|crypto:lbc||crypto
+ethlend|ETHLend|crypto:lend||crypto
+unussedleo|Unus Sed LEO|crypto:leo||crypto
+lykke|Lykke|crypto:lkk||crypto
+loomnetwork|Loom Network|crypto:loom||crypto
+livepeertoken|Livepeer Token|crypto:lpt||crypto
+loopring|Loopring|crypto:lrc||crypto
+lisk|Lisk|crypto:lsk||crypto
+lunyr|Lunyr|crypto:lun||crypto
+maidsafecoin|MaidSafeCoin|crypto:maid||crypto
+maxtoken|MAX Token|crypto:max||crypto
+mcap|MCAP|crypto:mcap||crypto
+cryptocom|Crypto.com|crypto:mco||crypto
+moedaloyaltypoints|Moeda Loyalty Points|crypto:mda||crypto
+medishares|MediShares|crypto:mds||crypto
+medibloc|Medibloc|crypto:med||crypto
+meetone|MEET.ONE|crypto:meetone||crypto
+mainframe|Mainframe|crypto:mft||crypto
+mithril|Mithril|crypto:mith||crypto
+maker|Maker|crypto:mkr||crypto
+melon|Melon|crypto:mln||crypto
+minexcoin|MinexCoin|crypto:mnx||crypto
+mnz|MNZ|crypto:mnz||crypto
+moac|MOAC|crypto:moac||crypto
+modum|Modum|crypto:mod||crypto
+monacoin|MonaCoin|crypto:mona||crypto
+masari|Masari|crypto:msr||crypto
+monetha|Monetha|crypto:mth||crypto
+metal|Metal|crypto:mtl||crypto
+musicoin|Musicoin|crypto:music||crypto
+maza|MAZA|crypto:mzc||crypto
+nebulas|Nebulas|crypto:nas||crypto
+navcoin|NavCoin|crypto:nav||crypto
+nucleusvision|Nucleus Vision|crypto:ncash||crypto
+ndz|NDZ|crypto:ndz||crypto
+neblio|Neblio|crypto:nebl||crypto
+neo|NEO|crypto:neo||crypto
+neoscoin|Neoscoin|crypto:neos||crypto
+neumark|Neumark|crypto:neu||crypto
+nexo|Nexo|crypto:nexo||crypto
+naga|NAGA|crypto:ngc||crypto
+autonio|Autonio|crypto:nio||crypto
+nkn|NKN|crypto:nkn||crypto
+nolimitcoin|NoLimitCoin|crypto:nlc2||crypto
+gulden|Gulden|crypto:nlg||crypto
+namecoin|Namecoin|crypto:nmc||crypto
+numeraire|Numeraire|crypto:nmr||crypto
+pundix|Pundi X|crypto:npxs||crypto
+noteblockchain|Note Blockchain|crypto:ntbc||crypto
+nuls|Nuls|crypto:nuls||crypto
+nexus|Nexus|crypto:nxs||crypto
+nxt|NXT|crypto:nxt||crypto
+openanx|OpenANX|crypto:oax||crypto
+okcash|OKCash|crypto:ok||crypto
+omgnetwork|OMG Network|crypto:omg||crypto
+omni|Omni|crypto:omni||crypto
+harmony|Harmony|crypto:one||crypto
+someesocial|SoMee.Social|crypto:ong||crypto
+ontology|Ontology|crypto:ont||crypto
+utrum|Utrum|crypto:oot||crypto
+ost|OST|crypto:ost||crypto
+oxfina|OX Fina|crypto:ox||crypto
+orchid|Orchid|crypto:oxt||crypto
+particl|Particl|crypto:part||crypto
+pascalcoin|Pascalcoin|crypto:pasc||crypto
+pascallite|Pascal Lite|crypto:pasl||crypto
+paxtoken|PAX Token|crypto:pax||crypto
+tenx|TenX|crypto:pay||crypto
+paypex|Paypex|crypto:payx||crypto
+pinkcoin|Pinkcoin|crypto:pink||crypto
+pirl|Pirl|crypto:pirl||crypto
+pivx|PIVX|crypto:pivx||crypto
+pillar|Pillar|crypto:plr||crypto
+poanetwork|POA Network|crypto:poa||crypto
+poet|Po.et|crypto:poe||crypto
+polis|Polis|crypto:polis||crypto
+polymathnetwork|Polymath Network|crypto:poly||crypto
+potcoin|Potcoin|crypto:pot||crypto
+powerledger|Power Ledger|crypto:powr||crypto
+peercoin|Peercoin|crypto:ppc||crypto
+paypie|PayPie|crypto:ppp||crypto
+populous|Populous|crypto:ppt||crypto
+presearch|Presearch|crypto:pre||crypto
+oyster|Oyster|crypto:prl||crypto
+pungotoken|Pungo Token|crypto:pungo||crypto
+pura|Pura|crypto:pura||crypto
+qash|QASH|crypto:qash||crypto
+qlcchain|QLC Chain|crypto:qlc||crypto
+quant|Quant|crypto:qnt||crypto
+quantumresistantledger|Quantum Resistant Ledger|crypto:qrl||crypto
+quantstamp|Quantstamp|crypto:qsp||crypto
+qtum|Qtum|crypto:qtum||crypto
+revain|Revain|crypto:r||crypto
+radium|Radium|crypto:rads||crypto
+rapture|Rapture|crypto:rap||crypto
+raydium|Raydium|crypto:ray||crypto
+rcoin|Rcoin|crypto:rcn||crypto
+reddcoin|Reddcoin|crypto:rdd||crypto
+raidennetworktoken|Raiden Network Token|crypto:rdn||crypto
+ren|Ren|crypto:ren||crypto
+augur|Augur|crypto:rep||crypto
+request|Request|crypto:req||crypto
+rchain|RChain|crypto:rhoc||crypto
+riecoin|Riecoin|crypto:ric||crypto
+rise|Rise|crypto:rise||crypto
+iexecrlc|iExec RLC|crypto:rlc||crypto
+rpx|RPX|crypto:rpx||crypto
+rub|RUB|crypto:rub||crypto
+ravencoin|Ravencoin|crypto:rvn||crypto
+ryocurrency|Ryo Currency|crypto:ryo||crypto
+safe|Safe|crypto:safe||crypto
+safemoon|SafeMoon|crypto:safemoon||crypto
+singlecollateraldai|Single Collateral DAI|crypto:sai||crypto
+salt|SALT|crypto:salt||crypto
+santimentnetworktoken|Santiment Network Token|crypto:san||crypto
+thesandbox|The Sandbox|crypto:sand||crypto
+steemdollars|Steem Dollars|crypto:sbd||crypto
+sberbank|SBERBANK|crypto:sberbank||crypto
+siacoin|Siacoin|crypto:sc||crypto
+serum|Serum|crypto:ser||crypto
+shift|Shift|crypto:shift||crypto
+sibcoin|SIBCoin|crypto:sib||crypto
+sinovate|SINOVATE|crypto:sin||crypto
+skalenetwork|SKALE Network|crypto:skl||crypto
+skycoin|Skycoin|crypto:sky||crypto
+solarcoin|Solarcoin|crypto:slr||crypto
+salus|SaluS|crypto:sls||crypto
+smartcash|SmartCash|crypto:smart||crypto
+singulardtv|SingularDTV|crypto:sngls||crypto
+sonm|SONM|crypto:snm||crypto
+status|Status|crypto:snt||crypto
+synthetix|Synthetix|crypto:snx||crypto
+allsports|All Sports|crypto:soc||crypto
+hashbitblockchain|HashBit Blockchain|crypto:spacehbit||crypto
+spankchain|SpankChain|crypto:spank||crypto
+sophiatx|SophiaTX|crypto:sphtx||crypto
+sirinlabstoken|Sirin Labs Token|crypto:srn||crypto
+straks|STRAKS|crypto:stak||crypto
+startcoin|Startcoin|crypto:start||crypto
+storj|Storj|crypto:storj||crypto
+storm|Storm|crypto:storm||crypto
+stox|Stox|crypto:stox||crypto
+storiqa|Storiqa|crypto:stq||crypto
+stratis|Stratis|crypto:strat||crypto
+stacks|Stacks|crypto:stx||crypto
+substratum|Substratum|crypto:sub||crypto
+sumokoin|Sumokoin|crypto:sumo||crypto
+sushiswap|SushiSwap|crypto:sushi||crypto
+syscoin|Syscoin|crypto:sys||crypto
+taas|TaaS|crypto:taas||crypto
+lamden|Lamden|crypto:tau||crypto
+tokenbox|Tokenbox|crypto:tbx||crypto
+telcoin|Telcoin|crypto:tel||crypto
+tokenomy|Tokenomy|crypto:ten||crypto
+ternio|Ternio|crypto:tern||crypto
+truegalaxycash|TrueGalaxyCash|crypto:tgch||crypto
+thetanetwork|Theta Network|crypto:theta||crypto
+blocktix|Blocktix|crypto:tix||crypto
+tokencard|TokenCard|crypto:tkn||crypto
+tokesplatform|Tokes Platform|crypto:tks||crypto
+timenewbank|Time New Bank|crypto:tnb||crypto
+trinitynetworkcredit|Trinity Network Credit|crypto:tnc||crypto
+tierion|Tierion|crypto:tnt||crypto
+tomochain|TomoChain|crypto:tomo||crypto
+tokenpay|TokenPay|crypto:tpay||crypto
+triggers|Triggers|crypto:trig||crypto
+turtlecoin|TurtleCoin|crypto:trtl||crypto
+tron|TRON|crypto:trx||crypto
+trueusd|TrueUSD|crypto:tusd||crypto
+trezarcoin|TrezarCoin|crypto:tzc||crypto
+ubiq|Ubiq|crypto:ubq||crypto
+uma|UMA|crypto:uma||crypto
+uniswap|Uniswap|crypto:uni||crypto
+supernet|SuperNET|crypto:unity||crypto
+usd|USD|crypto:usd||crypto
+usdcoin|USD Coin|crypto:usdc||crypto
+utrust|UTRUST|crypto:utk||crypto
+veritaseum|Veritaseum|crypto:veri||crypto
+vechain|VeChain|crypto:vet||crypto
+viacoin|Viacoin|crypto:via||crypto
+viberate|Viberate|crypto:vib||crypto
+vibe|VIBE|crypto:vibe||crypto
+vericoin|VeriCoin|crypto:vrc||crypto
+veruscoin|VerusCoin|crypto:vrsc||crypto
+vertcoin|Vertcoin|crypto:vtc||crypto
+vethortoken|VeThor Token|crypto:vtho||crypto
+tael|Tael|crypto:wabi||crypto
+wanchain|Wanchain|crypto:wan||crypto
+waves|Waves|crypto:waves||crypto
+wax|WAX|crypto:wax||crypto
+wrappedbitcoin|Wrapped Bitcoin|crypto:wbtc||crypto
+wagerr|Wagerr|crypto:wgr||crypto
+waykichain|WaykiChain|crypto:wicc||crypto
+wings|Wings|crypto:wings||crypto
+wepower|WePower|crypto:wpr||crypto
+waltonchain|Waltonchain|crypto:wtc||crypto
+glxequitytoken|GLX Equity Token|crypto:x||crypto
+asch|Asch|crypto:xas||crypto
+bitcoinplus|Bitcoin Plus|crypto:xbc||crypto
+blitzpredict|BlitzPredict|crypto:xbp||crypto
+xtrabytes|XtraBYtes|crypto:xby||crypto
+counterparty|Counterparty|crypto:xcp||crypto
+digitalnote|DigitalNote|crypto:xdn||crypto
+nem|NEM|crypto:xem||crypto
+infinityeconomics|Infinity Economics|crypto:xin||crypto
+monoeci|Monoeci|crypto:xmcc||crypto
+magi|Magi|crypto:xmg||crypto
+monerooriginal|Monero Original|crypto:xmo||crypto
+myriad|Myriad|crypto:xmy||crypto
+xp|XP|crypto:xp||crypto
+xpa|XPA|crypto:xpa||crypto
+primecoin|Primecoin|crypto:xpm||crypto
+snowgem|SnowGem|crypto:xsg||crypto
+tezos|Tezos|crypto:xtz||crypto
+exchangeunion|Exchange Union|crypto:xuc||crypto
+vcash|Vcash|crypto:xvc||crypto
+verge|Verge|crypto:xvg||crypto
+zcoin|Zcoin|crypto:xzc||crypto
+yearnfinance|yearn.finance|crypto:yfi||crypto
+yoyow|YOYOW|crypto:yoyow||crypto
+zclassic|Zclassic|crypto:zcl||crypto
+zelcash|ZelCash|crypto:zel||crypto
+horizen|Horizen|crypto:zen||crypto
+zest|Zest|crypto:zest||crypto
+zilliqa|Zilliqa|crypto:zil||crypto
+chainzilla|Chainzilla|crypto:zilla||crypto
+n0x|0x|crypto:zrx||crypto

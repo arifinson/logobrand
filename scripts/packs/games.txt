@@ -1,0 +1,255 @@
+pubgm|PUBG Mobile|pubg-mobile|pubgmobile.com|shooter
+pubgnewstate|PUBG: New State|pupg-new-state||shooter
+freefire|Free Fire|free-fire|ff.garena.com|shooter
+freefiremax|Free Fire MAX|free-fire-max|ff.garena.com|shooter
+callofduty|Call of Duty|call-of-duty|callofduty.com|shooter
+warzone|Call of Duty: Warzone|cod-warzone|callofduty.com/warzone|shooter
+apexlegends|Apex Legends|apex-legends|ea.com/games/apex-legends|shooter
+deltaforce|Delta Force|delta-force|playdeltaforce.com|shooter
+arenabreakout|Arena Breakout|arena-breakout||shooter
+farlight84|Farlight 84|farlight-84|farlightgames.com|shooter
+standoff2|Standoff 2|standoff|standoff2.com|shooter
+criticalops|Critical Ops|critical-ops|criticalopsgame.com|shooter
+bloodstrike|Blood Strike|project-bloodstrike||shooter
+rainbowsixmobile|Rainbow Six Mobile|rainbow-six-mobile|ubisoft.com|shooter
+modernwarships|Modern Warships|modern-warships|modernwarships.com|shooter
+brawlstars|Brawl Stars|brawlstars|supercell.com/en/games/brawlstars|shooter
+squadbusters|Squad Busters|squad-busters|supercell.com/en/games/squadbusters|shooter
+amongus|Among Us|amongus|innersloth.com|shooter
+goosegooseduck|Goose Goose Duck|goose-goose-duck|goosegooseduck.com|shooter
+fallguys|Fall Guys|fall-guys|fallguys.com|shooter
+stumbleguys|Stumble Guys|stumble-guys|stumbleguys.com|shooter
+smashkarts|Smash Karts|smash-karts|smashkarts.io|shooter
+rocketleaguesideswipe|Rocket League Sideswipe|rocket-league-sideswipe|rocketleague.com|shooter
+mightydoom|Mighty Doom|mighty-doom||shooter
+mlbb|Mobile Legends: Bang Bang|mobile-legends-bang-bang|mobilelegends.com|moba
+wildrift|Wild Rift|wild-rift|wildrift.leagueoflegends.com|moba
+arenaofvalor|Arena of Valor|arena-of-valor|arenaofvalor.com|moba
+honorofkings|Honor of Kings|honor-of-kings|honorofkings.com|moba
+lienquan|Lien Quan Mobile|lien-quan-mobile|lienquan.garena.vn|moba
+tft|Teamfight Tactics|team-fight-tactics|teamfighttactics.leagueoflegends.com|moba
+runeterra|Legends of Runeterra|legends-of-runterra|playruneterra.com|moba
+pokemonunite|Pokémon Unite|pokemon-unite|unite.pokemon.com|moba
+valorantmobile|Valorant Mobile|valorant-mobile|playvalorant.com|moba
+brawlhalla|Brawlhalla|brawlhalla|brawlhalla.com|moba
+masterduel|Yu-Gi-Oh! Master Duel|yu-gi-oh-master-duel|yugioh-masterduel.com|moba
+yugioh|Yu-Gi-Oh!|yu-gi-oh|yugioh-card.com|moba
+pokemontcgpocket|Pokémon TCG Pocket|pokemon-tcgp|pokemon.com/us/pokemon-tcg/pokemon-tcg-pocket|moba
+pokemontcglive|Pokémon TCG Live|pokemon-tcg-live|pokemon.com|moba
+genshin|Genshin Impact|genshin-impact|genshin.hoyoverse.com|rpg
+honkaistarrail|Honkai: Star Rail|honkai-star-rail|hsr.hoyoverse.com|rpg
+honkaiimpact|Honkai Impact 3rd|honkai-impact-3rd|honkaiimpact3.hoyoverse.com|rpg
+zenlesszonezero|Zenless Zone Zero|zenless-zone-zero|zenless.hoyoverse.com|rpg
+bluearchive|Blue Archive|blue-archive|bluearchive.nexon.com|rpg
+arknights|Arknights|arknights|arknights.global|rpg
+azurlane|Azur Lane|azur-lane|azurlane.yo-star.com|rpg
+goddessofvictorynikke|Goddess of Victory: Nikke|nikke|nikke-en.com|rpg
+reverse1999|Reverse: 1999|reverse-1999|reverse1999.bluepoch.com|rpg
+fategrandorder|Fate/Grand Order|fate-go|fate-go.us|rpg
+umamusume|Uma Musume Pretty Derby|uma-musume-pretty-derby||rpg
+dislyte|Dislyte|dislyte||rpg
+cookierunkingdom|Cookie Run: Kingdom|cookie-run-kingdom||rpg
+summonerswar|Summoners War|summoners-war|summonerswar.com|rpg
+afkarena|AFK Arena|afk-arena||rpg
+guardiantales|Guardian Tales|guardian-tales||rpg
+evertale|Evertale|evertale||rpg
+soulknight|Soul Knight|soul-knight|chillyroom.com|rpg
+archero|Archero|archero||rpg
+wherewindsmeet|Where Winds Meet|where-winds-meet|wherewindsmeet.com|rpg
+sololevelingarise|Solo Leveling: Arise|solo-leveling-arise||rpg
+jujutsukaisenphantomparade|Jujutsu Kaisen Phantom Parade|jujutsu-kaisen-phantom-parade||rpg
+osrs|Old School RuneScape|old-school-runescape|oldschool.runescape.com|rpg
+pokemongo|Pokémon GO|pokemon-go|pokemongolive.com|rpg
+pokemonhome|Pokémon HOME|pokemon-home|home.pokemon.com|rpg
+pokemonsleep|Pokémon Sleep|pokemon-sleep|pokemonsleep.net|rpg
+pokemonmasters|Pokémon Masters EX|pokemon-masters-ex|pokemonmasters.com|rpg
+pokemonquest|Pokémon Quest|pokemon-quest|quest.pokemon.com|rpg
+pokemoncaferemix|Pokémon Café ReMix|pokemon-cafe-remix|pokemon.com|rpg
+pikminbloom|Pikmin Bloom|pikminbloom|pikminbloom.com|rpg
+pokemmo|PokeMMO|pokemmo|pokemmo.com|rpg
+pocketcamp|Animal Crossing: Pocket Camp|pocket-camp|animal-crossing.com|rpg
+monsterhunternow|Monster Hunter Now|mh-now||rpg
+finalfantasyvii|Final Fantasy VII|ffvii||rpg
+chronotrigger|Chrono Trigger|chrono-trigger||rpg
+destinyrising|Destiny Rising|destiny-rising||rpg
+hadesstar|Hades' Star|hadesstar||rpg
+eveechoes|Eve Echoes|eve-echoes||rpg
+limbuscompany|Limbus Company|limbuscompany||rpg
+arknightsendfield|Arknights: Endfield|endfield||rpg
+aethergazer|Aether Gazer|aether-gazer||rpg
+alchemystars|Alchemy Stars|alchemy-stars||rpg
+narutostorm|Naruto Ultimate Ninja Storm|naruto-ultimate-ninja-storm|bandainamcoent.com|rpg
+skullgirls|Skullgirls|skullgirls|skullgirls.com|rpg
+valkyrieprofile|Valkyrie Profile|valkyrieprofile||rpg
+sdorica|Sdorica|sdorica||rpg
+browndust2|Brown Dust II|browndust-ii||rpg
+clashofclans|Clash of Clans|clash-of-clans|supercell.com/en/games/clashofclans|strategy
+clashroyale|Clash Royale|clash-royale|supercell.com/en/games/clashroyale|strategy
+clashmini|Clash Mini|clash-mini|supercell.com/en/games/clashmini|strategy
+hayday|Hay Day|hay-day|supercell.com/en/games/hayday|strategy
+riseofkingdoms|Rise of Kingdoms|rise-of-kingdoms||strategy
+kingdomrush|Kingdom Rush|kingdom-rush|kingdomrush.com|strategy
+polytopia|The Battle of Polytopia|polytopia|midjiwan.com|strategy
+bloonstd6|Bloons TD 6|bloonstd6|ninjakiwi.com|strategy
+stickwarlegacy|Stick War: Legacy|stick-war-legacy||strategy
+minimetro|Mini Metro|mini-metro|dinopoloclub.com|strategy
+plagueinc|Plague Inc.|plagueinc|ndemiccreations.com|strategy
+rebelinc|Rebel Inc.|rebel-inc|ndemiccreations.com|strategy
+lastwar|Last War: Survival|last-war||strategy
+plantsvszombies|Plants vs. Zombies|plants-vs-zombies|ea.com/games/plants-vs-zombies|strategy
+plantsvszombies2|Plants vs. Zombies 2|plants-vs-zombies-2|ea.com/games/plants-vs-zombies|strategy
+plantsvszombies3|Plants vs. Zombies 3|plants-vs-zombies-3|ea.com/games/plants-vs-zombies|strategy
+reigns|Reigns|reigns|reignsgame.com|strategy
+terraformingmars|Terraforming Mars|terraforming-mars||strategy
+minecraft|Minecraft|minecraft|minecraft.net|sandbox
+minecrafteducation|Minecraft Education|minecraft-education|education.minecraft.net|sandbox
+terraria|Terraria|terraria|terraria.org|sandbox
+subnautica|Subnautica|subnautica|subnautica.com|sandbox
+mindustry|Mindustry|mindustry|mindustrygame.github.io|sandbox
+townscaper|Townscaper|townscaper|townscapergame.com|sandbox
+arksurvival|ARK: Survival Evolved|ark-survival|playark.com|sandbox
+worldbox|WorldBox|worldbox||sandbox
+melonplayground|Melon Playground|melon-playground||sandbox
+gorebox|Gorebox|gorebox||sandbox
+solarsmash|Solar Smash|solar-smash||sandbox
+shapez|Shapez|shapez|shapez.io|sandbox
+spaceflightsimulator|Spaceflight Simulator|spaceflight-simulator||sandbox
+infinitecraft|Infinite Craft|infinite-craft|neal.fun/infinite-craft|sandbox
+pocketcity2|Pocket City 2|pocket-city-2||sandbox
+mysupermarketsimulator3d|My Supermarket Simulator 3D|my-supermarket-simulator-3d||sandbox
+supermarketmanagementsimulator|Supermarket Management Simulator|supermarket-management-simulator||sandbox
+pccreator|PC Creator|pc-creator||sandbox
+fifamobile|FIFA Mobile|fifa-mobile|ea.com/games/ea-sports-fc|sports
+eafc|EA SPORTS FC|ea-sports-fc-companion|ea.com/games/ea-sports-fc|sports
+efootball|eFootball|efootball|konami.com/efootball|sports
+topeleven|Top Eleven|top-eleven|topeleven.com|sports
+nba2kmobile|NBA 2K Mobile|nba-2k-mobile|nba.2k.com|sports
+nbalive|NBA Live|nba-live||sports
+dream11|Dream11|dream11|dream11.com|sports
+f1clash|F1 Clash|f1-clash|f1clash.com|sports
+mountainbikextreme|Mountain Bike Xtreme|mountain-bike-xtreme||sports
+wrestlingempire|Wrestling Empire|wrestling-empire||sports
+trueskate|True Skate|true-skate|trueaxis.com|sports
+asphalt9|Asphalt 9: Legends|asphalt-9|gameloft.com|racing
+asphalt8|Asphalt 8|asphalt-8|gameloft.com|racing
+asphaltnitro|Asphalt Nitro|asphalt-nitro|gameloft.com|racing
+realracing3|Real Racing 3|real-racing-3|ea.com/games/real-racing|racing
+nfsnolimits|Need for Speed No Limits|nfs-no-limits|ea.com/games/need-for-speed|racing
+carparking|Car Parking Multiplayer|car-parking|olzhass.com|racing
+bussid|Bus Simulator Indonesia|bus-simulator-indonesia|maleo.id|racing
+trafficrider|Traffic Rider|traffic-rider||racing
+trafficracer|Traffic Racer|traffic-racer||racing
+frlegends|FR Legends|fr-legends||racing
+assolutoracing|Assoluto Racing|assoluto-racing||racing
+pixelcarracer|Pixel Car Racer|pixel-car-racer||racing
+driveahead|Drive Ahead|drive-ahead||racing
+smashyroadwanted|Smashy Road: Wanted|smashy-road-wanted||racing
+drdriving|Dr. Driving|dr-driving||racing
+dragracing|Drag Racing|drag-racing||racing
+monoposto|Monoposto|monoposto||racing
+jellydrift|Drift Racing|jellydrift||racing
+racingxperience|Racing Xperience|racing-xperience||racing
+candycrush|Candy Crush Saga|candy-crush-saga|king.com|casual
+candycrushsoda|Candy Crush Soda Saga|candy-crush-soda|king.com|casual
+angrybirds|Angry Birds|angry-birds|angrybirds.com|casual
+angrybirds2|Angry Birds 2|angry-birds-2|angrybirds.com|casual
+angrybirdsspace|Angry Birds Space|angry-birds-space|angrybirds.com|casual
+badpiggies|Bad Piggies|bad-piggies|rovio.com|casual
+subwaysurfers|Subway Surfers|subwaysurf|sybogames.com|casual
+templerun|Temple Run|temple-run|imangistudios.com|casual
+fruitninja|Fruit Ninja|fruit-ninja|halfbrick.com|casual
+jetpackjoyride|Jetpack Joyride|jetpack-joyride|halfbrick.com|casual
+cuttherope|Cut the Rope|cut-the-rope|zeptolab.com|casual
+cuttherope2|Cut the Rope 2|cut-the-rope-2|zeptolab.com|casual
+hungryshark|Hungry Shark|hungry-shark||casual
+crossyroad|Crossy Road|crossy-road|crossyroad.com|casual
+flappybird|Flappy Bird|flappy-bird||casual
+tetris|Tetris|tetris|tetris.com|casual
+pacman|Pac-Man|pacman|pacman.com|casual
+monopoly|Monopoly|monopoly|hasbro.com|casual
+ludoking|Ludo King|ludo-king|ludoking.com|casual
+ludoclub|Ludo Club|ludo-club||casual
+coinmaster|Coin Master|coin-master|moonactive.com|casual
+royalmatch|Royal Match|royal-match|royalmatch.com|casual
+paperio2|Paper.io 2|paper-io-2|voodoo.io|casual
+holeio|Hole.io|hole-io|voodoo.io|casual
+agario|Agar.io|agar-io|agar.io|casual
+snakeio|Snake.io|snake-io||casual
+bowmasters|Bowmasters|bowmasters|playgendary.com|casual
+knifehit|Knife Hit|knife-hit|ketchapp.com|casual
+colorswitch|Color Switch|color-switch||casual
+talkingtom|Talking Tom|talking-tom|outfit7.com|casual
+talkingangela|Talking Angela|talking-angela|outfit7.com|casual
+talkingtomgoldrun|Talking Tom Gold Run|talking-tom-gold-run|outfit7.com|casual
+wordle|Wordle|wordle|nytimes.com/games/wordle|casual
+wordsofwonders|Words of Wonders|words-of-wonders-crossword||casual
+idleminer|Idle Miner Tycoon|idle-miner|kolibrigames.com|casual
+suikagame|Suika Game|suika-game||casual
+pianotiles|Piano Tiles|piano-tiles||casual
+pianotiles2|Piano Tiles 2|piano-tiles-2||casual
+musedash|Muse Dash|muse-dash|musedash.moe|casual
+cytus2|Cytus II|cytus-ii|rayark.com|casual
+deemo|Deemo|deemo|rayark.com|casual
+zepeto|Zepeto|zepeto|zepeto.me|casual
+recroom|Rec Room|rec-room|recroom.com|casual
+shadowfight2|Shadow Fight 2|shadow-fight-2|nekki.com|casual
+shadowfight3|Shadow Fight 3|shadow-fight-3|nekki.com|casual
+shadowfight4|Shadow Fight 4|shadow-fight-4|nekki.com|casual
+stickmanhook|Stickman Hook|stickman-hook||casual
+triviacrack|Trivia Crack|trivia-crack|triviacrack.com|casual
+rummikub|Rummikub|rummikub|rummikub.com|casual
+dumbwaystodie|Dumb Ways to Die|dumb-ways|dumbwaystodie.com|casual
+monumentvalley|Monument Valley|monument-valley|monumentvalleygame.com|casual
+monumentvalley2|Monument Valley 2|monument-valley-2|monumentvalleygame.com|casual
+monumentvalley3|Monument Valley 3|monument-valley-3|monumentvalleygame.com|casual
+blockblast|Block Blast|block-blast-adventure-master||casual
+woodoku|Woodoku|woodoku||casual
+watersort|Water Sort|water-sort||casual
+bubblepop|Bubble Pop|bubble-pop||casual
+bejeweledblitz|Bejeweled Blitz|bejeweled-blitz|ea.com|casual
+bejeweled3|Bejeweled 3|bejeweled-3|ea.com|casual
+gardenscapes|Gardenscapes|gardenscapes|playrix.com|casual
+homescapes|Homescapes|homescapes|playrix.com|casual
+township|Township|township|playrix.com|casual
+magicsurvival|Magic Survival|magic-survival||casual
+survivorio|Survivor.io|survivor-io||casual
+altosadventure|Alto's Adventure|alto|noodlecake.com|casual
+gettingoverit|Getting Over It|getting-over-it|foddy.net|casual
+braintest|Brain Test|brain-test||casual
+brainout|Brain Out|brain-out||casual
+ducklife|Duck Life|duck-life-1||casual
+earntodierogue|Earn to Die: Rogue|earn-to-die-rogue||casual
+happywheels|Happy Wheels|happy-wheels||casual
+redball4|Red Ball 4|red-ball-4||casual
+sodadungeon2|Soda Dungeon 2|sodadungeon2||casual
+sliceanddice|Slice & Dice|slice-and-dice||casual
+hollowknight|Hollow Knight|hollow-knight|hollowknight.com|indie
+silksong|Hollow Knight: Silksong|hollow-knight-silksong|hollowknightsilksong.com|indie
+cuphead|Cuphead|cuphead|cuphead.com|indie
+balatro|Balatro|balatro|playbalatro.com|indie
+deadcells|Dead Cells|dead-cells|dead-cells.com|indie
+enterthegungeon|Enter the Gungeon|enter-the-gungeon|enterthegungeon.com|indie
+exitthegungeon|Exit the Gungeon|exit-the-gungeon|enterthegungeon.com|indie
+papersplease|Papers, Please|papers-please|papersplea.se|indie
+returntomonkeyisland|Return to Monkey Island|return-to-monkey-island|returntomonkeyisland.com|indie
+littlenightmares|Little Nightmares|little-nightmares|little-nightmares.com|indie
+vampiresurvivors|Vampire Survivors|vampiresurvivors|poncle.games|indie
+shatteredpixeldungeon|Shattered Pixel Dungeon|shatteredpixeldungeon|shatteredpixel.com|indie
+kingdomtwocrowns|Kingdom Two Crowns|kingdom-two-crowns|kingdomthegame.com|indie
+celeste|Celeste|celeste||indie
+slaythespire|Slay the Spire|slay-the-spire||indie
+granny|Granny|granny||indie
+baldisbasics|Baldi's Basics|baldis-basics-classic|baldisbasics.com|indie
+doom|DOOM|doom||indie
+thetalosprinciple|The Talos Principle|the-talos-principle||indie
+castlevania|Castlevania|castlevania||indie
+myfriendpedro|My Friend Pedro|my-friend-pedro||indie
+garena|Garena|garena|garena.com|platform
+xboxgamepass|Xbox Game Pass|xbox-gamepass|xbox.com/xbox-game-pass|platform
+ubisoftconnect|Ubisoft Connect|ubisoft-connect|ubisoft.com|platform
+hoyolab|HoYoLAB|hoyolab|hoyolab.com|platform
+nintendoswitchonline|Nintendo Switch Online|nintendo-switch-online|nintendo.com|platform
+mynintendo|My Nintendo|my-nintendo|nintendo.com|platform
+nintendomusic|Nintendo Music|nintendo-music|nintendo.com|platform
+dokkanbattle|Dragon Ball Z Dokkan Battle|dbz|bandainamcoent.com|rpg
+fragproshooter|FRAG Pro Shooter|frag|fragproshooter.com|shooter

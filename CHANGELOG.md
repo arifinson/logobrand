@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.0
+- 1,142 new brand icons. `/platforms` and `/all` grow by 593 (now 3,371 presets in 24 groups, 4,073 brands in `/all`); three new entry points add 549 more.
+- New group `aimodels` (150): AI labs, model families and inference providers such as Mistral, Stability AI, Together AI and Kling. Icons from Lobe Icons (MIT).
+- New group `crypto` (443): coins and tokens from cryptocurrency-icons (CC0). Coins have no single official site, so they have no link.
+- New entry point `logobrand/games` (255 popular games): Minecraft, PUBG Mobile (`pubgm`), PUBG: New State, Free Fire, Mobile Legends (`mlbb`), Genshin Impact, Honkai: Star Rail, Call of Duty, Brawl Stars, Clash of Clans, Among Us and more, in 10 groups.
+- New entry point `logobrand/indonesia` (57): Tokopedia, Traveloka, DANA, OVO, GoPay, Vidio, Telkomsel, BRImo, myBCA, Livin' by Mandiri, PLN Mobile and more.
+- New entry point `logobrand/apps` (237): regional and global apps, banks, telcos, airlines, delivery and tools.
+- The three new entry points use outline icons from Arcticons (CC BY-SA 4.0). They are separate on purpose, so the rest of the package stays plain MIT. See `THIRD_PARTY_NOTICES.md`.
+- CLI: `list --source games|indonesia|apps|any`, `search` now also finds games and apps, new `info`, `groups` and `svg` commands, and `--json` output.
+- `brand()` errors now point to the new entry points. Items may have no `url` (coins); the component already handled that.
+- `npm run push`: tests, commits, tags and pushes to GitHub (see the README). Never force-pushes and never stores your token.
+- Docs playground now covers the new icons and writes the right import lines. CI workflow added. Line endings are now LF everywhere (`.gitattributes`).
+
 ## 1.0.1
 - Fix: `url` values starting with `./`, `../` or `?` are now rendered as links, as the docs already said. Before, only `/path` and `#anchor` worked. Unsafe links (`javascript:`, `data:`, `//host`, bare hosts) are still blocked.
 

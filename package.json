@@ -1,7 +1,7 @@
 {
   "name": "logobrand",
-  "version": "1.0.1",
-  "description": "A logo wall for React and Next.js: grid or marquee, icon or cover, transparent backgrounds, 2,778 platform presets in 22 groups and 3,400+ brand icons.",
+  "version": "1.1.0",
+  "description": "A logo wall for React and Next.js: grid or marquee, icon or cover, transparent backgrounds, 3,371 platform presets in 24 groups, 4,000+ brand icons, plus 549 game, Indonesian and app icons.",
   "keywords": [
     "react",
     "nextjs",
@@ -14,7 +14,15 @@
     "polar",
     "tech-stack-badges",
     "icons",
-    "brand-logos"
+    "brand-logos",
+    "games",
+    "minecraft",
+    "pubg",
+    "free-fire",
+    "mobile-legends",
+    "crypto",
+    "ai-logos",
+    "indonesia"
   ],
   "author": "arifinson",
   "license": "MIT",
@@ -47,6 +55,18 @@
       "types": "./dist/all.d.ts",
       "default": "./dist/all.js"
     },
+    "./games": {
+      "types": "./dist/games.d.ts",
+      "default": "./dist/games.js"
+    },
+    "./indonesia": {
+      "types": "./dist/indonesia.d.ts",
+      "default": "./dist/indonesia.js"
+    },
+    "./apps": {
+      "types": "./dist/apps.d.ts",
+      "default": "./dist/apps.js"
+    },
     "./package.json": "./package.json"
   },
   "typesVersions": {
@@ -59,13 +79,23 @@
       ],
       "styles.css": [
         "dist/styles.d.ts"
+      ],
+      "games": [
+        "dist/games.d.ts"
+      ],
+      "indonesia": [
+        "dist/indonesia.d.ts"
+      ],
+      "apps": [
+        "dist/apps.d.ts"
       ]
     }
   },
   "files": [
     "bin",
     "dist",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "THIRD_PARTY_NOTICES.md"
   ],
   "sideEffects": [
     "*.css"
@@ -76,12 +106,17 @@
   "scripts": {
     "test": "node --test",
     "gen": "node scripts/gen.cjs",
+    "docs": "node scripts/docs.cjs",
+    "build": "npm run gen && npm run docs",
+    "push": "node scripts/push.mjs",
     "prepublishOnly": "npm install --no-audit --no-fund && npm test"
   },
   "peerDependencies": {
     "react": ">=18"
   },
   "devDependencies": {
+    "@iconify-json/arcticons": "1.2.63",
+    "@iconify-json/cryptocurrency": "1.2.3",
     "@lobehub/icons-static-svg": "1.107.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

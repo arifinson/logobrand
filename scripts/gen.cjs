@@ -8,6 +8,7 @@ const React = require("react");
 const { renderToStaticMarkup } = require("react-dom/server");
 
 const dist = path.join(__dirname, "..", "dist");
+const fullUrl = (u) => (u ? "https://" + u : "");
 
 // Icons that are not in Simple Icons.
 const read = (file) => fs.readFileSync(path.join(__dirname, file), "utf8").trim();
@@ -245,6 +246,18 @@ meshy|Meshy|lobe:meshy|meshy.ai
 PRESETS.push(...AI_TOOLS);
 GROUPS.aitools = AI_TOOLS.map((row) => row[0]).join(" ");
 
+// 1.1.0: AI model makers and providers (Lobe Icons, MIT) and coins (cryptocurrency-icons, CC0).
+const readRows = (file) =>
+  fs.readFileSync(path.join(__dirname, file), "utf8").split("\n").filter((l) => l.trim() && !l.startsWith("#")).map((l) => l.split("|").map((x) => x.trim()));
+for (const file of ["presets-ai-models.txt", "presets-crypto.txt"]) {
+  for (const [key, name, spec, url, group] of readRows(file)) {
+    if (!/^[a-z][a-z0-9]*$/.test(key) || RESERVED.has(key)) throw new Error(`Bad preset key: ${key}`);
+    PRESETS.push([key, name, spec, url]);
+    GROUPS[group] = GROUPS[group] ? GROUPS[group] + " " + key : key;
+  }
+}
+const CRYPTO = JSON.parse(fs.readFileSync(require.resolve("@iconify-json/cryptocurrency/icons.json"), "utf8")).icons;
+
 function lobe(slug) {
   const svg = fs.readFileSync(require.resolve(`@lobehub/icons-static-svg/icons/${slug}.svg`), "utf8");
   const root = svg.match(/<svg[^>]*>/)[0];
@@ -289,31 +302,36 @@ for (const [key, name, spec, url] of PRESETS) {
   let icon;
   if (spec === "text:") {
     presetKeys.push(key);
-    platformLines.push(`export const ${key} = /* @__PURE__ */ ({ name: ${JSON.stringify(name)}, url: ${JSON.stringify("https://" + url)} });`);
+    platformLines.push(`export const ${key} = /* @__PURE__ */ ({ name: ${JSON.stringify(name)}, url: ${JSON.stringify(fullUrl(url))} });`);
     platformTypes.push(`export declare const ${key}: BrandIconsItem;`);
     continue;
   }
   if (spec.startsWith("lobe:")) {
     icon = lobe(spec.slice(5));
-    extraBrands[key] = [name, icon.viewBox, icon.inner, `https://${url}`];
+    extraBrands[key] = [name, icon.viewBox, icon.inner, fullUrl(url)];
+  } else if (spec.startsWith("crypto:")) {
+    const c = CRYPTO[spec.slice(7)];
+    if (!c || /\sid=|url\(#|<defs|<style|<image|Gradient|<mask|<clipPath|<use/.test(c.body)) throw new Error(`No usable coin icon for preset ${key}`);
+    icon = { viewBox: "0 0 32 32", inner: c.body };
+    extraBrands[key] = [name, icon.viewBox, icon.inner, fullUrl(url)];
   } else if (spec.startsWith("custom:")) {
     icon = CUSTOM[spec.slice(7)];
     if (!icon) throw new Error(`No custom icon for preset ${key}`);
-    extraBrands[key] = [name, icon.viewBox, icon.inner, `https://${url}`];
+    extraBrands[key] = [name, icon.viewBox, icon.inner, fullUrl(url)];
   } else if (spec.startsWith("fa6:")) {
     if (!FA[spec.slice(4)]) throw new Error(`No Font Awesome icon for preset ${key}`);
     const { viewBox, inner } = parse(FA[spec.slice(4)]);
     icon = { viewBox, inner };
-    extraBrands[key] = [name, viewBox, inner, `https://${url}`];
+    extraBrands[key] = [name, viewBox, inner, fullUrl(url)];
   } else {
     const slug = spec.split(",").find((s) => Si["Si" + s]);
     if (!slug) throw new Error(`No icon for preset ${key}`);
     icon = parse(Si["Si" + slug]);
-    presetBySlug.set(slug.toLowerCase(), { name, url: `https://${url}` });
+    presetBySlug.set(slug.toLowerCase(), { name, url: fullUrl(url) });
   }
   presetKeys.push(key);
   platformLines.push(
-    `export const ${key} = /* @__PURE__ */ item(${JSON.stringify(name)}, ${JSON.stringify("https://" + url)}, ${JSON.stringify(icon.viewBox)}, ${JSON.stringify(icon.inner)});`,
+    `export const ${key} = /* @__PURE__ */ item(${JSON.stringify(name)}, ${JSON.stringify(fullUrl(url))}, ${JSON.stringify(icon.viewBox)}, ${JSON.stringify(icon.inner)});`,
   );
   platformTypes.push(`export declare const ${key}: BrandIconsItem;`);
 }
@@ -321,7 +339,7 @@ for (const [key, name, spec, url] of PRESETS) {
 for (const [group, keys] of Object.entries(GROUPS)) {
   for (const k of keys.split(" ")) if (!presetKeys.includes(k)) throw new Error(`Group ${group}: unknown preset ${k}`);
 }
-if (new Set(presetKeys).size !== presetKeys.length) throw new Error("Duplicate preset key");
+{ const seen = new Set(); for (const k of presetKeys) { if (seen.has(k)) throw new Error(`Duplicate preset key: ${k}`); seen.add(k); } }
 const names = PRESETS.map((p) => p[1].toLowerCase());
 if (new Set(names).size !== names.length) throw new Error("Duplicate preset name");
 const grouped = Object.values(GROUPS).flatMap((v) => v.split(" "));
@@ -335,7 +353,7 @@ fs.writeFileSync(
 
 const item = (name, url, viewBox, html) => ({
   name,
-  url,
+  ...(url ? { url } : {}),
   icon: jsx("svg", { viewBox, fill: "currentColor", dangerouslySetInnerHTML: { __html: html } }),
 });
 
@@ -498,7 +516,8 @@ export function brand(input, overrides) {
   if (key === null) {
     const hints = suggest(input);
     throw new Error(
-      \`[logobrand] Unknown brand "\${input}".\` + (hints.length ? \` Did you mean: \${hints.join(", ")}?\` : ""),
+      \`[logobrand] Unknown brand "\${input}".\` + (hints.length ? \` Did you mean: \${hints.join(", ")}?\` : "") +
+        \` Games and apps live in logobrand/games, logobrand/indonesia and logobrand/apps.\`,
     );
   }
   const [name, viewBox, html, url] = data[key];
@@ -546,3 +565,4 @@ export declare function brands(keys: string[]): BrandIconsItem[];
 `,
 );
 console.log(`presets: ${presetKeys.length}, brands: ${Object.keys(data).length}`);
+require("./gen-packs.cjs");

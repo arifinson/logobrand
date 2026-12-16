@@ -1,6 +1,6 @@
 # logobrand
 
-A logo wall for React and Next.js. Grid or endless marquee, logos with names ("cover") or icons only, dark, light or transparent background, 2,778 ready-made presets in 22 groups and 3,400+ brand icons.
+A logo wall for React and Next.js. Grid or endless marquee, logos with names ("cover") or icons only, dark, light or transparent background, 3,371 ready-made presets in 24 groups, 4,000+ brand icons, and 549 more icons for games, Indonesian brands and apps.
 
 Works in Next.js (App Router and Pages), Vite and any React 18+ project. It uses no hooks, so it also works as a Server Component. The package is ESM only.
 
@@ -35,8 +35,15 @@ The component renders only logos. It has no `title` prop: write your own heading
 npm install logobrand
 npx logobrand list              # 50 brands
 npx logobrand list --100        # 100 brands
-npx logobrand search react      # every match
+npx logobrand search react      # every match, in every source
+npx logobrand search minecraft  # finds games and apps too
+npx logobrand list --source games
+npx logobrand info pubgm        # name, link, import line
+npx logobrand groups games      # groups and sizes
+npx logobrand svg pubgm --size 64 --color "#fff" --out pubgm.svg
 ```
+
+Add `--json` to `list`, `search` and `groups` for scripts. Sources are `all` (default), `games`, `indonesia`, `apps` and `any`.
 
 Without installing first, run `npx logobrand list`.
 
@@ -83,7 +90,7 @@ Item fields: `name` (text), `icon` (any React node, colored with `currentColor`)
 
 ## Presets (`/platforms`)
 
-2,778 presets, each exported by name (`nextjs`, `polarsh`, `supabase`, `aws`...), plus `allPlatforms` and `groups`. Import only what you use: bundlers drop the rest. `allPlatforms` and `groups` pull in all 2,778 (about 1.5 MB of source).
+3,371 presets, each exported by name (`nextjs`, `polarsh`, `supabase`, `aws`...), plus `allPlatforms` and `groups`. Import only what you use: bundlers drop the rest. `allPlatforms` and `groups` pull in all 3,371 (about 1.8 MB of source).
 
 - `frontend`: nextjs, react, vue, nuxt, angular, svelte, astro, vite, tailwindcss, shadcnui, lucide, typescript, javascript, remix, solidjs, qwik, htmx, bootstrap, preact, alpinejs, emberjs, jquery, lit, stencil, gatsby, eleventy, hugo, jekyll, docusaurus, storybook, redux, reactrouter, reactquery, threejs, chartjs, framer, sass, postcss, styledcomponents, mui, chakraui, antdesign, daisyui, radixui, bulma, mantine, babel, rollupjs, esbuild, turborepo, nx, vuetify, quasar, ionic, capacitor, electron, tauri, html5, css, webassembly, trpc, zod, axios, mobx, rxjs, leaflet, mapbox, biome, prettier, stylelint, wix, webflow, shopify
 - `mobile`: expo, flutter, swift, kotlin, androidstudio, android, ios, xcode, dart, nativescript, jetpackcompose, fastlane, googleplay, appstore, revenuecat, unity, unrealengine, godotengine
@@ -108,7 +115,29 @@ Item fields: `name` (text), `icon` (any React node, colored with `currentColor`)
 - `roblox`: robloxstudio, lemonade, agilebot, rostudio, telosforge, framewisp
 - `aitools`: openai, codex, claudecode, geminicli, cline, roocode, kilocode, opencode, openhands, antigravity, trae, kiro, lovable, v0, devin, goose, junie, openclaw, manus, openrouter, grok, qwen, kimi, minimax, zai, cohere, groq, lmstudio, openwebui, comfyui, dify, firecrawl, midjourney, runway, meshy
 
+- `aimodels`: mistral, stability, together, fireworks, nebius, kling, luma, ideogram, recraft, krea, sambanova, cerebras and 138 more AI labs, model families and providers
+- `crypto`: 443 coins and tokens such as `aave`, `arcblock`, `zilliqa`. They have no `url` because a coin has no single official site.
+
 Brands that Simple Icons no longer ships (Slack, Twilio, Adobe and others) are not presets. Pass your own file instead: `{ name: "Slack", image: "/slack.svg", url: "https://slack.com" }`.
+
+## Games, Indonesian brands and apps
+
+549 more icons live in three extra entry points, so they only reach your bundle if you import them. Each one exports every item by name, plus `groups` and a list with everything (`allGames`, `allIndonesia`, `allApps`).
+
+```tsx
+import { BrandIcons } from "logobrand";
+import { minecraft, pubgm, freefire, mlbb } from "logobrand/games";
+import { tokopedia, dana, gojek } from "logobrand/indonesia";
+import "logobrand/styles.css";
+
+<BrandIcons items={[minecraft, pubgm, freefire, mlbb, tokopedia, dana]} />;
+```
+
+- `logobrand/games` (255): `shooter` (PUBG Mobile `pubgm`, PUBG: New State, Free Fire, Call of Duty, Brawl Stars, Among Us...), `moba` (Mobile Legends `mlbb`, Wild Rift, Honor of Kings, Pokémon Unite...), `rpg` (Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Blue Archive, Pokémon GO...), `strategy` (Clash of Clans, Clash Royale, Hay Day...), `sandbox` (Minecraft, Terraria, Subnautica...), `sports`, `racing` (Asphalt, Bus Simulator Indonesia...), `casual` (Candy Crush, Angry Birds, Subway Surfers...), `indie` and `platform` (Garena, Xbox Game Pass...).
+- `logobrand/indonesia` (57): `ecommerce`, `fintech`, `bank`, `telco`, `transport`, `media`, `health`, `gov`... Tokopedia, Traveloka, DANA, OVO, GoPay, Vidio, Telkomsel, BRImo, myBCA and more.
+- `logobrand/apps` (237): `finance`, `telco`, `travel`, `retail`, `media`, `social`, `tools`.
+
+These are outline icons from [Arcticons](https://github.com/Arcticons-Team/Arcticons), **CC BY-SA 4.0**, not MIT. Credit Arcticons and share changes to those icons under the same license. See `THIRD_PARTY_NOTICES.md`. They are separate entry points on purpose: if you never import them, none of these icons are in your project. Popular games that are on Simple Icons (Steam, Epic Games, Valorant, League of Legends, Fortnite, PUBG...) are in `/platforms` and `/all` as before. Use `npx logobrand search <name>` to find any key.
 
 ## Any brand (`/all`)
 
@@ -135,7 +164,7 @@ brand("polarsh", { image: "/polar.png", url: "https://my.site" }) // your logo a
 
 `brand()` accepts a Simple Icons slug or a name and throws an error with suggestions when the brand is unknown, so typos fail at build time. Names of lesser-known brands are generated from the slug, so pass `{ name }` when you want exact spelling.
 
-`/all` is about 4.8 MB. Use it in Server Components, and **do not import it from a file with `"use client"`**, or it will be shipped to the browser.
+`/all` is about 5.5 MB. Use it in Server Components, and **do not import it from a file with `"use client"`**, or it will be shipped to the browser.
 
 ## Colors
 
@@ -151,16 +180,31 @@ Override CSS variables on the component or a parent:
 
 `theme="auto"` uses `prefers-color-scheme`. If your site switches themes with a class (for example Tailwind's `dark`), use `theme="transparent"` and set the text color on a parent.
 
+## Publishing to GitHub (maintainers)
+
+`npm run push` runs the tests, commits, tags `v<version>` and pushes to `repository.url` of `package.json`. It never force-pushes. Without a `.git` folder it starts from the remote history, so your commit lands on top of what is on GitHub.
+
+```bash
+export GITHUB_TOKEN=github_pat_...   # fine-grained token, "Contents: read and write"
+npm run push -- --dry-run            # show the steps, change nothing
+npm run push                         # test, commit "Release 1.1.0", tag v1.1.0, push
+npm run push -- --release            # also create the GitHub Release from the CHANGELOG
+```
+
+Options: `--message`, `--branch`, `--remote`, `--tag`, `--no-tag`, `--skip-tests`, `--dir`, `--help`. If you use SSH or a credential manager, you do not need a token. Make sure `CHANGELOG.md` has a `## <version>` section first. To rebuild the icon data after changing `scripts/`, run `npm run build`.
+
 ## TypeScript
 
-Types are included. `logobrand/platforms`, `/all` and `/styles.css` also resolve with the older `moduleResolution: "node"`. `import "logobrand/styles.css"` type-checks without a global `*.css` declaration (TypeScript 6 checks side-effect imports by default).
+Types are included. `logobrand/platforms`, `/all`, `/games`, `/indonesia`, `/apps` and `/styles.css` also resolve with the older `moduleResolution: "node"`. `import "logobrand/styles.css"` type-checks without a global `*.css` declaration (TypeScript 6 checks side-effect imports by default).
 
 ## License and credits
 
 MIT. Logos and brand names belong to their respective owners; check their brand guidelines before use.
 
 - The **TelosForge** mark is traced from artwork supplied by its owner. **AgileBot** and **RoStudio** are traced from supplied PNG marks, and **Lemonade** is the icon from its logomark SVG.
-- Some AI tool icons come from [LobeHub Icons](https://github.com/lobehub/lobe-icons) (MIT).
+- The AI tools and AI models icons come from [LobeHub Icons](https://github.com/lobehub/lobe-icons) (MIT).
+- The `crypto` icons come from [cryptocurrency-icons](https://github.com/spothq/cryptocurrency-icons) (CC0).
+- `logobrand/games`, `/indonesia` and `/apps` use [Arcticons](https://github.com/Arcticons-Team/Arcticons) (**CC BY-SA 4.0**). Details in `THIRD_PARTY_NOTICES.md`.
 - Most icon data comes from [Simple Icons](https://simpleicons.org) (CC0) via react-icons.
 - The **Polar** icon is the current Polar mark from [polarsource/polar](https://github.com/polarsource/polar) (Apache-2.0).
 - The **AWS** icon is from [Font Awesome Free](https://fontawesome.com) 6 (brands, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).

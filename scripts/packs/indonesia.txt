@@ -1,0 +1,57 @@
+tokopedia|Tokopedia|tokopedia|tokopedia.com|ecommerce
+lazada|Lazada|lazada|lazada.co.id|ecommerce
+zalora|Zalora|zalora|zalora.co.id|ecommerce
+olx|OLX|olx|olx.co.id|ecommerce
+alfagift|Alfagift|alfagift|alfagift.id|ecommerce
+tiktokshop|TikTok Shop|tiktok-shop|tiktok.com/shop|ecommerce
+chatime|Chatime|chatime|chatime.co.id|ecommerce
+dana|DANA|dana|dana.id|fintech
+ovo|OVO|ovo|ovo.id|fintech
+gopay|GoPay|gopay|gopay.co.id|fintech
+shopeepay|ShopeePay|shopeepay|shopeepay.co.id|fintech
+jenius|Jenius|jenius|jenius.com|fintech
+kredivo|Kredivo|kredivo|kredivo.com|fintech
+atome|Atome|atome|atome.id|fintech
+bibit|Bibit|bibit|bibit.id|fintech
+ajaib|Ajaib|ajaib|ajaib.co.id|fintech
+flip|Flip|flip|flip.id|fintech
+mybca|myBCA|mybca|bca.co.id|bank
+bcamobile|BCA mobile|bca-mobile|bca.co.id|bank
+livinbymandiri|Livin' by Mandiri|livin-by-mandiri|bankmandiri.co.id|bank
+brimo|BRImo|brimo|bri.co.id|bank
+bnimobilebanking|BNI Mobile Banking|bni-mobile-banking|bni.co.id|bank
+seabank|SeaBank|seabank|seabank.co.id|bank
+maybank|Maybank|maybank|maybank.co.id|bank
+mytelkomsel|MyTelkomsel|mytelkomsel|telkomsel.com|telco
+byu|by.U|byu|byu.id|telco
+myim3|myIM3|myim3|im3.co.id|telco
+myxl|myXL|myxl|xl.co.id|telco
+maxim|Maxim|maxim|taximaxim.com|transport
+kaiaccess|KAI Access|kai-access|kai.id|transport
+whoosh|Whoosh|whoosh|kcic.co.id|transport
+traveloka|Traveloka|traveloka|traveloka.com|transport
+jandtexpress|J&T Express|j-and-t-express|jet.co.id|transport
+tiki|TIKI|tiki|tiki.id|transport
+lalamove|Lalamove|lalamove|lalamove.com|transport
+vidio|Vidio|vidio|vidio.com|media
+tixid|TIX ID|tix-id|tix.id|media
+tempo|Tempo|tempo|tempo.co|media
+bigolive|Bigo Live|bigo-live|bigo.tv|media
+cinepolis|Cinépolis|cinepolis|cinepolis.co.id|media
+guardian|Guardian|guardian|guardian.co.id|health
+mobilejkn|Mobile JKN|mobile-jkn|bpjs-kesehatan.go.id|health
+satusehat|SATUSEHAT|satusehat|satusehat.kemkes.go.id|health
+manulifeindonesia|Manulife Indonesia|manulife|manulife.co.id|health
+brainly|Brainly|brainly|brainly.co.id|edu
+plnmobile|PLN Mobile|pln-mobile|pln.co.id|gov
+jago|Bank Jago|jago|jago.com|bank
+axismobile|Axis|axismobile|axis.co.id|telco
+btnmobile|BTN Mobile Banking|btn-mobile-banking|btn.co.id|bank
+infobmkg|Info BMKG|e-bmkg|bmkg.go.id|gov
+jmo|JMO|jmo|bpjsketenagakerjaan.go.id|health
+labamu|Labamu|labamu|labamu.id|fintech
+mysmartfren|mySmartfren|mysmartfren|smartfren.com|telco
+nuonline|NU Online|nu-online|nu.or.id|media
+mpajak|m-Pajak|m-pajak|pajak.go.id|gov
+shopeelite|Shopee Lite|shopee-lite|shopee.co.id|ecommerce
+alquranindonesia|Al-Quran Indonesia|al-quran-indonesia||media

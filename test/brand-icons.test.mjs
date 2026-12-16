@@ -273,15 +273,16 @@ test("output is deterministic (hydration safe)", () => {
   }
 });
 
-test("platforms: exactly 2778 presets, unique, complete and grouped exactly once", () => {
+test("platforms: exactly 3371 presets, unique, complete and grouped exactly once", () => {
   const { allPlatforms, groups } = platforms;
-  assert.equal(allPlatforms.length, 2778);
-  assert.equal(new Set(allPlatforms.map((p) => p.name)).size, 2778);
+  assert.equal(allPlatforms.length, 3371);
+  assert.equal(new Set(allPlatforms.map((p) => p.name)).size, 3371);
   for (const p of allPlatforms) {
     assert.ok(p.name, p.name);
     if (TEXT_ONLY.has(p.name)) { assert.ok(!p.icon && !p.image, p.name); continue; }
     assert.ok(p.icon || p.image, p.name);
-    assert.match(p.url, /^https:\/\/[a-z0-9.-]+/i, p.name);
+    if (!p.url) assert.ok(platforms.groups.crypto.includes(p), `${p.name} has no link`); // coins have no single official site
+    else assert.match(p.url, /^https:\/\/[a-z0-9.-]+/i, p.name);
     if (!p.icon) {
       assert.match(p.image, /^https:\/\//, p.name);
       continue;
@@ -290,16 +291,16 @@ test("platforms: exactly 2778 presets, unique, complete and grouped exactly once
     assert.ok(p.icon.props.dangerouslySetInnerHTML.__html.length > 20, p.name);
   }
   const grouped = Object.values(groups).flat();
-  assert.equal(grouped.length, 2778);
-  assert.equal(new Set(grouped).size, 2778);
+  assert.equal(grouped.length, 3371);
+  assert.equal(new Set(grouped).size, 3371);
   assert.deepEqual(new Set(grouped), new Set(allPlatforms));
-  assert.deepEqual(Object.keys(groups), ["frontend", "mobile", "backend", "database", "hosting", "devops", "testing", "ai", "services", "cms", "payments", "security", "analytics", "communication", "productivity", "design", "os", "editors", "community", "more", "roblox", "aitools"]);
+  assert.deepEqual(Object.keys(groups), ["frontend", "mobile", "backend", "database", "hosting", "devops", "testing", "ai", "services", "cms", "payments", "security", "analytics", "communication", "productivity", "design", "os", "editors", "community", "more", "roblox", "aitools", "aimodels", "crypto"]);
   assert.equal(platforms.nextjs.name, "Next.js");
 });
 
 test("platforms: extended presets are real brands with their own icon and a clean https link", () => {
   const entries = Object.entries(platforms).filter(([, v]) => v && v.name);
-  assert.equal(entries.length, 2778);
+  assert.equal(entries.length, 3371);
   const markup = new Map();
   for (const [key, item] of entries) {
     assert.match(key, /^[a-z][a-z0-9]*$/, key);
@@ -307,6 +308,7 @@ test("platforms: extended presets are real brands with their own icon and a clea
     const html = item.icon ? item.icon.props.dangerouslySetInnerHTML.__html : item.image;
     assert.ok(!markup.has(html), `${key} reuses the icon of ${markup.get(html)}`);
     markup.set(html, key);
+    if (!item.url) { assert.ok(platforms.groups.crypto.includes(item), key); continue; }
     assert.doesNotThrow(() => new URL(item.url), key);
     assert.equal(new URL(item.url).protocol, "https:", key);
   }
@@ -340,7 +342,7 @@ test("platforms: Polar (polarsh) and AWS are real presets, not look-alikes", () 
 });
 
 test("all: brand lookup by slug or name", () => {
-  assert.ok(brandKeys.length >= 3400);
+  assert.ok(brandKeys.length >= 4000);
   assert.ok(Object.isFrozen(brandKeys));
   assert.equal(brand("nextdotjs").name, "Next.js");
   assert.equal(brand("Next.js").name, "Next.js");

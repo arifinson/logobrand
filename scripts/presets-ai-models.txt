@@ -1,0 +1,151 @@
+# key|Display name|lobe:<id from @lobehub/icons-static-svg, MIT>|domain|group
+ai21|AI21 Labs|lobe:ai21|ai21.com|aimodels
+ai2|Ai2|lobe:ai2|allenai.org|aimodels
+ai360|360 AI|lobe:ai360|ai.360.com|aimodels
+aihubmix|AiHubMix|lobe:aihubmix|aihubmix.com|aimodels
+aimlapi|AI/ML API|lobe:aimlapi|aimlapi.com|aimodels
+alephalpha|Aleph Alpha|lobe:alephalpha|aleph-alpha.com|aimodels
+alibaba|Alibaba|lobe:alibaba|alibaba.com|aimodels
+antgroup|Ant Group|lobe:antgroup|antgroup.com|aimodels
+anyscale|Anyscale|lobe:anyscale|anyscale.com|aimodels
+arcee|Arcee AI|lobe:arcee|arcee.ai|aimodels
+assemblyai|AssemblyAI|lobe:assemblyai|assemblyai.com|aimodels
+atlascloud|Atlas Cloud|lobe:atlascloud|atlascloud.ai|aimodels
+baichuan|Baichuan|lobe:baichuan|baichuan-ai.com|aimodels
+baiducloud|Baidu Cloud|lobe:baiducloud|cloud.baidu.com|aimodels
+bailian|Alibaba Bailian|lobe:bailian|bailian.console.aliyun.com|aimodels
+baseten|Baseten|lobe:baseten|baseten.co|aimodels
+bfl|Black Forest Labs|lobe:bfl|bfl.ai|aimodels
+briaai|Bria AI|lobe:briaai|bria.ai|aimodels
+browserless|Browserless|lobe:browserless|browserless.io|aimodels
+cerebras|Cerebras|lobe:cerebras|cerebras.ai|aimodels
+chatglm|ChatGLM|lobe:chatglm|chatglm.cn|aimodels
+cherrystudio|Cherry Studio|lobe:cherrystudio|cherry-ai.com|aimodels
+civitai|Civitai|lobe:civitai|civitai.com|aimodels
+clipdrop|Clipdrop|lobe:clipdrop|clipdrop.co|aimodels
+codegeex|CodeGeeX|lobe:codegeex|codegeex.cn|aimodels
+cometapi|CometAPI|lobe:cometapi|cometapi.com|aimodels
+coqui|Coqui|lobe:coqui|coqui.ai|aimodels
+crusoe|Crusoe|lobe:crusoe|crusoe.ai|aimodels
+dalle|DALL·E|lobe:dalle|openai.com/dall-e-3|aimodels
+dbrx|DBRX|lobe:dbrx|databricks.com|aimodels
+decart|Decart|lobe:decart|decart.ai|aimodels
+deepai|DeepAI|lobe:deepai|deepai.org|aimodels
+deepcogito|Deep Cogito|lobe:deepcogito|deepcogito.com|aimodels
+deepinfra|DeepInfra|lobe:deepinfra|deepinfra.com|aimodels
+docsearch|DocSearch|lobe:docsearch|docsearch.algolia.com|aimodels
+doubao|Doubao|lobe:doubao|doubao.com|aimodels
+elevenx|ElevenLabs Studio|lobe:elevenx|elevenlabs.io|aimodels
+exa|Exa|lobe:exa|exa.ai|aimodels
+fal|fal|lobe:fal|fal.ai|aimodels
+fastgpt|FastGPT|lobe:fastgpt|fastgpt.in|aimodels
+featherless|Featherless|lobe:featherless|featherless.ai|aimodels
+fireworks|Fireworks AI|lobe:fireworks|fireworks.ai|aimodels
+flowith|Flowith|lobe:flowith|flowith.io|aimodels
+friendli|FriendliAI|lobe:friendli|friendli.ai|aimodels
+gemma|Gemma|lobe:gemma|ai.google.dev/gemma|aimodels
+giteeai|Gitee AI|lobe:giteeai|ai.gitee.com|aimodels
+glama|Glama|lobe:glama|glama.ai|aimodels
+glif|Glif|lobe:glif|glif.app|aimodels
+gmicloud|GMI Cloud|lobe:gmicloud|gmicloud.ai|aimodels
+greptile|Greptile|lobe:greptile|greptile.com|aimodels
+hailuo|Hailuo AI|lobe:hailuo|hailuoai.com|aimodels
+haiper|Haiper|lobe:haiper|haiper.ai|aimodels
+hedra|Hedra|lobe:hedra|hedra.com|aimodels
+higress|Higress|lobe:higress|higress.io|aimodels
+huaweicloud|Huawei Cloud|lobe:huaweicloud|huaweicloud.com|aimodels
+hunyuan|Hunyuan|lobe:hunyuan|hunyuan.tencent.com|aimodels
+hyperbolic|Hyperbolic|lobe:hyperbolic|hyperbolic.xyz|aimodels
+ideogram|Ideogram|lobe:ideogram|ideogram.ai|aimodels
+iflytekcloud|iFLYTEK|lobe:iflytekcloud|xfyun.cn|aimodels
+inception|Inception|lobe:inception|inceptionlabs.ai|aimodels
+inference|Inference.net|lobe:inference|inference.net|aimodels
+inflection|Inflection AI|lobe:inflection|inflection.ai|aimodels
+infinigence|Infinigence AI|lobe:infinigence|infini-ai.com|aimodels
+internlm|InternLM|lobe:internlm|internlm.org|aimodels
+ionet|io.net|lobe:ionet|io.net|aimodels
+jimeng|Jimeng|lobe:jimeng|jimeng.jianying.com|aimodels
+jina|Jina AI|lobe:jina|jina.ai|aimodels
+kling|Kling|lobe:kling|klingai.com|aimodels
+kluster|Kluster.ai|lobe:kluster|kluster.ai|aimodels
+kolors|Kolors|lobe:kolors|kolors.com|aimodels
+krea|Krea|lobe:krea|krea.ai|aimodels
+kwaikat|KAT-Coder|lobe:kwaikat|kwaipilot.com|aimodels
+kwaipilot|Kwaipilot|lobe:kwaipilot|kwaipilot.com|aimodels
+lambda|Lambda|lobe:lambda|lambda.ai|aimodels
+langfuse|Langfuse|lobe:langfuse|langfuse.com|aimodels
+langsmith|LangSmith|lobe:langsmith|smith.langchain.com|aimodels
+leptonai|Lepton AI|lobe:leptonai|lepton.ai|aimodels
+lightricks|Lightricks|lobe:lightricks|lightricks.com|aimodels
+liquid|Liquid AI|lobe:liquid|liquid.ai|aimodels
+llamaindex|LlamaIndex|lobe:llamaindex|llamaindex.ai|aimodels
+llava|LLaVA|lobe:llava|llava-vl.github.io|aimodels
+lobehub|LobeHub|lobe:lobehub|lobehub.com|aimodels
+longcat|LongCat|lobe:longcat|longcat.chat|aimodels
+lovart|Lovart|lobe:lovart|lovart.ai|aimodels
+luma|Luma AI|lobe:luma|lumalabs.ai|aimodels
+mastra|Mastra|lobe:mastra|mastra.ai|aimodels
+mistral|Mistral|lobe:mistral|mistral.ai|aimodels
+morph|Morph|lobe:morph|morphllm.com|aimodels
+muse|Muse|lobe:muse|muse.ai|aimodels
+myshell|MyShell|lobe:myshell|myshell.ai|aimodels
+nebius|Nebius|lobe:nebius|nebius.com|aimodels
+novelai|NovelAI|lobe:novelai|novelai.net|aimodels
+novita|Novita AI|lobe:novita|novita.ai|aimodels
+nousresearch|Nous Research|lobe:nousresearch|nousresearch.com|aimodels
+openchat|OpenChat|lobe:openchat|openchat.team|aimodels
+parasail|Parasail|lobe:parasail|parasail.io|aimodels
+perceptron|Perceptron|lobe:perceptron|perceptron.inc|aimodels
+phidata|Phidata|lobe:phidata|phidata.com|aimodels
+phind|Phind|lobe:phind|phind.com|aimodels
+pika|Pika|lobe:pika|pika.art|aimodels
+pixverse|PixVerse|lobe:pixverse|pixverse.ai|aimodels
+ppio|PPIO|lobe:ppio|ppinfra.com|aimodels
+prunaai|Pruna AI|lobe:prunaai|pruna.ai|aimodels
+pydanticai|Pydantic AI|lobe:pydanticai|ai.pydantic.dev|aimodels
+qingyan|Zhipu Qingyan|lobe:qingyan|chatglm.cn|aimodels
+qiniu|Qiniu|lobe:qiniu|qiniu.com|aimodels
+qoder|Qoder|lobe:qoder|qoder.com|aimodels
+recraft|Recraft|lobe:recraft|recraft.ai|aimodels
+reka|Reka|lobe:reka|reka.ai|aimodels
+reve|Reve|lobe:reve|reve.com|aimodels
+rwkv|RWKV|lobe:rwkv|rwkv.com|aimodels
+sakana|Sakana AI|lobe:sakana|sakana.ai|aimodels
+sambanova|SambaNova|lobe:sambanova|sambanova.ai|aimodels
+sensenova|SenseNova|lobe:sensenova|sensenova.cn|aimodels
+siliconcloud|SiliconFlow|lobe:siliconcloud|siliconflow.com|aimodels
+sillytavern|SillyTavern|lobe:sillytavern|sillytavern.app|aimodels
+skywork|Skywork|lobe:skywork|skywork.ai|aimodels
+smithery|Smithery|lobe:smithery|smithery.ai|aimodels
+sora|Sora|lobe:sora|sora.com|aimodels
+spark|iFLYTEK Spark|lobe:spark|xinghuo.xfyun.cn|aimodels
+stability|Stability AI|lobe:stability|stability.ai|aimodels
+stepfun|StepFun|lobe:stepfun|stepfun.com|aimodels
+straico|Straico|lobe:straico|straico.com|aimodels
+sync|Sync Labs|lobe:sync|sync.so|aimodels
+tavily|Tavily|lobe:tavily|tavily.com|aimodels
+tencent|Tencent|lobe:tencent|tencent.com|aimodels
+tencentcloud|Tencent Cloud|lobe:tencentcloud|cloud.tencent.com|aimodels
+together|Together AI|lobe:together|together.ai|aimodels
+topazlabs|Topaz Labs|lobe:topazlabs|topazlabs.com|aimodels
+tripo|Tripo|lobe:tripo|tripo3d.ai|aimodels
+udio|Udio|lobe:udio|udio.com|aimodels
+unsloth|Unsloth|lobe:unsloth|unsloth.ai|aimodels
+unstructured|Unstructured|lobe:unstructured|unstructured.io|aimodels
+upstage|Upstage|lobe:upstage|upstage.ai|aimodels
+venice|Venice|lobe:venice|venice.ai|aimodels
+vidu|Vidu|lobe:vidu|vidu.com|aimodels
+viggle|Viggle|lobe:viggle|viggle.ai|aimodels
+volcengine|Volcengine|lobe:volcengine|volcengine.com|aimodels
+voyage|Voyage AI|lobe:voyage|voyageai.com|aimodels
+wenxin|Wenxin|lobe:wenxin|yiyan.baidu.com|aimodels
+workersai|Workers AI|lobe:workersai|developers.cloudflare.com/workers-ai|aimodels
+xai|xAI|lobe:xai|x.ai|aimodels
+xinference|Xinference|lobe:xinference|inference.readthedocs.io|aimodels
+yandex|Yandex|lobe:yandex|yandex.com|aimodels
+yi|01.AI Yi|lobe:yi|01.ai|aimodels
+yuanbao|Yuanbao|lobe:yuanbao|yuanbao.tencent.com|aimodels
+zeroone|01.AI|lobe:zeroone|01.ai|aimodels
+zhipu|Zhipu AI|lobe:zhipu|zhipuai.cn|aimodels
+zenmux|ZenMux|lobe:zenmux|zenmux.ai|aimodels
+zencoder|Zencoder|lobe:zencoder|zencoder.ai|aimodels

@@ -1,0 +1,237 @@
+abnamro|ABN AMRO|abn-amro|abnamro.nl|finance
+abanca|ABANCA|abanca|abanca.com|finance
+absa|Absa|absa-banking|absa.co.za|finance
+akbank|Akbank|akbank|akbank.com|finance
+alrajhibank|Al Rajhi Bank|alrajhi-bank|alrajhibank.com.sa|finance
+ally|Ally|ally|ally.com|finance
+anz|ANZ|anz|anz.com|finance
+aetna|Aetna|aetna|aetna.com|finance
+allstate|Allstate|allstate|allstate.com|finance
+santander|Santander|santander|santander.com|finance
+bbva|BBVA|bbva|bbva.com|finance
+ing|ING|ing|ing.com|finance
+triodos|Triodos Bank|triodos-bank|triodos.com|finance
+raiffeisen|Raiffeisen|raiffeisen|raiffeisen.at|finance
+unicredit|UniCredit|unicredit|unicreditgroup.eu|finance
+swedbank|Swedbank|swedbank|swedbank.com|finance
+creditagricole|Crédit Agricole|creditagricole|credit-agricole.com|finance
+citi|Citi|citi-mobile|citi.com|finance
+capitalone|Capital One|capitalone|capitalone.com|finance
+hellobank|Hello bank!|hello-bank|hellobank.fr|finance
+twint|TWINT|twint|twint.ch|finance
+payconiq|Payconiq|payconiq|payconiq.com|finance
+pluxee|Pluxee|pluxee|pluxee.com|finance
+edenred|Edenred|edenred-wallet|edenred.com|finance
+dbs|DBS|dbs-digibank|dbs.com|finance
+uobtmrw|UOB TMRW|uob-tmrw|uob.com.sg|finance
+cimbthai|CIMB Thailand|cimb-th|cimbthai.com|finance
+affirm|Affirm|affirm|affirm.com|finance
+acorns|Acorns|acorns|acorns.com|finance
+experian|Experian|experian|experian.com|finance
+exness|Exness|exness|exness.com|finance
+angelone|Angel One|angel-one|angelone.in|finance
+astropay|AstroPay|astropay|astropay.com|finance
+airwallex|Airwallex|air-wallet|airwallex.com|finance
+aia|AIA|aia-vitality|aia.com|finance
+axa|AXA|axa|axa.com|finance
+icbc|ICBC|icbc|icbc.com.cn|finance
+bankofchina|Bank of China|boc|boc.cn|finance
+bhim|BHIM|bhim|bhimupi.org.in|finance
+groww|Groww|groww|groww.in|finance
+zerodhakite|Zerodha Kite|zerodha-kite|zerodha.com|finance
+upstox|Upstox|upstox|upstox.com|finance
+webull|Webull|webull|webull.com|finance
+etoro|eToro|etoro|etoro.com|finance
+trading212|Trading 212|trading-212|trading212.com|finance
+bybit|Bybit|bybit|bybit.com|finance
+kraken|Kraken|kraken|kraken.com|finance
+bitget|Bitget|bitget|bitget.com|finance
+mexc|MEXC|mexc|mexc.com|finance
+gateio|Gate.io|gate-io|gate.io|finance
+bitpanda|Bitpanda|bitpanda|bitpanda.com|finance
+trustwallet|Trust Wallet|trust-wallet|trustwallet.com|finance
+metamask|MetaMask|metamask|metamask.io|finance
+phantom|Phantom|phantom|phantom.com|finance
+exodus|Exodus|exodus|exodus.com|finance
+ledgerlive|Ledger Live|ledger-live|ledger.com|finance
+atomicwallet|Atomic Wallet|atomic-wallet|atomicwallet.io|finance
+inter|Inter|inter|inter.co|finance
+gcash|GCash|gcash|gcash.com|finance
+maya|Maya|maya|maya.ph|finance
+bpi|BPI|bpi|bpi.com.ph|finance
+kasikornbank|Kasikornbank|kbank|kasikornbank.com|finance
+truemoney|TrueMoney|truemoney|truemoney.com|finance
+paypay|PayPay|paypay|paypay.ne.jp|finance
+rakutenpay|Rakuten Pay|rakuten-pay|pay.rakuten.co.jp|finance
+toss|Toss|toss|toss.im|finance
+tmobile|T-Mobile|t-mobile|t-mobile.com|telco
+ooredoo|Ooredoo|ooredoo|ooredoo.com|telco
+claro|Claro|mi-claro|claro.com|telco
+tele2|Tele2|my-tele2|tele2.com|telco
+mtn|MTN|mymtn-ng|mtn.com|telco
+a1|A1|my-a1|a1.group|telco
+virginmobile|Virgin Mobile|virgin-mobile|virginmobile.com|telco
+ais|AIS|ais-play|ais.th|telco
+maxis|Maxis|hotlink|maxis.com.my|telco
+spusu|Spusu|spusu|spusu.at|telco
+amaysim|Amaysim|amaysim|amaysim.com.au|telco
+beeline|Beeline|beeline|beeline.ru|telco
+au|au|au-services-today|au.com|telco
+ahamo|ahamo|ahamo|ahamo.com|telco
+povo|povo|povo2-supporter|povo.jp|telco
+magentatv|Magenta TV|magentatv|telekom.de|telco
+alditalk|Aldi Talk|aldi-talk-aktivierung|alditalk.de|telco
+airnewzealand|Air New Zealand|air-nz|airnewzealand.com|travel
+alaskaairlines|Alaska Airlines|alaska-airlines|alaskaair.com|travel
+austrian|Austrian Airlines|austrianairlines|austrian.com|travel
+agoda|Agoda|agoda|agoda.com|travel
+accor|Accor|all-accor|all.accor.com|travel
+amtrak|Amtrak|amtrak|amtrak.com|travel
+angkas|Angkas|angkas|angkas.com|travel
+airalo|Airalo|airalo|airalo.com|travel
+ixigo|ixigo|ixigo-trains|ixigo.com|travel
+japantransit|Japan Transit Planner|japan-transit||travel
+whereismytrain|Where Is My Train|where-is-my-train||travel
+asiamiles|Asia Miles|asia-miles|cathaypacific.com|travel
+aldi|Aldi|aldi|aldi.com|retail
+costco|Costco|costco|costco.com|retail
+decathlon|Decathlon|decathlon|decathlon.com|retail
+watsons|Watsons|watsons|watsons.com|retail
+albertsons|Albertsons|albertsons|albertsons.com|retail
+americanas|Americanas|americanas|americanas.com.br|retail
+advanceautoparts|Advance Auto Parts|advance-auto-parts|advanceautoparts.com|retail
+ajio|Ajio|ajio|ajio.com|retail
+akakce|Akakçe|akakce|akakce.com|retail
+arabam|Arabam|arabam|arabam.com|retail
+apna|Apna|apna|apna.co|retail
+autoscout24|AutoScout24|autoscout24|autoscout24.com|retail
+emag|eMAG|emag|emag.ro|retail
+jumia|Jumia|jumia|jumia.com|retail
+shein|Shein|shein|shein.com|retail
+temu|Temu|temu|temu.com|retail
+meesho|Meesho|meesho|meesho.com|retail
+myntra|Myntra|myntra|myntra.com|retail
+blinkit|Blinkit|blinkit|blinkit.com|retail
+talabat|Talabat|talabat|talabat.com|retail
+foodora|Foodora|foodora|foodora.com|retail
+wolt|Wolt|wolt|wolt.com|retail
+rappi|Rappi|rappi|rappi.com|retail
+papajohns|Papa John's|papa-johns|papajohns.com|retail
+dominos|Domino's|dominos|dominos.com|retail
+pizzahut|Pizza Hut|pizzahut|pizzahut.com|retail
+popeyes|Popeyes|popeyes|popeyes.com|retail
+mcdelivery|McDelivery|mcdelivery|mcdonalds.com|retail
+costacoffee|Costa Coffee|costa|costa.co.uk|retail
+circlek|Circle K|circle-k|circlek.com|retail
+familymart|FamilyMart|familymart|family.co.jp|retail
+sushiro|Sushiro|sushiro|akindo-sushiro.co.jp|retail
+jdsports|JD Sports|jd-sports|jdsports.co.uk|retail
+arbys|Arby's|arbys|arbys.com|retail
+crumbl|Crumbl|crumbl|crumblcookies.com|retail
+subway|Subway|subway|subway.com|retail
+spar|SPAR|spar|spar.com|retail
+disneyland|Disneyland|disneyland|disneyland.com|retail
+disneyplus|Disney+|disney|disneyplus.com|media
+aeongroup|AEON Group|aeon|aeon.info|retail
+aeonmall|AEON Mall|aeon-mall|aeonmall.com|retail
+aeoncinema|AEON Cinema|aeon-cinema||retail
+skyscanner|Skyscanner|skyscanner|skyscanner.net|travel
+bolt|Bolt|bolt|bolt.eu|travel
+careem|Careem|careem|careem.com|travel
+ola|Ola|ola|olacabs.com|travel
+rapido|Rapido|rapido|rapido.bike|travel
+didi|DiDi|didi|didiglobal.com|travel
+pinduoduo|Pinduoduo|pinduoduo|pinduoduo.com|retail
+kwai|Kwai|kwai|kwai.com|social
+coupang|Coupang|coupang|coupang.com|retail
+baemin|Baemin|baemin|woowahan.com|retail
+mercari|Mercari|mercari|mercari.com|retail
+yahoojapan|Yahoo! Japan|yahoo-japan|yahoo.co.jp|social
+mercadolibre|Mercado Libre|mercado-libre|mercadolibre.com|retail
+pepper|Pepper|pepper-com|pepper.com|retail
+viu|Viu|viu|viu.com|media
+wetv|WeTV|wetv|wetv.vip|media
+iqiyi|iQIYI|iqiyi|iq.com|media
+peacock|Peacock|peacock|peacocktv.com|media
+plutotv|Pluto TV|pluto-tv|pluto.tv|media
+anghami|Anghami|anghami|anghami.com|media
+kindle|Kindle|kindle|amazon.com/kindle|media
+mangadex|MangaDex|mangadex|mangadex.org|media
+amctheatres|AMC Theatres|amc-theatres|amctheatres.com|media
+cgv|CGV|cgv-cinemas|cgv.vn|media
+majorcineplex|Major Cineplex|major-cineplex|majorcineplex.com|media
+aljazeera|Al Jazeera|al-jazeera|aljazeera.com|media
+abcnews|ABC News|abc-news|abcnews.go.com|media
+abcaustralia|ABC Australia|abc-australia|abc.net.au|media
+apnews|AP News|ap-news|apnews.com|media
+nbcnews|NBC News|nbc-news|nbcnews.com|media
+arte|Arte|arte|arte.tv|media
+adultswim|Adult Swim|adultswim|adultswim.com|media
+flashscore|Flashscore|flashscore|flashscore.com|media
+betway|Betway|betway|betway.com|media
+bet365|bet365|bet365|bet365.com|media
+pokerstars|PokerStars|pokerstars|pokerstars.com|media
+starsports|Star Sports|star-sports|starsports.com|media
+zee5|Zee5|zee5|zee5.com|media
+jiocinema|JioCinema|jiocinema|jiocinema.com|media
+moviebox|Moviebox|moviebox||media
+netmirror|Netmirror|netmirror||media
+likee|Likee|likee|likee.video|media
+bumble|Bumble|bumble|bumble.com|social
+hinge|Hinge|hinge|hinge.co|social
+grindr|Grindr|grindr|grindr.com|social
+lovoo|Lovoo|lovoo|lovoo.com|social
+capcut|CapCut|capcut|capcut.com|tools
+snapseed|Snapseed|snapseed|snapseed.com|tools
+remini|Remini|remini|remini.ai|tools
+meitu|Meitu|meitu|meitu.com|tools
+camera360|Camera360|camera360|camera360.com|tools
+alightmotion|Alight Motion|alight-motion|alightmotion.com|tools
+inshot|InShot|inshot|inshot.com|tools
+kinemaster|Kinemaster|kinemaster|kinemaster.com|tools
+airbrush|Airbrush|airbrush|airbrush.com|tools
+acolorstory|A Color Story|a-color-story|acolorstory.com|tools
+alfredcamera|Alfred Camera|alfred-camera|alfred.camera|tools
+aqara|Aqara|aqara-home|aqara.com|tools
+anker|Anker|anker|anker.com|tools
+ankidroid|Ankidroid|ankidroid|ankidroid.org|tools
+airdroid|AirDroid|airdroid|airdroid.com|tools
+shareit|ShareIt|shareit|ushareit.com|tools
+zapya|Zapya|zapya-go|zapya.com|tools
+apkpure|APKPure|apkpure|apkpure.com|tools
+aptoide|Aptoide|aptoide|aptoide.com|tools
+aurorastore|Aurora Store|aurora-store|auroraoss.com|tools
+avg|AVG|avg-antivirus|avg.com|tools
+eset|ESET|eset-security|eset.com|tools
+atlasvpn|Atlas VPN|atlas-vpn|atlasvpn.com|tools
+camscanner|CamScanner|camscanner|camscanner.com|tools
+baidunetdisk|Baidu Netdisk|baidu-netdisk|pan.baidu.com|tools
+autonavi|Autonavi|autonavi|amap.com|tools
+geekbench|Geekbench|geekbench|geekbench.com|tools
+antutu|AnTuTu|antutu-benchmark|antutu.com|tools
+aida64|AIDA64|aida64|aida64.com|tools
+poweramp|Poweramp|poweramp|powerampapp.com|tools
+vlc|VLC|vlc|videolan.org|tools
+aimp|AIMP|aimp|aimp.ru|tools
+ankivector|Anki Vector|vector||tools
+akinator|Akinator|akinator|akinator.com|tools
+brilliant|Brilliant|brilliant|brilliant.org|tools
+drops|Drops|drops|languagedrops.com|tools
+forest|Forest|forest|forestapp.cc|tools
+anydo|Any.do|anydo|any.do|tools
+anylist|AnyList|anylist|anylist.com|tools
+ancestry|Ancestry|ancestry|ancestry.com|tools
+bring|Bring!|bring|getbring.com|tools
+parcels|Parcels|parcels||tools
+ather|Ather|ather|atherenergy.com|tools
+mercedesme|Mercedes me|mercedes-me|mercedes-benz.com|tools
+lexus|Lexus|lexus|lexus.com|tools
+hikconnect|Hikvision Hik-Connect|hikconnect|hikvision.com|tools
+dexcom|Dexcom|dexcom-g6|dexcom.com|tools
+librelink|LibreLink|librelink|freestyle.abbott|tools
+samsungshop|Samsung Shop|shop-samsung|samsung.com|tools
+galaxystore|Galaxy Store|galaxystore|samsung.com|tools
+mistore|Mi Store|mi-store|mi.com|tools
+myoppo|My OPPO|my-oppo|oppo.com|tools
+nothing|Nothing|nothing-icon-pack|nothing.tech|tools
+yamaha|Yamaha|yamaha-parts-catalogue|yamaha.com|tools
