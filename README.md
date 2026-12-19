@@ -1,8 +1,15 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-transparent.png">
+    <img src="assets/logo.png" alt="logobrand" width="480">
+  </picture>
+</p>
+
 # logobrand
 
 A logo wall for React and Next.js. Grid or endless marquee, logos with names ("cover") or icons only, dark, light or transparent background, 3,371 ready-made presets in 24 groups, 4,000+ brand icons, and 1,299 more icons for games, Indonesian brands and apps.
 
-Works in Next.js (App Router and Pages), Vite and any React 18+ project. It uses no hooks, so it also works as a Server Component. The package is ESM only.
+Works in Next.js (App Router and Pages), Vite and any React 18+ project. It uses no hooks, so it also works as a Server Component. The package is ESM only. Try it in the [playground](https://logobrand.is-cool.dev).
 
 ## Install
 
@@ -41,7 +48,10 @@ npx logobrand list --source games
 npx logobrand info pubgm        # name, link, import line
 npx logobrand groups games      # groups and sizes
 npx logobrand svg pubgm --size 64 --color "#fff" --out pubgm.svg
+npx logobrand snippet react nextjs minecraft --variant marquee   # imports + <BrandIcons> code, ready to paste
 ```
+
+`snippet` imports each brand from the right entry point and uses the preset key when one exists (`Next.js` gives `nextjs`). Options: `--variant grid|marquee`, `--display cover|icon`, `--transparent`.
 
 Add `--json` to `list`, `search` and `groups` for scripts. Sources are `all` (default), `games`, `indonesia`, `apps` and `any`.
 
@@ -191,7 +201,7 @@ Override CSS variables on the component or a parent:
 ```bash
 export GITHUB_TOKEN=github_pat_...   # fine-grained token, "Contents: read and write"
 npm run push -- --dry-run            # show the steps, change nothing
-npm run push                         # test, commit "Release 1.2.0", tag v1.2.0, push
+npm run push                         # test, commit "Release 1.2.5", tag v1.2.5, push
 npm run push -- --release            # also create the GitHub Release from the CHANGELOG
 ```
 
@@ -200,6 +210,21 @@ Options: `--message`, `--branch`, `--remote`, `--tag`, `--no-tag`, `--skip-tests
 ## TypeScript
 
 Types are included. `logobrand/platforms`, `/all`, `/games`, `/indonesia`, `/apps` and `/styles.css` also resolve with the older `moduleResolution: "node"`. `import "logobrand/styles.css"` type-checks without a global `*.css` declaration (TypeScript 6 checks side-effect imports by default).
+
+## Brand assets
+
+The logo files are in [`assets/`](assets/). They are for the repository, the [docs site](https://logobrand.is-cool.dev) and social cards, and they are not part of the npm package. [`scripts/make-logo.py`](scripts/make-logo.py) draws all of them. The transparent files are white, so on a light page the preview shows the black version instead.
+
+| Preview | File | Size | Use |
+|---|---|---|---|
+| <img src="assets/logo.png" alt="logobrand logo, white on black" width="240"> | [`logo.png`](assets/logo.png) | 2400 x 1000 | Mark and name, white on black |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-transparent.png"><img src="assets/logo.png" alt="logobrand logo, white on a transparent background" width="240"></picture> | [`logo-transparent.png`](assets/logo-transparent.png) | 2400 x 1000 | Mark and name, white on a transparent background, for dark pages |
+| <img src="assets/icon.png" alt="logobrand mark, white on black" width="96"> | [`icon.png`](assets/icon.png) | 1024 x 1024 | Mark only, white on black, for avatars |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-transparent.png"><img src="assets/icon.png" alt="logobrand mark, white on a transparent background" width="96"></picture> | [`icon-transparent.png`](assets/icon-transparent.png) | 1024 x 1024 | Mark only, white on a transparent background |
+| <img src="assets/social-preview.png" alt="logobrand social preview card" width="240"> | [`social-preview.png`](assets/social-preview.png) | 1280 x 640 | GitHub social preview, and the card for Open Graph and X on the docs site |
+| <img src="assets/favicon-32.png" alt="favicon, 32 pixels" width="32"> <img src="assets/favicon-64.png" alt="favicon, 64 pixels" width="64"> <img src="assets/favicon-180.png" alt="favicon, 180 pixels" width="64"> <img src="assets/favicon-512.png" alt="favicon, 512 pixels" width="64"> | [`favicon-32.png`](assets/favicon-32.png), [`favicon-64.png`](assets/favicon-64.png), [`favicon-180.png`](assets/favicon-180.png), [`favicon-512.png`](assets/favicon-512.png) | 32, 64, 180 and 512 square | Site icons. The 180 px file is the Apple touch icon |
+
+`npm run docs` copies the PNG files to `docs/assets/`, because GitHub Pages serves only `docs/`. Edit the script and run it again instead of editing the PNG files by hand.
 
 ## License and credits
 

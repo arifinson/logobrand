@@ -93,3 +93,45 @@ test("cli svg prints a standalone, valid-looking svg and can write a file", asyn
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+// The snippet command prints code that people paste into a project, so the imports must be exact.
+test("cli snippet: imports every brand from the right entry point", () => {
+  const r = run("snippet", "react", "Next.js", "minecraft", "tokopedia", "rabobank");
+  assert.equal(r.status, 0);
+  // Presets come from /platforms under their preset key ("nextjs", not the Simple Icons slug "nextdotjs").
+  assert.match(r.stdout, /^import \{ react, nextjs \} from "logobrand\/platforms";$/m);
+  assert.match(r.stdout, /^import \{ minecraft \} from "logobrand\/games";$/m);
+  assert.match(r.stdout, /^import \{ tokopedia \} from "logobrand\/indonesia";$/m);
+  assert.match(r.stdout, /^import \{ rabobank \} from "logobrand\/apps";$/m);
+  assert.match(r.stdout, /<BrandIcons items=\{\[react, nextjs, minecraft, tokopedia, rabobank\]\} \/>/);
+  assert.match(r.stdout, /^import "logobrand\/styles\.css";$/m);
+  // The Arcticons license note goes to stderr, so stdout stays clean to paste.
+  assert.match(r.stderr, /CC BY-SA 4\.0/);
+  assert.doesNotMatch(r.stdout, /CC BY-SA/);
+});
+
+test("cli snippet: a brand that is not a preset uses brand() from /all, and repeats are dropped", () => {
+  const r = run("snippet", "react", "react", "1001tracklists");
+  assert.equal(r.status, 0);
+  assert.match(r.stdout, /^import \{ brand \} from "logobrand\/all";/m);
+  assert.match(r.stdout, /items=\{\[react, brand\("1001tracklists"\)\]\}/);
+  // No pack icons, so no license note.
+  assert.equal(r.stderr.trim(), "");
+});
+
+test("cli snippet: --variant, --display and --transparent become props; defaults are left out", () => {
+  const plain = run("snippet", "react").stdout;
+  assert.doesNotMatch(plain, /variant=|display=|transparent/);
+  const full = run("snippet", "react", "--variant", "marquee", "--display", "icon", "--transparent").stdout;
+  assert.match(full, /<BrandIcons items=\{\[react\]\} variant="marquee" display="icon" transparent \/>/);
+});
+
+test("cli snippet: bad input exits with code 1 and prints no code", () => {
+  for (const args of [["snippet"], ["snippet", "zzzzqq"], ["snippet", "react", "zzzzqq"], ["snippet", "react", "--variant", "wide"], ["snippet", "react", "--display"], ["snippet", "react", "--bogus"]]) {
+    const r = run(...args);
+    assert.equal(r.status, 1, args.join(" "));
+    assert.doesNotMatch(r.stdout, /BrandIcons/, args.join(" "));
+  }
+  // The error names the brand that was not found.
+  assert.match(run("snippet", "react", "zzzzqq").stderr, /zzzzqq/);
+});

@@ -12,7 +12,7 @@ What ships in the package:
 - **Presets** (`logobrand/platforms`): 3,371 ready-made items in 24 groups, such as `nextjs`, `supabase` and `polarsh`.
 - **Any brand** (`logobrand/all`): 4,000+ Simple Icons brands through `brand()`, `brands()` and `searchBrands()`. This file is about 5.5 MB, so never import it from a `"use client"` file.
 - **Extra packs**: `logobrand/games`, `logobrand/indonesia` and `logobrand/apps` (1,299 outline icons from Arcticons, license CC BY-SA 4.0).
-- **CLI** (`npx logobrand`): `list`, `search`, `info`, `groups` and `svg` commands, with `--json` output.
+- **CLI** (`npx logobrand`): `list`, `search`, `info`, `groups`, `svg` and `snippet` commands, with `--json` output.
 - **Docs site** (`docs/index.html`): a playground published at https://logobrand.is-cool.dev.
 
 Maintainer: arifinson. Repository: https://github.com/arifinson/logobrand. License: MIT, except the Arcticons packs (see `THIRD_PARTY_NOTICES.md`).
@@ -31,6 +31,9 @@ Maintainer: arifinson. Repository: https://github.com/arifinson/logobrand. Licen
 | `scripts/packs/*.txt` | Source lists for games, Indonesian brands and apps | Yes |
 | `scripts/presets-*.txt`, `scripts/*-path.txt` | Preset lists and traced SVG paths for custom marks | Yes |
 | `scripts/push.mjs` | Maintainer tool: test, commit, tag, push | Yes |
+| `scripts/make-logo.py` | Draws the logo PNG files in `assets/` (needs Pillow) | Yes |
+| `assets/*.png` | Logo, icon, social preview and favicons, made by `scripts/make-logo.py`. Not shipped in the npm package | No, run the script |
+| `docs/assets/*.png` | Copies of `assets/*.png` for GitHub Pages, made by `scripts/docs.cjs` | No, run `npm run docs` |
 | `bin/cli.js` | The `logobrand` CLI | Yes |
 | `test/*.test.mjs` | Tests, run with the Node test runner | Yes |
 | `.github/workflows/ci.yml` | CI on Node 20 and 22 | Yes |
@@ -119,10 +122,16 @@ const clamp = (value, min, max, fallback, round) => {
 
 When you finish a task, end your final reply with a ready-to-run block of git CLI commands, so the maintainer can push the work to GitHub right away. Do not run the push yourself unless you are asked to.
 
+The maintainer works in **Windows PowerShell**. Write the block for PowerShell, not for bash:
+
+- Do not use `\` at the end of a line to continue a command. PowerShell reads it as part of the text and the command breaks. Do not use `&&` either (Windows PowerShell 5.1 does not support it). Put one command on each line.
+- Put the commit message in a single-quoted here-string (`@'` ... `'@`) and pass it with `git commit -m $msg`. Single quotes keep `$`, backticks and quotes literal. The closing `'@` must start at the beginning of its line, with nothing before it.
+- Keep the commands plain text. No `sudo`, no `export`, no `~/` paths.
+
 Rules for the block:
 
 1. **Start with the `git config` lines** below, exactly as written, so the commits always carry the maintainer's identity.
-2. **Write the commit message in English.** Use one short subject line, then one `-m` paragraph per section. Use only the sections that apply: `Added`, `Fixed`, `Changed`, `Removed` and `Tests`. Under each section, list the real changes as short bullets with concrete numbers and file names. Never write only "Release x.y.z" or "update".
+2. **Write the commit message in English.** Use one short subject line, then one paragraph per section, with a blank line between them. Use only the sections that apply: `Added`, `Fixed`, `Changed`, `Removed` and `Tests`. Under each section, list the real changes as short bullets with concrete numbers and file names. Never write only "Release x.y.z" or "update".
 3. **Match the message to the diff.** List only what changed in this task. Do not invent changes, counts or test results. Run `npm test` and `npm run build` first, and report the real test count.
 4. **Use the normal push by default.** Give the force version only when the maintainer asks for it, and say that it overwrites the history on GitHub.
 5. **Tag only for a release.** Add the two `git tag` lines when the task bumps the version in `package.json`. Use an annotated tag (`-a`) named `v<version>`. For any other task, leave the tag lines out and use a plain subject such as `Fix: ...` or `Add: ...`.
@@ -130,39 +139,51 @@ Rules for the block:
 
 Template for a release:
 
-```bash
+```powershell
 git config --global user.name "arifinson"
 git config --global user.email "arifiinson.dev@gmail.com"
 git init
 git add .
-git commit -m "Release 1.2.0: short summary of the biggest changes" \
-  -m "Added" \
-  -m "- ..." \
-  -m "Fixed" \
-  -m "- ..." \
-  -m "Changed" \
-  -m "- ..." \
-  -m "Tests" \
-  -m "- ..."
+$msg = @'
+Release 1.2.5: short summary of the biggest changes
+
+Added
+- ...
+
+Fixed
+- ...
+
+Changed
+- ...
+
+Tests
+- ...
+'@
+git commit -m $msg
 git branch -M main
 git remote add origin https://github.com/arifinson/logobrand.git
 git push -u origin main
-git tag -a v1.2.0 -m "v1.2.0: short summary"
-git push origin v1.2.0
+git tag -a v1.2.5 -m "v1.2.5: short summary"
+git push origin v1.2.5
 ```
 
 Template for a task that is not a release (no tag):
 
-```bash
+```powershell
 git config --global user.name "arifinson"
 git config --global user.email "arifiinson.dev@gmail.com"
 git init
 git add .
-git commit -m "Fix: short summary of the change" \
-  -m "Fixed" \
-  -m "- ..." \
-  -m "Tests" \
-  -m "- ..."
+$msg = @'
+Fix: short summary of the change
+
+Fixed
+- ...
+
+Tests
+- ...
+'@
+git commit -m $msg
 git branch -M main
 git remote add origin https://github.com/arifinson/logobrand.git
 git push -u origin main

@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.5
+- New CLI command `logobrand snippet <name>...`. It prints the import lines and a `<BrandIcons>` component for the brands you name. Each brand is imported from the right entry point (`platforms`, `games`, `indonesia`, `apps`, or `brand()` from `all`), and a preset key is used when one exists, so `Next.js` gives `nextjs`. Options: `--variant grid|marquee`, `--display cover|icon` and `--transparent`. An unknown name exits with code 1 and points you to `search`.
+- The README and the docs site now show the logo from `assets/`. The README uses `logo-transparent.png` on dark pages and `logo.png` on light pages, and has a Brand assets section with all 9 files, their sizes and their use.
+- The docs site uses every file in `assets/`: the favicons (32, 64 and 512 px), the 180 px Apple touch icon, the social card for Open Graph and X (`social-preview.png`), the header mark, the hero logo and a new Brand assets section. `npm run docs` copies `assets/*.png` to `docs/assets/`, because GitHub Pages serves only `docs/`.
+- Fix: the docs footer credited the Polar mark to Iconoir and left out Arcticons (CC BY-SA 4.0) and cryptocurrency-icons (CC0). It now matches `THIRD_PARTY_NOTICES.md` and links to it.
+- Fix: the games section of the docs said "549 more icons". It now shows the real count (1,299) and is rebuilt on every `npm run docs`.
+- Fix: the docs search box was labeled "Search platforms" for screen readers, but it searches all brands.
+- Fix: `package-lock.json` still said 1.2.0.
+- `AGENTS.md`: the push command block is now written for Windows PowerShell. The bash line continuation (`\`) broke there. The commit message now goes in a single-quoted here-string.
+- `dist/index.js` and `bin/cli.js` now have a header comment and JSDoc, as `AGENTS.md` asks. Behavior is the same.
+- Tests: new `test/assets.test.mjs` checks that every file in `assets/` is used by the README and the docs, that the sizes match `assets/README.md`, that `docs/assets/` is an exact copy, and that no local image or link in the README is broken. New `snippet` tests in `test/cli.test.mjs`.
+
 ## 1.2.0
 - 750 new brand icons in the three Arcticons entry points (CC BY-SA 4.0), which now hold 1,299 icons in total.
 - `logobrand/apps` grows from 237 to 903: banks, telcos, airlines, retailers, delivery, media and tools from Europe, Asia, Latin America and the Middle East, such as Rabobank, Kuda, PalmPay, Getir, Trainline, Eurostar, OUIGO and Waymo.

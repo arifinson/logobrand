@@ -1,3 +1,7 @@
+// The BrandIcons component: draws a logo wall as a grid or an endless marquee.
+// Who uses it: apps import `BrandIcons` from "logobrand"; scripts/docs.cjs copies this file into the docs playground.
+// It uses no hooks and no browser APIs at load time, so it also works as a React Server Component.
+// Edit it by hand, then run `npm run build` so docs/index.html picks up the change.
 import { jsx, jsxs } from "react/jsx-runtime";
 
 const THEMES = new Set(["dark", "light", "auto", "transparent"]);
@@ -14,25 +18,51 @@ const DEFAULT_GAP = 56;
 // cells look the same instead of a mix of side-by-side and stacked cells.
 const LONG_NAME_LENGTH = 18;
 
+/**
+ * Clamp a numeric prop into a safe range.
+ *
+ * @param {unknown} value    Raw prop value from the caller (may be a string or undefined).
+ * @param {number} min       Lowest allowed value.
+ * @param {number} max       Highest allowed value.
+ * @param {number} fallback  Returned when `value` is empty or not a finite number.
+ * @param {boolean} [round]  Round down to a whole number first.
+ * @returns {number} A number between `min` and `max`.
+ */
 const clamp = (value, min, max, fallback, round) => {
+  // Treat null, undefined and "" as "not set" so the default applies.
   if (value == null || value === "") return fallback;
   let n = Number(value);
+  // NaN and Infinity would break the layout math, so use the default instead.
   if (!Number.isFinite(n)) return fallback;
   if (round) n = Math.floor(n);
   return Math.min(max, Math.max(min, n));
 };
 
-// `image` is a URL string, or an object with a string `src` (a Next.js static image import).
+/**
+ * Get the image URL from an item's `image` field.
+ *
+ * @param {unknown} image  A URL string, or an object with a string `src` (a Next.js static image import).
+ * @returns {string | null} The URL, or null when there is no usable image.
+ */
 function imageSource(image) {
   if (typeof image === "string") return image || null;
   if (image && typeof image === "object" && typeof image.src === "string" && image.src) return image.src;
   return null;
 }
 
+/**
+ * One logo, with or without its name. It is a link when `item.url` passes SAFE_URL, and a plain span otherwise.
+ *
+ * @param {{ item: object, showNames: boolean, hidden: boolean }} props
+ *   `hidden` is true for marquee copies: they leave the tab order, because only the first copy is focusable.
+ * @returns {import("react").ReactElement}
+ */
 function Item({ item, showNames, hidden }) {
   const name = String(item && item.name != null ? item.name : "");
   const icon = item && item.icon;
+  // An item with both `icon` and `image` shows the icon.
   const image = icon ? null : imageSource(item && item.image);
+  // An item with no logo at all always shows its name, so it is never an empty cell.
   const withName = showNames || (!icon && !image);
 
   let iconEl = null;
@@ -71,6 +101,13 @@ function Item({ item, showNames, hidden }) {
   });
 }
 
+/**
+ * A list of logos. The grid renders one of these, and each marquee copy is one of these.
+ *
+ * @param {{ items: object[], className: string, showNames: boolean, hidden: boolean }} props
+ *   `hidden` hides the whole list from screen readers (used for the marquee copies after the first).
+ * @returns {import("react").ReactElement}
+ */
 function List({ items, className, showNames, hidden }) {
   return jsx("ul", {
     className,
@@ -83,6 +120,12 @@ function List({ items, className, showNames, hidden }) {
   });
 }
 
+/**
+ * The logo wall. All props are optional except `items`; bad values fall back to the defaults instead of throwing.
+ *
+ * @param {object} props  See the Props table in the README.
+ * @returns {import("react").ReactElement | null} A <section>, or null when `items` has nothing to show.
+ */
 export function BrandIcons(props) {
   const {
     items,

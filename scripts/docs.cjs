@@ -1,5 +1,5 @@
 // Rebuilds docs/index.html from the generated dist/ files: the data of the playground, the counts
-// and the version. Run it after `npm run gen`. Usage: node scripts/docs.cjs
+// and the version. It also copies assets/*.png to docs/assets/, because GitHub Pages serves only docs/. Run it after `npm run gen`. Usage: node scripts/docs.cjs
 const fs = require("fs");
 const path = require("path");
 
@@ -67,7 +67,7 @@ function replaceRe(text, re, to, label) {
   const source = fs
     .readFileSync(path.join(root, "dist", "index.js"), "utf8")
     .replace(/\r\n/g, "\n")
-    .replace(/^import [^\n]*\n+/, "") // the docs page has its own tiny jsx runtime
+    .replace(/^(?:\/\/[^\n]*\n)*import [^\n]*\n+/, "") // drop the header comment and the import: the docs page has its own tiny jsx runtime
     .replace(/^export default [^\n]*\n?/m, "")
     .replace(/^export /gm, "")
     .trimEnd();
@@ -168,8 +168,23 @@ npx logobrand svg pubgm --size 64 --out pubgm.svg</code></pre>`,
     }
   }
 
+  // The "more icons" count in the games section was written once and never updated. Keep it equal to the real count.
+  html = replaceRe(html, /<p>[\d,]+ more icons live in three extra entry points/, `<p>${fmt(packCount)} more icons live in three extra entry points`, "pack count");
+  // The social card text repeats the meta description, so both always match.
+  const metaDescription = html.match(/<meta name="description" content="([^"]*)">/)[1];
+  html = replaceRe(html, /<meta property="og:description" content="[^"]*">/, () => `<meta property="og:description" content="${metaDescription}">`, "og:description");
+
+  // GitHub Pages serves docs/ only, so the page cannot reach ../assets. Copy the PNG files next to the page on every
+  // build, and remove copies of files that no longer exist in assets/.
+  const assetsDir = path.join(root, "assets");
+  const outDir = path.join(root, "docs", "assets");
+  const pngs = fs.readdirSync(assetsDir).filter((f) => f.endsWith(".png")).sort();
+  fs.mkdirSync(outDir, { recursive: true });
+  for (const f of fs.readdirSync(outDir)) if (!pngs.includes(f)) fs.rmSync(path.join(outDir, f));
+  for (const f of pngs) fs.copyFileSync(path.join(assetsDir, f), path.join(outDir, f));
+
   fs.writeFileSync(file, html);
-  console.log(`docs: ${fmt(DATA.length)} items, ${Object.keys(GROUPS).length} groups, ${(html.length / 1e6).toFixed(1)} MB`);
+  console.log(`docs: ${fmt(DATA.length)} items, ${Object.keys(GROUPS).length} groups, ${(html.length / 1e6).toFixed(1)} MB, ${pngs.length} asset files`);
 })().catch((e) => {
   console.error(e.message);
   process.exit(1);

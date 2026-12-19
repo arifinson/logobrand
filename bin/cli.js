@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+// The `logobrand` command line tool (package.json "bin"). It reads the built files in dist/ and answers
+// questions about the icons: list, search, info, groups, svg and snippet. Run `npx logobrand --help`.
+// Every command prints to stdout. Counts and errors go to stderr, so `--json` output stays clean for scripts.
 import { readFileSync, writeFileSync } from "node:fs";
 
 const PACKS = ["games", "indonesia", "apps"];
@@ -15,11 +18,14 @@ const HELP = `logobrand
   info <name>                details and the import line for one brand
   groups [source]            groups and how many brands each has (source: platforms, games, indonesia, apps)
   svg <name>                 print a standalone SVG (--size 64, --color "#fff", --out logo.svg)
+  snippet <name>...          print the imports and the <BrandIcons> code for a list of brands
+                             (--variant grid|marquee, --display cover|icon, --transparent)
   --json                     machine readable output for list, search and groups
   --version, --help
 
 Sources: "all" = logobrand/all, plus the extra entries logobrand/games, logobrand/indonesia and logobrand/apps.`;
 
+// Print an error with the help text and stop with exit code 1.
 const fail = (message) => {
   console.error(`${message}\n\n${HELP}`);
   process.exit(1);
@@ -29,7 +35,9 @@ process.stdout.on("error", (e) => process.exit(e.code === "EPIPE" ? 0 : 1));
 
 const [command, ...args] = process.argv.slice(2);
 
+// Parse a flag value such as "--limit 5" into a whole number above 0, or fail with a clear message.
 const positive = (v, flag) => (/^[1-9]\d*$/.test(v ?? "") ? Number(v) : fail(`${flag} needs a whole number above 0.`));
+// Fold a name into the form used for matching: no accents, lower case, "+" as "plus", "." as "dot", letters and digits only.
 const norm = (s) =>
   String(s)
     .normalize("NFD")
@@ -41,6 +49,7 @@ const norm = (s) =>
     .replace(/[^a-z0-9]/g, "");
 
 // One entry per brand: { key, name, url, source, group?, item }
+// Loads every brand of logobrand/all (the Simple Icons set).
 async function loadAll() {
   const { brandKeys, brand } = await import("../dist/all.js");
   return brandKeys.map((key) => {
@@ -49,6 +58,7 @@ async function loadAll() {
   });
 }
 
+// Loads one extra entry point ("games", "indonesia" or "apps"), sorted by key, with the group of each item.
 async function loadPack(source) {
   const mod = await import(`../dist/${source}.js`);
   const groupOf = new Map();
@@ -62,6 +72,7 @@ async function loadPack(source) {
   return entries.sort((a, b) => (a.key < b.key ? -1 : 1));
 }
 
+// Loads the entries of one source name from SOURCES.
 async function loadSource(source) {
   if (source === "all") return loadAll();
   if (source === "any") return (await Promise.all(SOURCES.filter((s) => s !== "any").map(loadSource))).flat();
@@ -70,6 +81,7 @@ async function loadSource(source) {
 
 const label = (e) => (e.source === "all" ? "" : `  (${e.source})`);
 
+// Print entries as aligned text, or as a JSON array when `json` is true.
 function print(entries, json) {
   if (json) {
     console.log(JSON.stringify(entries.map(({ key, name, url, source, group }) => ({ key, name, url, source, ...(group ? { group } : {}) })), null, 2));
@@ -100,13 +112,71 @@ async function find(input) {
   return null;
 }
 
+// Escape text for use inside SVG or HTML.
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+// Build a standalone SVG string for one entry. Outline icons carry their own stroke, so `fill` only affects solid ones.
 function toSvg(entry, size, color) {
   const props = entry.item.icon.props;
   const html = props.dangerouslySetInnerHTML.__html;
   const colorAttr = color ? ` color="${color}"` : "";
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${props.viewBox}" width="${size}" height="${size}" fill="currentColor"${colorAttr} role="img"><title>${esc(entry.name)}</title>${html}</svg>`;
+}
+
+/**
+ * Work out where one brand is imported from.
+ *
+ * @param {string} input  A key or a name typed by the user.
+ * @returns {Promise<{ key: string, from: "platforms" | "all" | "games" | "indonesia" | "apps" } | null>}
+ *   `from` is the entry point to import from, and `key` is the name to import or to pass to `brand()`.
+ *   A brand that is a ready-made preset comes from "platforms", under the preset's own key.
+ *   Any other Simple Icons brand comes from "all" and is read with `brand(key)`. Null when no brand matches.
+ */
+async function snippetSource(input) {
+  const entry = await find(input);
+  if (!entry) return null;
+  const key = entry.key ?? input;
+  if (entry.source !== "all") return { key, from: entry.source };
+  const platforms = await import("../dist/platforms.js");
+  const html = entry.item.icon.props.dangerouslySetInnerHTML.__html;
+  // A preset may use a shorter key than the Simple Icons slug ("nextjs" for "nextdotjs"). Match by name and artwork,
+  // so the snippet imports the preset that the README and the docs show.
+  const presetKey = Object.keys(platforms).find((k) => {
+    const p = platforms[k];
+    return p && p.name === entry.name && p.icon && p.icon.props && p.icon.props.dangerouslySetInnerHTML.__html === html;
+  });
+  return presetKey ? { key: presetKey, from: "platforms" } : { key, from: "all" };
+}
+
+/**
+ * Build the code a person pastes into a project to show some brands.
+ *
+ * @param {Array<{ key: string, from: string }>} sources  Result of snippetSource(), in the order the person typed them.
+ * @param {{ variant: string, display: string, transparent: boolean }} options  Props to add to <BrandIcons>.
+ * @returns {string} Import lines, then a small page component. Props that match the defaults are left out.
+ */
+function buildSnippet(sources, options) {
+  const named = {};
+  const useAll = sources.some((s) => s.from === "all");
+  for (const s of sources) if (s.from !== "all") (named[s.from] ||= []).push(s.key);
+
+  const lines = ['import { BrandIcons } from "logobrand";'];
+  for (const from of ["platforms", "games", "indonesia", "apps"]) {
+    if (named[from]) lines.push(`import { ${named[from].join(", ")} } from "logobrand/${from}";`);
+  }
+  if (useAll) {
+    // The README warns about this file: it is about 5.5 MB, so it belongs in Server Components only.
+    lines.push('import { brand } from "logobrand/all"; // large: import it in Server Components only');
+  }
+  lines.push('import "logobrand/styles.css";', "");
+
+  const items = sources.map((s) => (s.from === "all" ? `brand("${s.key}")` : s.key)).join(", ");
+  const props = [`items={[${items}]}`];
+  if (options.variant !== "grid") props.push(`variant="${options.variant}"`);
+  if (options.display !== "cover") props.push(`display="${options.display}"`);
+  if (options.transparent) props.push("transparent");
+  lines.push("export default function Page() {", `  return <BrandIcons ${props.join(" ")} />;`, "}");
+  return lines.join("\n");
 }
 
 if (!command || ["help", "--help", "-h"].includes(command)) {
@@ -243,6 +313,38 @@ if (!command || ["help", "--help", "-h"].includes(command)) {
     console.error(`Wrote ${out}`);
   } else {
     console.log(svg);
+  }
+} else if (command === "snippet") {
+  const options = { variant: "grid", display: "cover", transparent: false };
+  const words = [];
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i];
+    if (a === "--variant") {
+      options.variant = args[++i];
+      if (!["grid", "marquee"].includes(options.variant)) fail("--variant must be grid or marquee.");
+    } else if (a === "--display") {
+      options.display = args[++i];
+      if (!["cover", "icon"].includes(options.display)) fail("--display must be cover or icon.");
+    } else if (a === "--transparent") options.transparent = true;
+    else if (a.startsWith("--")) fail(`Unknown option: ${a}`);
+    else words.push(a);
+  }
+  if (!words.length) fail("Type at least one brand name or key.");
+  const sources = [];
+  const missing = [];
+  for (const word of words) {
+    const source = await snippetSource(word);
+    if (!source) missing.push(word);
+    // Skip a brand that was already listed, so the import line never repeats a name.
+    else if (!sources.some((s) => s.key === source.key && s.from === source.from)) sources.push(source);
+  }
+  if (missing.length) {
+    console.error(`No brand matches: ${missing.join(", ")}. Try: logobrand search ${missing[0]}`);
+    process.exit(1);
+  }
+  console.log(buildSnippet(sources, options));
+  if (sources.some((s) => ["games", "indonesia", "apps"].includes(s.from))) {
+    console.error("\nNote: the games, indonesia and apps icons are CC BY-SA 4.0 (Arcticons), see THIRD_PARTY_NOTICES.md");
   }
 } else {
   fail(`Unknown command: ${command}`);
