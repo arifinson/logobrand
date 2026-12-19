@@ -1,6 +1,6 @@
 # logobrand
 
-A logo wall for React and Next.js. Grid or endless marquee, logos with names ("cover") or icons only, dark, light or transparent background, 3,371 ready-made presets in 24 groups, 4,000+ brand icons, and 549 more icons for games, Indonesian brands and apps.
+A logo wall for React and Next.js. Grid or endless marquee, logos with names ("cover") or icons only, dark, light or transparent background, 3,371 ready-made presets in 24 groups, 4,000+ brand icons, and 1,299 more icons for games, Indonesian brands and apps.
 
 Works in Next.js (App Router and Pages), Vite and any React 18+ project. It uses no hooks, so it also works as a Server Component. The package is ESM only.
 
@@ -68,7 +68,7 @@ import { groups } from "logobrand/platforms";
 | `transparent` | `boolean` | `false` | Transparent background in any theme; the theme still sets the logo colors |
 | `theme` | `"dark" \| "light" \| "auto" \| "transparent"` | `"dark"` | `auto` follows the OS; `transparent` = transparent background and colors inherited from your page |
 | `variant` | `"grid" \| "marquee"` | `"grid"` | |
-| `columns` | `number` (1 to 8) | `6` | Desktop columns, grid only. Based on screen width, so use fewer in a narrow box |
+| `columns` | `number` (1 to 8) | `6` | Most columns per row, grid only. The grid drops columns by itself when its box is narrow (sidebar, card, phone), so you do not need a smaller number there |
 | `size` | `number` (8 to 128) | `24` | Icon size in px |
 | `bordered` | `boolean` | `true` | Top and bottom lines |
 | `speed` | `number` (5 to 600) | `40` | Seconds per marquee loop |
@@ -79,6 +79,10 @@ import { groups } from "logobrand/platforms";
 | `className`, `style`, `id`, `data-*`... | | | Passed to the root `<section>` |
 
 Item fields: `name` (text), `icon` (any React node, colored with `currentColor`), `image` (your own logo file: a URL, or an imported image object with a `src`, so Next.js static imports work), `url` (only `http(s)`, `mailto:`, relative paths and `#anchors` become links; `http(s)` links open in a new tab, the others stay in the same tab).
+
+## Long names
+
+Names such as "Mobile Legends: Bang Bang" do not fit beside a small icon. When any name in a grid is longer than 18 characters, the grid puts every icon over its name (centered, icons on one line, up to three lines of name), so all cells look the same. A grid with only short names keeps the icon beside the name. The marquee always keeps names on one line.
 
 ## Marquee
 
@@ -122,7 +126,7 @@ Brands that Simple Icons no longer ships (Slack, Twilio, Adobe and others) are n
 
 ## Games, Indonesian brands and apps
 
-549 more icons live in three extra entry points, so they only reach your bundle if you import them. Each one exports every item by name, plus `groups` and a list with everything (`allGames`, `allIndonesia`, `allApps`).
+1,299 more icons live in three extra entry points, so they only reach your bundle if you import them. Each one exports every item by name, plus `groups` and a list with everything (`allGames`, `allIndonesia`, `allApps`).
 
 ```tsx
 import { BrandIcons } from "logobrand";
@@ -133,9 +137,9 @@ import "logobrand/styles.css";
 <BrandIcons items={[minecraft, pubgm, freefire, mlbb, tokopedia, dana]} />;
 ```
 
-- `logobrand/games` (255): `shooter` (PUBG Mobile `pubgm`, PUBG: New State, Free Fire, Call of Duty, Brawl Stars, Among Us...), `moba` (Mobile Legends `mlbb`, Wild Rift, Honor of Kings, Pokémon Unite...), `rpg` (Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Blue Archive, Pokémon GO...), `strategy` (Clash of Clans, Clash Royale, Hay Day...), `sandbox` (Minecraft, Terraria, Subnautica...), `sports`, `racing` (Asphalt, Bus Simulator Indonesia...), `casual` (Candy Crush, Angry Birds, Subway Surfers...), `indie` and `platform` (Garena, Xbox Game Pass...).
-- `logobrand/indonesia` (57): `ecommerce`, `fintech`, `bank`, `telco`, `transport`, `media`, `health`, `gov`... Tokopedia, Traveloka, DANA, OVO, GoPay, Vidio, Telkomsel, BRImo, myBCA and more.
-- `logobrand/apps` (237): `finance`, `telco`, `travel`, `retail`, `media`, `social`, `tools`.
+- `logobrand/games` (337): `shooter` (PUBG Mobile `pubgm`, PUBG: New State, Free Fire, Call of Duty, Brawl Stars, Among Us...), `moba` (Mobile Legends `mlbb`, Wild Rift, Honor of Kings, Pokémon Unite...), `rpg` (Genshin Impact, Honkai: Star Rail, Zenless Zone Zero, Blue Archive, Pokémon GO...), `strategy` (Clash of Clans, Clash Royale, Hay Day...), `sandbox` (Minecraft, Terraria, Subnautica...), `sports`, `racing` (Asphalt, Bus Simulator Indonesia...), `casual` (Candy Crush, Angry Birds, Subway Surfers...), `indie` and `platform` (Garena, Xbox Game Pass...).
+- `logobrand/indonesia` (59): `ecommerce`, `fintech`, `bank`, `telco`, `transport`, `media`, `health`, `gov`... Tokopedia, Traveloka, DANA, OVO, GoPay, Vidio, Telkomsel, BRImo, myBCA and more.
+- `logobrand/apps` (903): `finance`, `telco`, `travel`, `retail`, `media`, `social`, `tools`.
 
 These are outline icons from [Arcticons](https://github.com/Arcticons-Team/Arcticons), **CC BY-SA 4.0**, not MIT. Credit Arcticons and share changes to those icons under the same license. See `THIRD_PARTY_NOTICES.md`. They are separate entry points on purpose: if you never import them, none of these icons are in your project. Popular games that are on Simple Icons (Steam, Epic Games, Valorant, League of Legends, Fortnite, PUBG...) are in `/platforms` and `/all` as before. Use `npx logobrand search <name>` to find any key.
 
@@ -187,7 +191,7 @@ Override CSS variables on the component or a parent:
 ```bash
 export GITHUB_TOKEN=github_pat_...   # fine-grained token, "Contents: read and write"
 npm run push -- --dry-run            # show the steps, change nothing
-npm run push                         # test, commit "Release 1.1.0", tag v1.1.0, push
+npm run push                         # test, commit "Release 1.2.0", tag v1.2.0, push
 npm run push -- --release            # also create the GitHub Release from the CHANGELOG
 ```
 

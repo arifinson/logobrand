@@ -55,14 +55,20 @@
   row-gap: 48px;
   max-width: 1152px;
   margin: 0 auto;
-  padding: 48px 16px;
+  /* Percent padding follows the width of the wall, not the screen: a narrow card gets tighter padding. */
+  padding: clamp(24px, 12%, 48px) clamp(8px, 3%, 16px);
   list-style: none;
 }
 .bi-list > li {
   display: flex;
   flex: 0 0 calc(100% / var(--bi-cols-sm));
   justify-content: center;
-  min-width: 0;
+  /*
+   * A cell is never narrower than this (120px, or 2.5 icons for big icons). The column counts below follow the
+   * screen, so inside a narrow sidebar or card on a wide screen they would squeeze every cell. This minimum makes
+   * the row wrap early instead, whatever the width of the container is. `min(100%, ...)` keeps one cell inside a tiny wall.
+   */
+  min-width: min(100%, max(120px, calc(var(--bi-icon) * 2.5)));
   padding-inline: 8px;
 }
 @media (min-width: 640px) {
@@ -114,8 +120,44 @@ a.bi-item:focus-visible {
 .bi-icon img { filter: grayscale(1); opacity: 0.6; transition: filter 0.15s, opacity 0.15s; }
 a.bi-item:focus-visible .bi-icon img { filter: none; opacity: 1; }
 .bi-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
-/* long names wrap in the grid instead of being cut off */
-.bi-list .bi-name { white-space: normal; }
+/*
+ * Long names wrap in the grid instead of being cut off. When the name does not fit beside the icon (a narrow cell or a
+ * big icon), it drops under the icon, centered. A word is only broken when it does not fit on a line of its own.
+ */
+.bi-list .bi-item { flex-wrap: wrap; justify-content: center; text-align: center; }
+.bi-list .bi-name { white-space: normal; overflow-wrap: break-word; text-wrap: balance; }
+/*
+ * Stacked grid (`data-stack="true"`, set by the component when any name is long, such as "Mobile Legends: Bang Bang").
+ * Every cell puts the icon over its name, centered, so the wall stays even. Cells are top-aligned so the icons sit on one
+ * line, the name is a little smaller and the cell padding is tighter so most long names fit on two lines, and a very
+ * long name stops at three lines.
+ */
+.bi[data-stack="true"] .bi-list > li {
+  align-items: flex-start;
+  padding-inline: 4px;
+  /* A little wider than the normal 120px minimum, so "Mobile Legends:" fits on one line of a narrow cell. */
+  min-width: min(100%, max(136px, calc(var(--bi-icon) * 2.5)));
+}
+.bi[data-stack="true"] .bi-list .bi-item {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: calc(var(--bi-icon) / 2.5);
+  /* Follows the icon size, but stays between 13px and 18px: a 64px icon must not turn a long name into 40px text. */
+  font-size: clamp(13px, calc(var(--bi-icon) * 0.625), 18px);
+  line-height: 1.25;
+}
+.bi[data-stack="true"] .bi-list .bi-name {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  /* `anywhere` (not `break-word`) also lowers the minimum width, so a long word can never push the name past its cell. */
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+/* In the grid an icon may shrink (keeping its shape) so a big `size` never pushes a cell wider than the cell. */
+.bi-list .bi-icon { flex: 0 1 var(--bi-icon); min-width: 12px; height: auto; aspect-ratio: 1 / 1; }
 
 /* marquee */
 .bi-marquee {
@@ -173,5 +215,8 @@ a.bi-item:focus-visible .bi-icon img { filter: none; opacity: 1; }
     margin-inline: auto;
     padding: 0 16px;
   }
+  /* Items may shrink and wrap on a narrow screen instead of running past the edge. */
+  .bi-unit > li { flex: 0 1 auto; min-width: 0; max-width: 100%; }
+  .bi-unit .bi-name { white-space: normal; overflow-wrap: break-word; }
   .bi-unit[aria-hidden="true"] { display: none; }
 }

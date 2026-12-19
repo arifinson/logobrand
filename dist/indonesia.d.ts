@@ -61,6 +61,8 @@ export declare const nuonline: BrandIconsItem;
 export declare const mpajak: BrandIconsItem;
 export declare const shopeelite: BrandIconsItem;
 export declare const alquranindonesia: BrandIconsItem;
+export declare const bsimobile: BrandIconsItem;
+export declare const krlaccess: BrandIconsItem;
 
 export declare const allIndonesia: BrandIconsItem[];
 

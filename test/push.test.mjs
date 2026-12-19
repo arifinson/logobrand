@@ -2,13 +2,17 @@ import { test as baseTest } from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync, existsSync } from "node:fs";
-import { tmpdir, devNull } from "node:os";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const HAS_GIT = spawnSync("git", ["--version"]).status === 0;
 const test = (name, fn) => baseTest(name, { skip: HAS_GIT ? false : "git is not installed" }, fn);
 const script = fileURLToPath(new URL("../scripts/push.mjs", import.meta.url));
+// An empty config file, so the tests ignore your own git settings.
+// (The null device does not work as a git config path on Windows.)
+const EMPTY_CONFIG = join(mkdtempSync(join(tmpdir(), "lb-gitcfg-")), "gitconfig");
+writeFileSync(EMPTY_CONFIG, "");
 const ENV = {
   ...process.env,
   GIT_AUTHOR_NAME: "Test",
@@ -17,8 +21,8 @@ const ENV = {
   GIT_COMMITTER_EMAIL: "test@example.com",
   GITHUB_TOKEN: "",
   GH_TOKEN: "",
-  GIT_CONFIG_GLOBAL: devNull,
-  GIT_CONFIG_SYSTEM: devNull,
+  GIT_CONFIG_GLOBAL: EMPTY_CONFIG,
+  GIT_CONFIG_SYSTEM: EMPTY_CONFIG,
   GIT_TERMINAL_PROMPT: "0",
 };
 const sh = (cwd, cmd, args) => spawnSync(cmd, args, { cwd, encoding: "utf8", env: ENV });

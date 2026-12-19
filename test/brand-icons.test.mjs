@@ -551,3 +551,58 @@ test("package.json: every export target exists and styles.css has types", async 
   assert.equal(pkg.exports["./styles.css"].types, "./dist/styles.d.ts");
   assert.ok(pkg.files.includes("dist"));
 });
+
+// 1.2.0: the grid must cope with narrow boxes (sidebar, card, phone). Layout itself was checked in a real browser;
+// this test guards the CSS rules that make it work, so nobody removes them by accident.
+test("styles.css: the grid copes with narrow boxes and big icons", () => {
+  const css = readFileSync(new URL("../dist/styles.css", import.meta.url), "utf8");
+  // Cells have a minimum width, so columns drop out in a narrow box even on a wide screen.
+  assert.match(css, /\.bi-list > li \{[^}]*min-width: min\(100%, max\(120px, calc\(var\(--bi-icon\) \* 2\.5\)\)\)/);
+  // A name that does not fit beside the icon drops under it instead of being cut in the middle of a word.
+  assert.match(css, /\.bi-list \.bi-item \{[^}]*flex-wrap: wrap/);
+  assert.match(css, /\.bi-list \.bi-name \{[^}]*overflow-wrap: break-word/);
+  // Big icons may shrink to fit their cell.
+  assert.match(css, /\.bi-list \.bi-icon \{[^}]*flex: 0 1 var\(--bi-icon\)/);
+  // The static layout (reduced motion, print) may wrap on a narrow screen.
+  assert.match(css, /\.bi-unit > li \{ flex: 0 1 auto; min-width: 0; max-width: 100%; \}/);
+  // No container-type: it would collapse the wall to zero width inside a shrink-to-fit parent such as a flex item.
+  assert.doesNotMatch(css, /container-type/);
+});
+
+// 1.2.0: a grid with a long name (for example "Mobile Legends: Bang Bang") stacks every icon over its name, so the wall
+// looks even. These tests protect when the component asks for that layout.
+test("grid: a long name turns on the stacked layout for the whole grid", () => {
+  const long = { name: "Mobile Legends: Bang Bang", icon };
+  const short = { name: "Free Fire", icon };
+  assert.match(render({ items: [long, short] }), /data-stack="true"/);
+  // Exactly 18 characters is still short enough to sit beside the icon.
+  assert.doesNotMatch(render({ items: [{ name: "x".repeat(18), icon }, short] }), /data-stack/);
+  assert.match(render({ items: [{ name: "x".repeat(19), icon }] }), /data-stack="true"/);
+  assert.doesNotMatch(render({ items: [short, { name: "PUBG Mobile", icon }] }), /data-stack/);
+});
+
+// Protects the cases where stacking would make no sense: no names shown, a marquee, or a long name with no logo.
+test("grid: the stacked layout is skipped for icon-only, marquee and name-only items", () => {
+  const long = { name: "Mobile Legends: Bang Bang", icon };
+  assert.doesNotMatch(render({ items: [long], display: "icon" }), /data-stack/);
+  assert.doesNotMatch(render({ items: [long], showNames: false }), /data-stack/);
+  assert.doesNotMatch(render({ items: [long], variant: "marquee" }), /data-stack/);
+  assert.doesNotMatch(render({ items: [{ name: "A name without any logo at all" }] }), /data-stack/);
+  // A long name next to a logo that is an image counts too.
+  assert.match(render({ items: [{ name: "Mobile Legends: Bang Bang", image: "/mlbb.png" }] }), /data-stack="true"/);
+});
+
+// Protects the CSS rules of the stacked layout, which was checked in a real browser at several screen and box widths.
+test("styles.css: the stacked grid keeps even cells, readable names and no overflow", () => {
+  const css = readFileSync(new URL("../dist/styles.css", import.meta.url), "utf8");
+  // Icon over name, centered, never wrapping the icon beside the name.
+  assert.match(css, /\.bi\[data-stack="true"\] \.bi-list \.bi-item \{[^}]*flex-direction: column/);
+  // Cells are top-aligned so the icons of one row sit on one line.
+  assert.match(css, /\.bi\[data-stack="true"\] \.bi-list > li \{[^}]*align-items: flex-start/);
+  // The name size follows the icon but is capped, so a big icon never makes 40px text.
+  assert.match(css, /font-size: clamp\(13px, calc\(var\(--bi-icon\) \* 0\.625\), 18px\)/);
+  // A very long name stops at three lines, and a long word cannot push the name past its cell.
+  assert.match(css, /-webkit-line-clamp: 3/);
+  assert.match(css, /\.bi\[data-stack="true"\] \.bi-list \.bi-name \{[^}]*overflow-wrap: anywhere/);
+  assert.doesNotMatch(css, /container-type/);
+});

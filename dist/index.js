@@ -9,6 +9,10 @@ const EXTERNAL_URL = /^https?:\/\//i;
 const MIN_MARQUEE_ITEMS = 12; // the strip the `speed` prop was always measured against
 const MARQUEE_COVER_WIDTH = 3840; // px that one half of the marquee track should cover (a 4K screen)
 const DEFAULT_GAP = 56;
+// A grid name longer than this many characters (for example "Mobile Legends: Bang Bang") does not fit beside its icon
+// in a normal cell. When any name in the grid is this long, the whole grid stacks every icon over its name, so all
+// cells look the same instead of a mix of side-by-side and stacked cells.
+const LONG_NAME_LENGTH = 18;
 
 const clamp = (value, min, max, fallback, round) => {
   if (value == null || value === "") return fallback;
@@ -135,6 +139,12 @@ export function BrandIcons(props) {
   // Only set when asked, so `--bi-gap` from your own CSS keeps working.
   if (gapPx != null) vars["--bi-gap"] = `${gapPx}px`;
 
+  // Grid only. The marquee keeps every name on one line, so it never needs to stack.
+  const stacked =
+    safeVariant === "grid" &&
+    !iconOnly &&
+    list.some((item) => (item.icon || imageSource(item.image)) && String(item.name != null ? item.name : "").length > LONG_NAME_LENGTH);
+
   let body;
   if (safeVariant === "marquee") {
     const units = [];
@@ -154,6 +164,7 @@ export function BrandIcons(props) {
     style: { ...vars, ...style },
     "data-theme": safeTheme,
     "data-variant": safeVariant,
+    "data-stack": stacked ? "true" : undefined,
     "data-transparent": transparent ? "true" : undefined,
     "data-bordered": bordered === false ? "false" : undefined,
     "data-reverse": reverse ? "true" : undefined,

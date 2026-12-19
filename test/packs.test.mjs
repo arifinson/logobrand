@@ -14,7 +14,7 @@ const render = (items, extra = {}) => renderToStaticMarkup(h(BrandIcons, { items
 const UNSAFE = /\sid=|url\(#|<defs|<style|<image|<use|<mask|<clipPath|<filter|Gradient|<script|\son\w+=|href|<text|<foreignObject|<pattern|<symbol|<svg/i;
 
 test("packs: sizes and exports line up (items, all list, groups)", () => {
-  const expected = { games: 255, indonesia: 57, apps: 237 };
+  const expected = { games: 337, indonesia: 59, apps: 903 };
   for (const [name, [mod, all]] of Object.entries(PACKS)) {
     const entries = Object.entries(mod).filter(([k, v]) => v && v.name && !Array.isArray(v));
     assert.equal(entries.length, expected[name], name);
@@ -43,7 +43,7 @@ test("packs: keys and names are unique across packs and never clash with /platfo
       names.add(item.name.toLowerCase());
     }
   }
-  assert.equal(keys.size, 255 + 57 + 237);
+  assert.equal(keys.size, 337 + 59 + 903);
 });
 
 test("packs: every icon is a clean outline svg with a safe link", () => {
@@ -134,4 +134,19 @@ test("AI models and coins: new presets and brands", () => {
 test("brand() points to the packs when a game or app is not in /all", () => {
   assert.throws(() => brand("minecraft"), /logobrand\/games/);
   assert.throws(() => brand("definitelynotabrand"), /Unknown brand/);
+});
+
+// 1.2.0 added 750 icons to the packs: spot-check one item from each pack, plus the grand total.
+test("1.2.0: 750 new pack icons, with names, links and groups", () => {
+  // Packs held 549 icons in 1.1.0, so 1.2.0 must hold 549 + 750.
+  assert.equal(games.allGames.length + indonesia.allIndonesia.length + apps.allApps.length, 549 + 750);
+  assert.equal(games.warframe.name, "Warframe");
+  assert.equal(games.warframe.url, "https://warframe.com");
+  assert.ok(games.groups.shooter.includes(games.warframe));
+  assert.equal(indonesia.krlaccess.name, "KRL Access");
+  assert.equal(indonesia.bsimobile.name, "BSI Mobile");
+  assert.ok(indonesia.groups.bank.includes(indonesia.bsimobile));
+  assert.equal(apps.trainline.name, "Trainline");
+  assert.equal(apps.trainline.url, "https://thetrainline.com");
+  assert.ok(apps.groups.travel.includes(apps.trainline));
 });

@@ -253,3 +253,85 @@ mynintendo|My Nintendo|my-nintendo|nintendo.com|platform
 nintendomusic|Nintendo Music|nintendo-music|nintendo.com|platform
 dokkanbattle|Dragon Ball Z Dokkan Battle|dbz|bandainamcoent.com|rpg
 fragproshooter|FRAG Pro Shooter|frag|fragproshooter.com|shooter
+arcaea|Arcaea|arcaea|arcaea.lowiro.com|casual
+assassinscreed|Assassins Creed|assassins-creed|assassinscreed.com|rpg
+axieinfinity|Axie Infinity|axieinfinity|axieinfinity.com|casual
+bitlife|BitLife|bitlife|bitlife.life|casual
+brotato|Brotato|brotato|brotato.com|indie
+buckshotroulette|Buckshot Roulette|buckshot-roulette||indie
+beatstar|Beatstar|beatstar||casual
+bombsquad|BombSquad|bombsquad|bombsquad.ga|casual
+bouncemasters|Bouncemasters|bouncemasters||casual
+blasphemous|Blasphemous|blasphemous|teamgame.com|indie
+badnorth|Bad North|bad-north|badnorth.com|indie
+geoguessr|GeoGuessr|geoguessr|geoguessr.com|casual
+grandtheftautoiii|Grand Theft Auto III|gta-iii|rockstargames.com|sandbox
+grandtheftautosanandreas|Grand Theft Auto San Andreas|gta-sa|rockstargames.com|sandbox
+grandtheftautovicecity|Grand Theft Auto Vice City|gta-vc|rockstargames.com|sandbox
+halflife|Half-Life|half-life|half-life.com|shooter
+hytale|Hytale|hytale|hytale.com|sandbox
+incredibox|Incredibox|incredibox|incredibox.com|casual
+diceydungeons|Dicey Dungeons|dicey-dungeons|diceydungeons.com|indie
+downwell|Downwell|downwell|downwellgame.com|indie
+evoland|Evoland|evoland|evoland.net|indie
+fancade|Fancade|fancade|fancade.com|casual
+fivenightsatfreddys|Five Nights at Freddys|five-nights-at-freddys|scottgames.com|indie
+forgeofempires|Forge of Empires|forge-of-empires|forgeofempires.com|strategy
+gachaclub|Gacha Club|gacha-club|lunime.com|casual
+goingballs|Going Balls|going-balls||casual
+hotlinemiami|Hotline Miami|hotline-miami|devolverdigital.com|indie
+hyperlightdrifter|Hyper Light Drifter|hyper-light-drifter|heart-machine.com|indie
+dragoncity|Dragon City|dragoncity||casual
+geometrydashmeltdown|Geometry Dash Meltdown|geometry-dash-meltdown|geometrydash.com|platform
+geometrydashsubzero|Geometry Dash SubZero|geometry-dash-subzero|geometrydash.com|platform
+geometrydashworld|Geometry Dash World|geometry-dash-world|geometrydash.com|platform
+justdancenow|Just Dance Now|just-dance-now|justdancenow.com|casual
+mysingingmonsters|My Singing Monsters|my-singing-monsters|mysingingmonsters.com|casual
+katanazero|Katana ZERO|katana-zero|katanazero.com|indie
+kickthebuddy|Kick the Buddy|kick-the-buddy||casual
+kingshot|Kingshot|kingshot|kingshot.net|strategy
+loophero|Loop Hero|loop-hero|devolverdigital.com|indie
+luckbealandlord|Luck be a Landlord|luck-be-a-landlord||indie
+marvelcontestofchampions|Marvel Contest of Champions|marvel-contest-of-champions|playcontestofchampions.com|rpg
+minimotorways|Mini Motorways|mini-motorways|dinopoloclub.com|casual
+nekoatsume|Neko Atsume|neko-atsume|hitpoint.co.jp|casual
+newworld|New World|new-world|playnewworld.com|rpg
+melvoridle|Melvor Idle|melvoridle|melvoridle.com|rpg
+minetest|Minetest|minetest|minetest.net|sandbox
+ppsspp|PPSSPP|ppsspp|ppsspp.org|casual
+stardewvalley|Stardew Valley|stardew-valley|stardewvalley.net|sandbox
+starfield|Starfield|starfield|starfieldgame.com|rpg
+skyrim|Skyrim|skyrim|elderscrolls.bethesda.net|rpg
+reddeadredemption|Red Dead Redemption|red-dead-redemption|rockstargames.com|shooter
+retrobowl|Retro Bowl|retro-bowl|newstargames.com|sports
+oriandtheblindforest|Ori and the Blind Forest|ori-and-the-blind-forest|orithegame.com|indie
+ponytown|Pony Town|pony-town|pony.town|casual
+pokemonshowdown|Pokemon Showdown|pkmnshowdown|pokemonshowdown.com|strategy
+slitherio|Slither.io|slitherio|slither.io|casual
+sonicmaniaplus|Sonic Mania Plus|sonic-mania-plus|sonic.sega.com|platform
+sonicforces|Sonic Forces|sonic-forces|sonic.sega.com|racing
+sonicrumble|Sonic Rumble|sonic-rumble|sonic.sega.com|casual
+starrealms|Star Realms|star-realms|starrealms.com|strategy
+thesimsfreeplay|The Sims FreePlay|sims-freeplay|ea.com|sandbox
+simcity|SimCity|simcity|ea.com|strategy
+smashhit|Smash Hit|smash-hit|smashhitgame.com|casual
+stickwarsaga|Stick War Saga|stick-war-saga||strategy
+superhexagon|Super Hexagon|superhexagon|superhexagon.com|indie
+supertuxkart|SuperTuxKart|supertuxkart|supertuxkart.net|racing
+superautopets|Super Auto Pets|superautopets|teamwood.games|strategy
+tribalwars|Tribal Wars|tribal-wars|tribalwars.net|strategy
+tombofthemask|Tomb of the Mask|tomb-of-the-mask||platform
+thecaseofthegoldenidol|The Case of the Golden Idol|the-case-of-the-golden-idol|thegoldenidol.com|indie
+thelastcampfire|The Last Campfire|the-last-campfire|hellogames.org|indie
+thewitness|The Witness|the-witness-puzzles|the-witness.net|indie
+tocalifeworld|Toca Life World|toca-world|tocaboca.com|casual
+warframe|Warframe|warframe|warframe.com|shooter
+wutheringwaves|Wuthering Waves|wuthering-waves|wutheringwaves.kurogames.com|rpg
+whiteoutsurvival|Whiteout Survival|whiteout-survival|whiteoutsurvival.com|strategy
+wolvesville|Wolvesville|wolvesville|wolvesville.com|casual
+zombietsunami|Zombie Tsunami|zombie-tsunami|mobigame.net|casual
+zachtronics|Zachtronics|zachtronics|zachtronics.com|indie
+dotaunderlords|Dota Underlords|underlords|underlords.com|strategy
+twodots|Two Dots|twodots|dots.co|casual
+theotown|TheoTown|theotown|theotown.com|sandbox
+winzo|WinZO|winzo|winzogames.com|casual

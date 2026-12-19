@@ -55,3 +55,5 @@ nuonline|NU Online|nu-online|nu.or.id|media
 mpajak|m-Pajak|m-pajak|pajak.go.id|gov
 shopeelite|Shopee Lite|shopee-lite|shopee.co.id|ecommerce
 alquranindonesia|Al-Quran Indonesia|al-quran-indonesia||media
+bsimobile|BSI Mobile|bsi-mobile|bankbsi.co.id|bank
+krlaccess|KRL Access|krl-access|krl.co.id|transport

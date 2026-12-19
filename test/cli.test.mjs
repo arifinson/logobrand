@@ -30,10 +30,10 @@ test("cli: bad input exits with code 1", () => {
 });
 
 test("cli list --source: games, indonesia, apps, any", () => {
-  assert.equal(lines(run("list", "--all", "--source", "games")).length, 255);
-  assert.equal(lines(run("list", "--all", "--source", "indonesia")).length, 57);
-  assert.equal(lines(run("list", "--all", "--source", "apps")).length, 237);
-  assert.ok(lines(run("list", "--all", "--source", "any")).length >= 4600);
+  assert.equal(lines(run("list", "--all", "--source", "games")).length, 337);
+  assert.equal(lines(run("list", "--all", "--source", "indonesia")).length, 59);
+  assert.equal(lines(run("list", "--all", "--source", "apps")).length, 903);
+  assert.ok(lines(run("list", "--all", "--source", "any")).length >= 5300);
   assert.match(run("list", "--all", "--source", "games").stdout, /^minecraft\s+Minecraft\s+\(games\)$/m);
   assert.equal(run("list", "--source", "nope").status, 1);
   assert.equal(run("list", "--source").status, 1);

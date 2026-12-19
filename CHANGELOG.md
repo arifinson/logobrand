@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.0
+- 750 new brand icons in the three Arcticons entry points (CC BY-SA 4.0), which now hold 1,299 icons in total.
+- `logobrand/apps` grows from 237 to 903: banks, telcos, airlines, retailers, delivery, media and tools from Europe, Asia, Latin America and the Middle East, such as Rabobank, Kuda, PalmPay, Getir, Trainline, Eurostar, OUIGO and Waymo.
+- `logobrand/games` grows from 255 to 337: Warframe, Hytale, Wuthering Waves, Stardew Valley, Starfield, Red Dead Redemption and more, in the same 10 groups.
+- `logobrand/indonesia` grows from 57 to 59: BSI Mobile and KRL Access.
+- Every new key and name is unique across all entry points, and no new item reuses an existing icon.
+- Fix: narrow boxes. The grid used screen breakpoints only, so a wall inside a narrow sidebar or card on a wide screen still showed 6 columns squeezed together, and big icons (`size` 64 and up) ran past the edge. Cells now have a minimum width, so columns drop out as the box gets narrower (6, 5, 3, 2, then 1), whatever the screen size. A name that does not fit beside its icon now drops under it, a word is only broken when it cannot fit on its own line, and big icons shrink to fit their cell. The static layout (reduced motion and print) also wraps on narrow screens. Normal phone and desktop layouts (2, 3, 6 and 8 columns) are unchanged.
+- Fix: long names in the grid. A name such as "Mobile Legends: Bang Bang" was squeezed beside its icon on up to four lines, and a wall with long and short names looked uneven. When any name in a grid is longer than 18 characters, the component now sets `data-stack="true"` and every cell shows the icon over its name, centered, with the icons on one line. The name is a little smaller (13px to 18px, never 40px text next to a big icon), usually fits on two lines, stops at three, and a long word can no longer push past its cell. Grids with short names, the marquee, icon-only walls and name-only items look the same as before.
+- Fix: the docs playground now uses the real `dist/styles.css` and `dist/index.js` on every build. Its copy of them was out of date, so the playground did not show the narrow-box fix and the 1.0.1 link fix.
+- Fix: the package file list and the generated headers now point to `THIRD_PARTY_NOTICES.md`, which is the real file name (it was `THIRD_PARTY.md`).
+- Added `AGENTS.md` with project notes, English-only and commenting rules for the team, and the writing-quality checks.
+
 ## 1.1.0
 - 1,142 new brand icons. `/platforms` and `/all` grow by 593 (now 3,371 presets in 24 groups, 4,073 brands in `/all`); three new entry points add 549 more.
 - New group `aimodels` (150): AI labs, model families and inference providers such as Mistral, Stability AI, Together AI and Kling. Icons from Lobe Icons (MIT).

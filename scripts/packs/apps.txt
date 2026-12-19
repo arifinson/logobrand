@@ -235,3 +235,669 @@ mistore|Mi Store|mi-store|mi.com|tools
 myoppo|My OPPO|my-oppo|oppo.com|tools
 nothing|Nothing|nothing-icon-pack|nothing.tech|tools
 yamaha|Yamaha|yamaha-parts-catalogue|yamaha.com|tools
+a101|A101|a101|a101.com.tr|retail
+abema|ABEMA|abema-tv|abema.tv|media
+aboutyou|About You|about-you|aboutyou.com|retail
+absher|Absher|absher|absher.sa|tools
+acko|Acko|acko|acko.com|finance
+adda247|Adda247|adda247|adda247.com|tools
+adobeacrobat|Adobe Acrobat|adobe-acrobat|adobe.com/acrobat|tools
+adobeexpress|Adobe Express|adobe-express|adobe.com/express|tools
+adobefirefly|Adobe Firefly|adobe-firefly|adobe.com/firefly|tools
+adobescan|Adobe Scan|adobe-scan|adobe.com/acrobat/mobile/scanner-app.html|tools
+adobephotoshopexpress|Adobe Photoshop Express|adobe-photoshop-mix|adobe.com/products/photoshop-express.html|tools
+aerlingus|Aer Lingus|aer-lingus|aerlingus.com|travel
+alza|Alza|alza|alza.cz|retail
+amazonluna|Amazon Luna|amazon-luna|luna.amazon.com|media
+amazonphotos|Amazon Photos|amazon-photos|amazon.com/photos|media
+amazonflex|Amazon Flex|amazon-flex|flex.amazon.com|tools
+tdameritrade|TD Ameritrade|ameritrade|tdameritrade.com|finance
+arcsearch|Arc Search|arc-search|arc.net|tools
+ardmediathek|ARD Mediathek|ard-mediathek|ardmediathek.de|media
+autotrader|Autotrader|autotrader|autotrader.com|retail
+avito|Avito|avito|avito.ru|retail
+bangandolufsen|Bang and Olufsen|bang-and-olufsen|bang-olufsen.com|retail
+bancoazteca|Banco Azteca|banco-azteca|bancoazteca.com.mx|finance
+bancoestado|Banco Estado|banco-estado|bancoestado.cl|finance
+bancogalicia|Banco Galicia|banco-galicia|bancogalicia.com.ar|finance
+bancosabadell|Banco Sabadell|banco-sabadell|bancsabadell.com|finance
+bancolombia|Bancolombia|bancolombia|bancolombia.com|finance
+banorte|Banorte|banorte-mvil|banorte.com|finance
+bancoppel|BanCoppel|bancoppel|bancoppel.com|finance
+bankinter|Bankinter|bankinter|bankinter.com|finance
+bankwest|Bankwest|bankwest|bankwest.com.au|finance
+banknorwegian|Bank Norwegian|bank-norwegian|banknorwegian.no|finance
+bankmillennium|Bank Millennium|bankmillennium|bankmillennium.pl|finance
+bawag|BAWAG|bawag|bawag.at|finance
+barclaycard|Barclaycard|barclaycard|barclaycard.co.uk|finance
+basicfit|Basic-Fit|basic-fit|basic-fit.com|tools
+bbcnews|BBC News|bbc-news|bbc.com/news|media
+bbcsounds|BBC Sounds|bbc-sounds|bbc.co.uk/sounds|media
+bbcsport|BBC Sport|bbc-sport|bbc.com/sport|media
+bbcbitesize|BBC Bitesize|bbc-bitesize|bbc.co.uk/bitesize|tools
+bemyeyes|Be My Eyes|be-my-eyes|bemyeyes.com|tools
+bershka|Bershka|bershka|bershka.com|retail
+beymen|Beymen|beymen|beymen.com|retail
+betterhelp|BetterHelp|betterhelp|betterhelp.com|tools
+betterment|Betterment|betterment|betterment.com|finance
+biedronka|Biedronka|biedronka|biedronka.pl|retail
+biltema|Biltema|biltema|biltema.com|retail
+bingx|BingX|bingx|bingx.com|finance
+bitbuy|Bitbuy|bitbuy|bitbuy.ca|finance
+bitkub|Bitkub|bitkub|bitkub.com|finance
+bitmoji|Bitmoji|bitmoji|bitmoji.com|social
+bitpay|BitPay|bitpay|bitpay.com|finance
+bitrue|Bitrue|bitrue|bitrue.com|finance
+bitso|Bitso|bitso|bitso.com|finance
+bitstamp|Bitstamp|bitstamp|bitstamp.net|finance
+bitvavo|Bitvavo|bitvavo|bitvavo.com|finance
+blackboard|Blackboard|blackboard|blackboard.com|tools
+blinkist|Blinkist|blinkist|blinkist.com|media
+blocket|Blocket|blocket|blocket.se|retail
+bluewallet|BlueWallet|bluewallet|bluewallet.io|finance
+boomplay|Boomplay|boomplay|boomplay.com|media
+boostmobile|Boost Mobile|boost-mobile|boostmobile.com|telco
+bouyguestelecom|Bouygues Telecom|bouygues-telecom|bouyguestelecom.fr|telco
+brusselsairlines|Brussels Airlines|brussels-airlines|brusselsairlines.com|travel
+bunnings|Bunnings|bunnings|bunnings.com.au|retail
+canda|C&A|c-and-a|c-and-a.com|retail
+c6bank|C6 Bank|c6bank|c6bank.com.br|finance
+cabify|Cabify|cabify|cabify.com|travel
+caixa|Caixa|caixa|caixa.gov.br|finance
+canadapost|Canada Post|canada-post|canadapost-postescanada.ca|tools
+canadiantire|Canadian Tire|canadian-tire|canadiantire.ca|retail
+capitec|Capitec|capitec|capitecbank.co.za|finance
+carousell|Carousell|carousell|carousell.com|retail
+carvana|Carvana|carvana|carvana.com|retail
+casasbahia|Casas Bahia|casas-bahia|casasbahia.com.br|retail
+catawiki|Catawiki|catawiki|catawiki.com|retail
+cathaypacific|Cathay Pacific|cathay-pacific|cathaypacific.com|travel
+cdiscount|Cdiscount|cdiscount|cdiscount.com|retail
+cebupacific|Cebu Pacific|cebu-pacific|cebupacificair.com|travel
+ceneo|Ceneo|ceneo|ceneo.pl|retail
+characterai|Character AI|characterai|character.ai|tools
+chewy|Chewy|chewy|chewy.com|retail
+chickfila|Chick-fil-A|chickfila|chick-fil-a.com|retail
+chime|Chime|chime|chime.com|finance
+chipotle|Chipotle|chipotle|chipotle.com|retail
+chrono24|Chrono24|chrono24|chrono24.com|retail
+cimbbankphilippines|CIMB Bank Philippines|cimb-bank-ph|cimbbank.com.ph|finance
+citymapper|Citymapper|citymapper|citymapper.com|travel
+coindcx|CoinDCX|coindcx|coindcx.com|finance
+coinex|CoinEx|coinex|coinex.com|finance
+coinstats|CoinStats|coinstats|coinstats.app|finance
+coles|Coles|coles|coles.com.au|retail
+comdirect|Comdirect|comdirect|comdirect.de|finance
+commbank|CommBank|commbank|commbank.com.au|finance
+coolblue|Coolblue|coolblue|coolblue.nl|retail
+coupangeats|Coupang Eats|coupang-eats|coupangeats.com|retail
+coupangplay|Coupang Play|coupang-play|coupangplay.com|media
+cred|CRED|cred|cred.club|finance
+creditkarma|Credit Karma|credit-karma|creditkarma.com|finance
+creditmutuel|Credit Mutuel|credit-mutuel|creditmutuel.fr|finance
+cricbuzz|Cricbuzz|cricbuzz|cricbuzz.com|media
+cultfit|Cult Fit|cultfit|cult.fit|tools
+cyberghost|CyberGhost|cyberghost|cyberghostvpn.com|tools
+daraz|Daraz|daraz|daraz.com|retail
+delhivery|Delhivery|delhivery|delhivery.com|tools
+depop|Depop|depop|depop.com|retail
+degiro|DEGIRO|degiro|degiro.com|finance
+desjardins|Desjardins|desjardins|desjardins.com|finance
+azul|Azul|azul|voeazul.com.br|travel
+alfabank|Alfa-Bank|alfa-bank|alfabank.ru|finance
+aliorbank|Alior Bank|alior-mobile|aliorbank.pl|finance
+allocine|AlloCine|allocine|allocine.fr|media
+amboss|AMBOSS|amboss|amboss.com|tools
+amino|Amino|amino|aminoapps.com|social
+apkmirror|APKMirror|apkmirror|apkmirror.com|tools
+apoteket|Apoteket|apoteket|apoteket.se|retail
+aviasales|Aviasales|aviasales|aviasales.com|travel
+avanza|Avanza|avanza|avanza.se|finance
+azar|Azar|azar|azarlive.com|social
+baidumaps|Baidu Maps|baidu-map|map.baidu.com|travel
+baidutieba|Baidu Tieba|baidu-tieba|tieba.baidu.com|social
+bajajfinserv|Bajaj Finserv|bajaj-finserv|bajajfinserv.in|finance
+baothanhnien|Bao Thanh Nien|bao-thanh-nien|thanhnien.vn|media
+bkash|bKash|bkash|bkash.com|finance
+boltfood|Bolt Food|bolt-food|food.bolt.eu|retail
+boursobank|BoursoBank|boursobank|boursobank.com|finance
+brawlstats|Brawl Stats|brawl-stats|brawlstats.com|tools
+dewu|Dewu|dewu|dewu.com|retail
+dexscreener|DEX Screener|dex-screener|dexscreener.com|finance
+dhgate|DHgate|dhgate|dhgate.com|retail
+dhlexpress|DHL Express|dhl-express|dhl.com|tools
+dianping|Dianping|dianping|dianping.com|retail
+didifood|DiDi Food|didi-food|didi-food.com|retail
+digikala|Digikala|digikala|digikala.com|retail
+digilocker|DigiLocker|digilocker|digilocker.gov.in|tools
+diia|Diia|diia|diia.gov.ua|tools
+dingtalk|DingTalk|dingtalk|dingtalk.com|tools
+directv|DirecTV|directv|directv.com|media
+dixy|Dixy|dixy|dixy.ru|retail
+djezzy|Djezzy|djezzy|djezzy.dz|telco
+dkb|DKB|dkbbanking|dkb.de|finance
+dmartready|DMart Ready|dmart-ready|dmart.in|retail
+dnb|DNB|dnb-mobilbank|dnb.no|finance
+doctolib|Doctolib|doctolib|doctolib.fr|tools
+dodopizza|Dodo Pizza|dodopizza|dodopizza.com|retail
+dolap|Dolap|dolap|dolap.com|retail
+dollargeneral|Dollar General|dollar-general|dollargeneral.com|retail
+domestika|Domestika|domestika|domestika.org|media
+dongchedi|Dongchedi|dongchedi|dongchedi.com|retail
+douglas|Douglas|douglas|douglas.de|retail
+drtv|DR TV|dr-tv|dr.dk|media
+drogasil|Drogasil|drogasil|drogasil.com.br|retail
+dstv|DStv|dstv|dstv.com|media
+dtac|dtac|dtac|dtac.co.th|telco
+dunkin|Dunkin|dunkin-donuts|dunkindonuts.com|retail
+dutchbros|Dutch Bros|dutch-bros|dutchbros.com|retail
+dhiraagu|Dhiraagu|dhiraagu|dhiraagu.com.mv|telco
+dbspaylah|DBS PayLah|dbs-paylah|dbs.com.sg/personal/mobile/paylah|finance
+eapteka|E-Apteka|eapteka|e-apteka.ru|retail
+earnin|EarnIn|earnin|earnin.com|finance
+easypaisa|Easypaisa|easypaisa|easypaisa.com.pk|finance
+easypark|EasyPark|easypark|easypark.com|travel
+eatsure|EatSure|eatsure|eatsure.com|retail
+ebebek|ebebek|ebebek|ebebek.com|retail
+ebird|eBird|ebird|ebird.org|tools
+ecoflow|EcoFlow|ecoflow|ecoflow.com|retail
+theeconomist|The Economist|economist|economist.com|media
+edevlet|e-Devlet|edevlet|turkiye.gov.tr|tools
+eero|eero|eero|eero.com|tools
+efood|efood|efood-delivery|efood.gr|retail
+efteling|Efteling|efteling|efteling.com|travel
+eleme|Ele.me|ele-me|ele.me|retail
+elisa|Elisa|elisa|elisa.fi|telco
+eneba|Eneba|eneba|eneba.com|retail
+enpara|Enpara|enpara|enpara.com|finance
+entel|Entel|entel|entel.cl|telco
+esewa|eSewa|esewa|esewa.com.np|finance
+espncricinfo|ESPNcricinfo|espncricinfo|espncricinfo.com|media
+espressohouse|Espresso House|espresso-house|espressohouse.com|retail
+esselunga|Esselunga|esselunga|esselunga.it|retail
+etmoney|ET Money|et-money|etmoney.com|finance
+etisalat|Etisalat|etisalat|etisalat.ae|telco
+etrade|E*TRADE|etrade|etrade.com|finance
+etstur|ETS Tur|etstur|etstur.com|travel
+eufy|eufy|eufy-security|eufy.com|tools
+eurobank|Eurobank|eurobank|eurobank.gr|finance
+eurostar|Eurostar|eurostar|eurostar.com|travel
+eurovision|Eurovision|eurovision|eurovision.tv|media
+eurowings|Eurowings|eurowings|eurowings.com|travel
+expressen|Expressen|expressen|expressen.se|media
+ezviz|EZVIZ|ezviz|ezviz.com|tools
+f1tv|F1 TV|f1-tv|f1tv.formula1.com|media
+faceapp|FaceApp|faceapp|faceapp.com|tools
+facetune|Facetune|facetune|facetuneapp.com|tools
+fanduel|FanDuel|fanduel-sportsbook|fanduel.com|media
+fansly|Fansly|fansly|fansly.com|social
+faire|Faire|faire-brand|faire.com|retail
+feeld|Feeld|feeld|feeld.co|social
+fetch|Fetch|fetch-rewards|fetch.com|retail
+fibabanka|Fibabanka|fibabanka|fibabanka.com.tr|finance
+fidelity|Fidelity|fidelity|fidelity.com|finance
+filmicpro|FiLMiC Pro|filmic-pro|filmicpro.com|tools
+filmorago|FilmoraGo|filmorago|filmora.wondershare.com|tools
+finary|Finary|finary|finary.com|finance
+finnno|FINN.no|finn-no|finn.no|retail
+firstcry|FirstCry|firstcry|firstcry.com|retail
+fitbod|Fitbod|fitbod|fitbod.me|tools
+fixprice|Fix Price|fixprice|fix-price.com|retail
+fizy|Fizy|fizy|fizy.com|media
+flink|Flink|flink|goflink.com|retail
+flybuys|Flybuys|flybuys|flybuys.com.au|retail
+fotmob|FotMob|fotmob|fotmob.com|media
+fotor|Fotor|fotor|fotor.com|tools
+fptplay|FPT Play|fpt-play|fptplay.vn|media
+fraenk|fraenk|fraenk|fraenk.de|telco
+freecharge|Freecharge|freecharge|freecharge.in|finance
+freeletics|Freeletics|freeletics|freeletics.com|tools
+freetrade|Freetrade|freetrade|freetrade.io|finance
+freshippo|Freshippo|freshippo|freshippo.com|retail
+futbin|FUTBIN|futbin|futbin.com|tools
+gaana|Gaana|gaana|gaana.com|media
+gamestop|GameStop|gamestop|gamestop.com|retail
+garantibbva|Garanti BBVA|garanti-bbva|garantibbva.com.tr|finance
+garminconnect|Garmin Connect|garmin-connect|connect.garmin.com|tools
+gasbuddy|GasBuddy|gasbuddy|gasbuddy.com|travel
+getir|Getir|getir|getir.com|retail
+gianteagle|Giant Eagle|giant-eagle|gianteagle.com|retail
+giffgaff|giffgaff|giffgaff|giffgaff.com|telco
+globoplay|Globoplay|globoplay|globoplay.globo.com|media
+goibibo|Goibibo|goibibo|goibibo.com|travel
+goldapple|Gold Apple|gold-apple|goldapple.ru|retail
+goodrx|GoodRx|goodrx|goodrx.com|tools
+googlefi|Google Fi|google-fi|fi.google.com|telco
+gopuff|Gopuff|gopuff|gopuff.com|retail
+gotymebank|GoTyme Bank|gotyme-bank|gotyme.com.ph|finance
+gousto|Gousto|gousto|gousto.co.uk|retail
+govbr|gov.br|gov-br|gov.br|tools
+greggs|Greggs|greggs|greggs.co.uk|retail
+groundnews|Ground News|ground-news|ground.news|media
+gsmarena|GSMArena|gsmarena|gsmarena.com|media
+habitica|Habitica|habitica|habitica.com|tools
+haberturk|Haberturk|haberturk|haberturk.com|media
+halifax|Halifax|halifax|halifax.co.uk|finance
+halkbank|Halkbank|halkbank|halkbank.com.tr|finance
+handelsbanken|Handelsbanken|handelsbanken|handelsbanken.com|finance
+happn|happn|happn|happn.com|social
+harborfreight|Harbor Freight|harbor-freight|harborfreight.com|retail
+haidilao|Haidilao|haidilao|haidilao.com|retail
+heiseonline|heise online|heise-online|heise.de|media
+hema|HEMA|hema|hema.nl|retail
+hepsiburada|Hepsiburada|hepsiburada|hepsiburada.com|retail
+hesburger|Hesburger|hesburger|hesburger.com|retail
+hiltonhonors|Hilton Honors|hilton-honors|hilton.com/en/hilton-honors|travel
+hinative|HiNative|hinative|hinative.com|tools
+hoichoi|Hoichoi|hoichoi|hoichoi.tv|media
+thehomedepot|The Home Depot|home-depot|homedepot.com|retail
+hmrc|HMRC|hmrc|gov.uk/government/organisations/hm-revenue-customs|tools
+homebase|Homebase|homebase|homebase.co.uk|retail
+hornbach|Hornbach|hornbach|hornbach.de|retail
+hostelworld|Hostelworld|hostelworld|hostelworld.com|travel
+hotpepper|Hot Pepper|hotpepper|hotpepper.jp|retail
+hotukdeals|HotUKDeals|hotukdeals|hotukdeals.com|retail
+hotmart|Hotmart|hotmart|hotmart.com|retail
+housingcom|Housing.com|housing|housing.com|retail
+hyvee|Hy-Vee|hyvee|hy-vee.com|retail
+iherb|iHerb|iherb|iherb.com|retail
+ibispaintx|ibis Paint X|ibispaint-x|ibispaint.com|tools
+idealo|idealo|idealo-shopping|idealo.de|retail
+idfcfirstbank|IDFC FIRST Bank|idfc-first-bank|idfcfirstbank.com|finance
+ifunny|iFunny|ifunny|ifunny.co|social
+ihghotelsandresorts|IHG Hotels and Resorts|ihg-hotel|ihg.com|travel
+iliad|Iliad|iliad|iliad.it|telco
+immoscout24|ImmoScout24|immoscout24|immobilienscout24.de|retail
+immowelt|Immowelt|immowelt|immowelt.de|retail
+indiamart|IndiaMART|indiamart|indiamart.com|retail
+indrive|inDrive|indriver|indrive.com|travel
+inpost|InPost|inpost-mobile|inpost.pl|tools
+inshorts|Inshorts|inshorts|inshorts.com|media
+instantgaming|Instant Gaming|instant-gaming|instant-gaming.com|retail
+interbank|Interbank|interbank|interbank.pe|finance
+intesasanpaolo|Intesa Sanpaolo|intesa|intesasanpaolo.com|finance
+internshala|Internshala|internshala|internshala.com|tools
+iqoption|IQ Option|iq-option|iqoption.com|finance
+irctcrailconnect|IRCTC Rail Connect|irctc-rail-connect|irctc.co.in|travel
+istanbulkart|Istanbulkart|istanbulkart|istanbulkart.istanbul|travel
+italki|italki|italki|italki.com|tools
+italo|Italo|italo-treno|italotreno.it|travel
+itsme|itsme|itsme|itsme-id.com|tools
+ivpn|IVPN|ivpn|ivpn.net|tools
+iyzico|iyzico|iyzico|iyzico.com|finance
+izly|Izly|izly|izly.fr|finance
+jagran|Jagran|jagran|jagran.com|media
+jakdojade|Jakdojade|jakdojade|jakdojade.pl|travel
+japanpost|Japan Post|japan-post|post.japanpost.jp|tools
+jazzcash|JazzCash|jazzcash|jazzcash.com.pk|finance
+jamba|Jamba|jamba|jamba.com|retail
+jeevansathi|Jeevansathi|jeevansathi|jeevansathi.com|social
+jefit|Jefit|jefit|jefit.com|tools
+jerseymikes|Jersey Mike's|jersey-mikes|jerseymikes.com|retail
+jimmyjohns|Jimmy John's|jimmy-johns|jimmyjohns.com|retail
+jobkorea|JobKorea|jobkorea|jobkorea.co.kr|tools
+jobsdb|JobsDB|jobsdb|jobsdb.com|tools
+jobstreet|JobStreet|jobstreet|jobstreet.com|tools
+jodel|Jodel|jodel|jodel.com|social
+joom|Joom|joom|joom.com|retail
+joyn|Joyn|joyn|joyn.de|media
+justdial|Justdial|justdial|justdial.com|tools
+justwatch|JustWatch|justwatch|justwatch.com|media
+jwlibrary|JW Library|jw-library|jw.org|tools
+jyskebank|Jyske Bank|jyskebank|jyskebank.dk|finance
+kruoka|K-Ruoka|k-ruoka|k-ruoka.fi|retail
+kabum|KaBuM|kabum|kabum.com.br|retail
+kakaopay|KakaoPay|kakao-pay|kakaopay.com|finance
+kakaowebtoon|Kakao Webtoon|kakao-webtoon|webtoon.kakao.com|media
+kanopy|Kanopy|kanopy|kanopy.com|media
+karrot|Karrot|karrot|daangn.com|retail
+kbc|KBC|kbc-mobile|kbc.be|finance
+kbpay|KB Pay|kb-pay|kbcard.com|finance
+kbzpay|KBZPay|kbzpay|kbzpay.com|finance
+keepa|Keepa|keepa|keepa.com|tools
+keeta|Keeta|keeta|keeta.com|retail
+keybank|KeyBank|keybank|key.com|finance
+khalti|Khalti|khalti|khalti.com|finance
+khatabook|Khatabook|khatabook|khatabook.com|finance
+kijiji|Kijiji|kijiji|kijiji.ca|retail
+kijk|Kijk|kijk|kijk.nl|media
+kilimall|Kilimall|kilimall|kilimall.com|retail
+kiwibank|Kiwibank|kiwibank|kiwibank.co.nz|finance
+knab|Knab|knab|knab.nl|finance
+konzum|Konzum|konzum|konzum.hr|retail
+korail|Korail|korail|letskorail.com|travel
+koreanair|Korean Air|korean-air|koreanair.com|travel
+koton|Koton|koton|koton.com|retail
+kreditbee|KreditBee|kreditbee|kreditbee.in|finance
+kuda|Kuda|kuda|kuda.com|finance
+kufar|Kufar|kufar|kufar.by|retail
+kukufm|Kuku FM|kuku-fm|kukufm.com|media
+kuveytturk|Kuveyt Turk|kuveyt-turk|kuveytturk.com.tr|finance
+kwork|Kwork|kwork|kwork.com|tools
+laposte|La Poste|la-poste|laposte.fr|tools
+lamoda|Lamoda|lamoda|lamoda.ru|retail
+landbank|Landbank|landbank|landbank.com|finance
+lcwaikiki|LC Waikiki|lc-waikiki|lcwaikiki.com|retail
+leboncoin|leboncoin|leboncoin|leboncoin.fr|retail
+lemonde|Le Monde|le-monde|lemonde.fr|media
+lemon8|Lemon8|lemon8|lemon8-app.com|social
+lendingclub|LendingClub|lendingclub|lendingclub.com|finance
+lensa|Lensa|lensa|lensa-ai.com|tools
+lenskart|Lenskart|lenskart|lenskart.com|retail
+letgo|letgo|letgo|letgo.com|retail
+libby|Libby|libby|libbyapp.com|media
+lidlplus|Lidl Plus|lidl-plus|lidl.com|retail
+lifecell|lifecell|lifecell|lifecell.ua|telco
+lime|Lime|lime|li.me|travel
+lineman|LINE MAN|line-man|lineman.line.me|retail
+linemanga|LINE Manga|line-manga|manga.line.me|media
+linemusic|LINE Music|line-music|music.line.me|media
+linkedinlearning|LinkedIn Learning|linkedin-learning|linkedin.com/learning|tools
+litres|Litres|litres|litres.ru|media
+littlecaesars|Little Caesars|little-caesars|littlecaesars.com|retail
+livescore|LiveScore|livescore|livescore.com|media
+livelo|Livelo|livelo|livelo.com.br|retail
+lloydsbank|Lloyds Bank|lloydsbank|lloydsbank.com|finance
+locket|Locket|locket|locket.camera|social
+luckincoffee|Luckin Coffee|luckin-coffee|luckincoffee.com|retail
+lumosity|Lumosity|lumosity|lumosity.com|tools
+mvideo|M.Video|m-video|mvideo.ru|retail
+macquarie|Macquarie|macquarie|macquarie.com|finance
+macrofactor|MacroFactor|macrofactor|macrofactorapp.com|tools
+magalu|Magalu|magalu|magazineluiza.com.br|retail
+magicpin|magicpin|magicpin|magicpin.in|retail
+maif|MAIF|maif|maif.fr|finance
+mapycz|Mapy.cz|mapy|mapy.cz|travel
+marktplaats|Marktplaats|marktplaats|marktplaats.nl|retail
+marksandspencer|Marks and Spencer|marks-and-spencer|marksandspencer.com|retail
+marriottbonvoy|Marriott Bonvoy|marriott-bonvoy|marriott.com/loyalty|travel
+marmiton|Marmiton|marmiton|marmiton.org|media
+marinetraffic|MarineTraffic|marinetraffic|marinetraffic.com|travel
+mathway|Mathway|mathway|mathway.com|tools
+mbank|mBank|mbank|mbank.pl|finance
+mbbank|MB Bank|mb-bank|mbbank.com.vn|finance
+mediaexpert|Media Expert|mediaexpert|mediaexpert.pl|retail
+medscape|Medscape|medscape|medscape.com|media
+mediapart|Mediapart|mediapart|mediapart.fr|media
+meijer|Meijer|meijer|meijer.com|retail
+meezanbank|Meezan Bank|meezanbank|meezanbank.com|finance
+megogo|Megogo|megogo|megogo.net|media
+meliuz|Meliuz|meliuz|meliuz.com.br|finance
+mercantilbanco|Mercantil Banco|mercantil-banco|mercantilbanco.com|finance
+metlife|MetLife|metlife|metlife.com|finance
+metrobank|Metrobank|metrobank|metrobank.com.ph|finance
+michelin|Michelin|michelin|michelin.com|retail
+mimo|Mimo|mimo|getmimo.com|tools
+mindvalley|Mindvalley|mindvalley|mindvalley.com|tools
+mintmobile|Mint Mobile|mint-mobile|mintmobile.com|telco
+mixi|mixi|mixi|mixi.jp|social
+mobikwik|MobiKwik|mobikwik|mobikwik.com|finance
+mobilede|mobile.de|mobile-de|mobile.de|retail
+moneycontrol|Moneycontrol|moneycontrol|moneycontrol.com|finance
+monese|Monese|monese|monese.com|finance
+monobank|monobank|monobank|monobank.ua|finance
+momondo|momondo|momondo|momondo.com|travel
+monarch|Monarch|monarch|monarchmoney.com|finance
+mondialrelay|Mondial Relay|mondial-relay|mondialrelay.fr|tools
+moneybox|Moneybox|moneybox|moneyboxapp.com|finance
+moonpay|MoonPay|moonpay|moonpay.com|finance
+moovit|Moovit|moovit|moovitapp.com|travel
+movistarplus|Movistar Plus|movistar-plus|movistarplus.es|media
+mozillavpn|Mozilla VPN|mozilla-vpn|mozilla.org/products/vpn|tools
+mparivahan|mParivahan|mparivahan|parivahan.gov.in|tools
+mtnmomo|MTN MoMo|mtn-momo|mtn.com/momo|finance
+mufgbank|MUFG Bank|mufg-bank|bk.mufg.jp|finance
+muji|MUJI|muji|muji.com|retail
+mullvadvpn|Mullvad VPN|mullvad-vpn|mullvad.net|tools
+musixmatch|Musixmatch|musixmatch|musixmatch.com|media
+muslimpro|Muslim Pro|muslim-pro|muslimpro.com|tools
+mvg|MVG|mvg-fahrinfo|mvg.de|travel
+naukri|Naukri|naukricom|naukri.com|tools
+naverpay|Naver Pay|naver-pay|pay.naver.com|finance
+nayapay|NayaPay|nayapay|nayapay.com|finance
+neteller|Neteller|neteller|neteller.com|finance
+netshoes|Netshoes|netshoes|netshoes.com.br|retail
+netmeds|Netmeds|netmeds|netmeds.com|retail
+nequi|Nequi|nequi-colombia|nequi.com.co|finance
+nespresso|Nespresso|nespresso|nespresso.com|retail
+newsbreak|NewsBreak|newsbreak|newsbreak.com|media
+nhkworldjapan|NHK World-Japan|nhk-world-japan|www3.nhk.or.jp/nhkworld|media
+nhsapp|NHS App|nhsapp|nhs.uk|tools
+nikerunclub|Nike Run Club|nike-run-club|nike.com/nrc-app|tools
+njtransit|NJ Transit|nj-transit|njtransit.com|travel
+njuskalo|Njuskalo|njuskalo|njuskalo.hr|retail
+noon|Noon|noon-shopping|noon.com|retail
+nordnet|Nordnet|nordnet|nordnet.com|finance
+norisbank|norisbank|norisbank|norisbank.de|finance
+nrktv|NRK TV|nrk-tv|tv.nrk.no|media
+nytcooking|NYT Cooking|nyt-cooking|cooking.nytimes.com|media
+oboticario|O Boticario|o-boticario|boticario.com.br|retail
+obilet|obilet|obilet|obilet.com|travel
+octafx|OctaFX|octafx|octafx.com|finance
+offerup|OfferUp|offerup|offerup.com|retail
+okko|Okko|okko|okko.tv|media
+olymptrade|Olymp Trade|olymp-trade|olymptrade.com|finance
+omio|Omio|omio|omio.com|travel
+onefootball|OneFootball|onefootball|onefootball.com|media
+opgg|OP.GG|opgg|op.gg|tools
+mobily|Mobily|mobily|mobily.com.sa|telco
+viettel|Viettel|my-viettel|viettel.vn|telco
+vnpt|VNPT|my-vnpt|vnpt.com.vn|telco
+mobifone|MobiFone|my-mobifone|mobifone.vn|telco
+robi|Robi|my-robi|robi.com.bd|telco
+irancell|Irancell|my-irancell|irancell.ir|telco
+mtsbank|MTS Bank|mts-bank|mtsbank.ru|finance
+dishtv|Dish TV|my-dishtv|dishtv.in|media
+docomo|docomo|my-docomo|docomo.ne.jp|telco
+rakutenmobile|Rakuten Mobile|my-rakuten-mobile|mobile.rakuten.co.jp|telco
+optimum|Optimum|my-optimum|optimum.net|telco
+ee|EE|my-ee|ee.co.uk|telco
+orangemoney|Orange Money|orange-money||finance
+ornikar|Ornikar|ornikar|ornikar.com|tools
+oscaro|Oscaro|oscaro|oscaro.com|retail
+oschadbank|Oschadbank|oschad24|oschadbank.ua|finance
+ostrovok|Ostrovok|ostrovok|ostrovok.ru|travel
+otomoto|Otomoto|otomoto|otomoto.pl|retail
+otpbank|OTP Bank|otp-bank|otpbank.hu|finance
+oura|Oura|oura|ouraring.com|tools
+ourgroceries|OurGroceries|ourgroceries|ourgroceries.com|tools
+ouigo|OUIGO|ouigo|ouigo.com|travel
+overdrive|OverDrive|overdrive|overdrive.com|media
+ozon|Ozon|ozon|ozon.ru|retail
+pagbank|PagBank|pagbank|pagbank.com.br|finance
+pagesjaunes|PagesJaunes|pagesjaunes|pagesjaunes.fr|tools
+paidy|Paidy|paidy|paidy.com|finance
+paisabazaar|Paisabazaar|paisabazaar|paisabazaar.com|finance
+paknsave|PAKnSAVE|paknsave|paknsave.co.nz|retail
+pakwheels|PakWheels|pakwheels|pakwheels.com|retail
+palmpay|PalmPay|palmpay|palmpay.com|finance
+pandaexpress|Panda Express|panda-express|pandaexpress.com|retail
+panerabread|Panera Bread|panera|panerabread.com|retail
+papara|Papara|papara|papara.com|finance
+papago|Papago|papago|papago.naver.com|tools
+paribu|Paribu|paribu|paribu.com|finance
+parsec|Parsec|parsec|parsec.app|tools
+parkmobile|ParkMobile|parkmobile|parkmobile.io|travel
+parkwhiz|ParkWhiz|parkwhiz|parkwhiz.com|travel
+paybyphone|PayByPhone|paybyphone|paybyphone.com|travel
+park4night|park4night|park4night|park4night.com|travel
+pathao|Pathao|pathao|pathao.com|travel
+paycom|Paycom|paycom|paycom.com|tools
+paylocity|Paylocity|paylocity|paylocity.com|tools
+paypaybank|PayPay Bank|paypay-bank|paypay-bank.co.jp|finance
+paysafecard|Paysafecard|paysafecard|paysafecard.com|finance
+paysera|Paysera|paysera|paysera.com|finance
+pazarama|Pazarama|pazarama|pazarama.com|retail
+pcoptimum|PC Optimum|pc-optimum|pcoptimum.ca|retail
+pcloud|pCloud|pcloud|pcloud.com|tools
+pedidosya|PedidosYa|pedidosya|pedidosya.com|retail
+penfed|PenFed|penfed|penfed.org|finance
+perekrestok|Perekrestok|perekrestok|perekrestok.ru|retail
+petco|Petco|petco|petco.com|retail
+petsmart|PetSmart|petsmart|petsmart.com|retail
+petbarn|Petbarn|petbarn|petbarn.com.au|retail
+petrocanada|Petro-Canada|petrocanada|petro-canada.ca|retail
+pharmeasy|PharmEasy|pharmeasy|pharmeasy.in|retail
+physicswallah|Physics Wallah|physics-wallah|pw.live|tools
+piccollage|PicCollage|piccollage|piccollage.com|tools
+piccoma|Piccoma|piccoma|piccoma.com|media
+pickme|PickMe|pickme|pickme.lk|travel
+pimsleur|Pimsleur|pimsleur|pimsleur.com|tools
+pingodoce|Pingo Doce|pingodoce|pingodoce.pt|retail
+planetfitness|Planet Fitness|planet-fitness|planetfitness.com|tools
+planta|Planta|planta|getplanta.com|tools
+plantnet|PlantNet|plantnet|plantnet.org|tools
+picturethis|PictureThis|picture-insect|picturethisai.com|tools
+playtomic|Playtomic|playtomic|playtomic.io|tools
+playo|Playo|playo|playo.co|tools
+plexamp|Plexamp|plexamp|plex.tv/plexamp|media
+plugshare|PlugShare|plugshare|plugshare.com|travel
+plus500|Plus500|plus500|plus500.com|finance
+pocketfm|Pocket FM|pocket-fm|pocketfm.com|media
+poshmark|Poshmark|poshmark|poshmark.com|retail
+polarsteps|Polarsteps|polarsteps|polarsteps.com|travel
+postepay|Postepay|postepay|postepay.it|finance
+postnl|PostNL|postnl|postnl.nl|tools
+postnord|PostNord|postnord|postnord.com|tools
+posten|Posten|posten|posten.no|tools
+postfinance|PostFinance|postfinance|postfinance.ch|finance
+postbank|Postbank|postbank|postbank.de|finance
+postanddhl|Post and DHL|postdhl|dhl.de|tools
+powerdirector|PowerDirector|powerdirector|cyberlink.com|tools
+preply|Preply|preply|preply.com|tools
+prequel|Prequel|prequel|prequel.app|tools
+prioritypass|Priority Pass|priority-pass|prioritypass.com|travel
+prusa|Prusa|prusa|prusa3d.com|tools
+pyaterochka|Pyaterochka|pyaterochka|5ka.ru|retail
+pullandbear|Pull and Bear|pull-and-bear|pullandbear.com|retail
+publix|Publix|publix|publix.com|retail
+puregym|PureGym|puregym|puregym.com|tools
+qnbfinansbank|QNB Finansbank|qnb-finansbank|qnbfinansbank.com|finance
+qonto|Qonto|qonto|qonto.com|finance
+quillbot|QuillBot|quillbot|quillbot.com|tools
+quizizz|Quizizz|quizizz|quizizz.com|tools
+qunar|Qunar|qunar|qunar.com|travel
+rabobank|Rabobank|rabobank|rabobank.nl|finance
+raisin|Raisin|raisin|raisin.com|finance
+raiz|Raiz|raiz|raizinvest.com.au|finance
+raiplay|RaiPlay|raiplay|raiplay.it|media
+railyatri|RailYatri|railyatri|railyatri.in|travel
+ratp|RATP|ratp|ratp.fr|travel
+rblbank|RBL Bank|rbl-mobank|rblbank.com|finance
+rcbc|RCBC|rcbc-digital|rcbc.com|finance
+realtorcom|Realtor.com|realtor|realtor.com|retail
+rebtel|Rebtel|rebtel|rebtel.com|telco
+redbus|RedBus|redbus|redbus.in|travel
+redfin|Redfin|redfin|redfin.com|retail
+rediffmail|Rediffmail|rediffmail|rediff.com|tools
+redotpay|RedotPay|redotpay|redotpay.com|finance
+reelshort|ReelShort|reelshort|reelshort.com|media
+remitly|Remitly|remitly|remitly.com|finance
+remarkable|reMarkable|remarkable|remarkable.com|tools
+reolink|Reolink|reolink|reolink.com|tools
+replika|Replika|replika|replika.ai|tools
+resso|Resso|resso|resso.com|media
+rhbbank|RHB Bank|rhb-mobile-banking|rhbgroup.com|finance
+ridewithgps|Ride with GPS|ride-with-gps|ridewithgps.com|travel
+ringcentral|RingCentral|ringcentral|ringcentral.com|tools
+ripio|Ripio|ripio|ripio.com|finance
+riteaid|Rite Aid|rite-aid|riteaid.com|retail
+rocketmoney|Rocket Money|rocket-money|rocketmoney.com|finance
+rocketbook|Rocketbook|rocketbook|getrocketbook.com|tools
+rome2rio|Rome2rio|rome2rio|rome2rio.com|travel
+roninwallet|Ronin Wallet|ronin-wallet|roninchain.com|finance
+rosettastone|Rosetta Stone|rosetta-stone|rosettastone.com|tools
+royalmail|Royal Mail|royal-mail|royalmail.com|tools
+rbcroyalbank|RBC Royal Bank|royal-bank|rbc.com|finance
+rustore|RuStore|rustore|rustore.ru|tools
+rutube|RuTube|rutube|rutube.ru|media
+runna|Runna|runna|runna.com|tools
+sadapay|SadaPay|sadapay|sadapay.pk|finance
+sagawaexpress|Sagawa Express|sagawa-express|sagawa-exp.co.jp|tools
+saily|Saily|saily|saily.com|telco
+satispay|Satispay|satispay|satispay.com|finance
+sats|Sats|sats|sats.com|tools
+sbab|SBAB|sbab-bank|sbab.se|finance
+sbanken|Sbanken|sbanken|sbanken.no|finance
+sbisecurities|SBI Securities|sbi-securities-stock|sbisec.co.jp|finance
+scotiabank|Scotiabank|scotiabank|scotiabank.com|finance
+charlesschwab|Charles Schwab|schwab|schwab.com|finance
+scbeasy|SCB Easy|scb-easy|scb.co.th|finance
+scuderiaferrari|Scuderia Ferrari|scuderia-ferrari|ferrari.com/formula1|media
+sezzle|Sezzle|sezzle|sezzle.com|finance
+shaadi|Shaadi|shaadi|shaadi.com|social
+sharechat|ShareChat|sharechat|sharechat.com|social
+shahid|Shahid|shahid|shahid.mbc.net|media
+showmax|Showmax|showmax|showmax.com|media
+sixt|Sixt|sixt|sixt.com|travel
+skrill|Skrill|skrill|skrill.com|finance
+skyshowtime|SkyShowtime|skyshowtime|skyshowtime.com|media
+slingtv|Sling TV|sling|sling.com|media
+smallcase|smallcase|smallcase|smallcase.com|finance
+smule|Smule|smule|smule.com|media
+snapp|Snapp|snapp|snapp.ir|travel
+snaptube|Snaptube|snaptube|snaptubeapp.com|media
+sncb|SNCB|sncb|belgiantrain.be|travel
+snsbank|SNS Bank|sns-bank|snsbank.nl|finance
+softbank|SoftBank|softbank|softbank.jp|telco
+sofascore|Sofascore|sofascore|sofascore.com|media
+songsterr|Songsterr|songsterr|songsterr.com|media
+sovcombank|Sovcombank|sovcombank|sovcombank.ru|finance
+southwesternrailway|South Western Railway|south-western-railway|southwesternrailway.com|travel
+sparebank1|SpareBank 1|sparebank1|sparebank1.no|finance
+spiritairlines|Spirit Airlines|spirit-airlines|spirit.com|travel
+splitwise|Splitwise|splitwise|splitwise.com|finance
+sportschau|Sportschau|sportschau|sportschau.de|media
+sportsnet|Sportsnet|sportsnet|sportsnet.ca|media
+srf|SRF|srf-news|srf.ch|media
+starhealth|Star Health|star-health|starhealth.in|finance
+starhub|StarHub|starhub|starhub.com|telco
+simplygo|SimplyGo|simplygo|simplygo.com.sg|travel
+pantip|Pantip|pantip|pantip.com|social
+weverse|Weverse|weverse|weverse.io|social
+storytel|Storytel|storytel|storytel.com|media
+sunnxt|Sun NXT|sun-nxt|sunnxt.com|media
+svtplay|SVT Play|svt-play|svtplay.se|media
+sverigesradioplay|Sveriges Radio Play|sverigesradioplay|sverigesradio.se|media
+suddeutschezeitung|Suddeutsche Zeitung|sueddeutschezeitung|sueddeutsche.de|media
+tataplay|Tata Play|tata-play|tataplay.com|media
+telmex|Telmex|telmex|telmex.com|telco
+telcel|Telcel|telcel|telcel.com|telco
+thaiairways|Thai Airways|thai-airways|thaiairways.com|travel
+theathletic|The Athletic|the-athletic|nytimes.com/athletic|media
+thefork|TheFork|the-fork|thefork.com|travel
+thehindu|The Hindu|thehindu|thehindu.com|media
+tier|Tier|tier|tier.app|travel
+tomtomgo|TomTom GO|tomtom-go|tomtom.com|travel
+totalplay|Totalplay|totalplay|totalplay.com.mx|telco
+trainline|Trainline|trainline|thetrainline.com|travel
+tripit|TripIt|tripit|tripit.com|travel
+tving|Tving|tving|tving.com|media
+tver|TVer|tver|tver.jp|media
+turktelekom|Turk Telekom|turk-telekom|turktelekom.com.tr|telco
+turkcell|Turkcell|turkcell|turkcell.com.tr|telco
+turo|Turo|turo|turo.com|travel
+unext|U-NEXT|u-next|video.unext.jp|media
+uklon|Uklon|uklon|uklon.com.ua|travel
+uefa|UEFA|uefa|uefa.com|media
+visible|Visible|visible|visible.com|telco
+vizmanga|VIZ Manga|viz-manga|viz.com|media
+vrbo|Vrbo|vrbo|vrbo.com|travel
+vietnamairlines|Vietnam Airlines|vietnam-airlines|vietnamairlines.com|travel
+vudu|Vudu|vudu|vudu.com|media
+devolkskrant|De Volkskrant|volkskrant|volkskrant.nl|media
+wanderlog|Wanderlog|wanderlog|wanderlog.com|travel
+waymo|Waymo|waymo-one|waymo.com|travel
+westjet|WestJet|westjet|westjet.com|travel
+wongnai|Wongnai|wongnai|wongnai.com|media
+xanhsm|Xanh SM|xanh-sm|xanhsm.com|travel
+xfinity|Xfinity|xfinity|xfinity.com|telco
+yango|Yango|yango|yango.com|travel
+yettel|Yettel|yettel|yettel.hu|telco
+zingmp3|Zing MP3|zing-mp3|zingmp3.vn|media
+zdfmediathek|ZDFmediathek|zdfmediathek|zdf.de|media
+zvuk|Zvuk|zvuk|zvuk.com|media
+trueid|True ID|trueid|trueid.net|media
+thaipbs|Thai PBS|thai-pbs|thaipbs.or.th|media
+tuoitre|Tuoi Tre|tuoi-tre|tuoitre.vn|media
+vietnamnet|VietnamNet|vietnamnet|vietnamnet.vn|media

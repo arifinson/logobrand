@@ -59,6 +59,21 @@ function replaceRe(text, re, to, label) {
 
   let html = fs.readFileSync(file, "utf8").replace(/\r\n/g, "\n");
 
+  // Component styles and component code: copy the real files from dist/, so the playground always shows what the package
+  // ships. (They used to be pasted by hand, and the copy fell behind dist/.)
+  const css = fs.readFileSync(path.join(root, "dist", "styles.css"), "utf8").replace(/\r\n/g, "\n").trimEnd();
+  // The component CSS sits between `<style>` and the page CSS, which starts with `:root{--bg`.
+  html = replaceRe(html, /<style>\n[\s\S]*?\n(?=:root\{--bg)/, () => `<style>\n${css}\n\n`, "component CSS");
+  const source = fs
+    .readFileSync(path.join(root, "dist", "index.js"), "utf8")
+    .replace(/\r\n/g, "\n")
+    .replace(/^import [^\n]*\n+/, "") // the docs page has its own tiny jsx runtime
+    .replace(/^export default [^\n]*\n?/m, "")
+    .replace(/^export /gm, "")
+    .trimEnd();
+  // The component code sits between the jsx runtime and the playground data (`const ITEMS`).
+  html = replaceRe(html, /const jsxs = jsx;\n\n[\s\S]*?(?=\n\n\nconst ITEMS)/, () => `const jsxs = jsx;\n\n${source}\n`, "component code");
+
   // data
   html = replaceRe(html, /^const \[DATA, GROUPS\] = .*$/m, () => `const [DATA, GROUPS] = ${JSON.stringify([DATA, GROUPS]).replace(/<\//g, "<\\/")};\nconst MOD = ${JSON.stringify(MOD)};`, "data line");
   html = html.replace(/\nconst MOD = \{[^\n]*\};\nconst MOD = /, "\nconst MOD = "); // idempotent re-runs
@@ -131,7 +146,8 @@ npx logobrand svg pubgm --size 64 --out pubgm.svg</code></pre>`,
   );
   html = html.replace(/<details><summary>Can I use these logos\?<\/summary><p>[^<]*<\/p><\/details>/, `<details><summary>Can I use these logos?</summary><p>The code is MIT. Each logo belongs to its owner, so check their brand guidelines. The icons in <code>logobrand/games</code>, <code>logobrand/indonesia</code> and <code>logobrand/apps</code> are CC BY-SA 4.0 (Arcticons): credit them and share changes to those icons under the same license.</p></details>`);
 
-  if (!html.includes(`<summary>${pkg.version}</summary>`)) {
+  // Changelog: rebuild the block of the current version from CHANGELOG.md on every run, so an edit to the notes shows up.
+  {
     const notes = fs
       .readFileSync(path.join(root, "CHANGELOG.md"), "utf8")
       .replace(/\r\n/g, "\n")
@@ -142,8 +158,14 @@ npx logobrand svg pubgm --size 64 --out pubgm.svg</code></pre>`,
       .filter((l) => l.startsWith("- "))
       .map((l) => `<li>${l.slice(2).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/`([^`]+)`/g, "<code>$1</code>")}</li>`)
       .join("");
-    html = html.replace("<details open><summary>", "<details><summary>");
-    html = replaceOnce(html, '<h2>Changelog</h2>\n', `<h2>Changelog</h2>\n<details open><summary>${pkg.version}</summary><ul>${lis}</ul></details>\n`, "changelog heading");
+    const block = `<details open><summary>${pkg.version}</summary><ul>${lis}</ul></details>`;
+    const existing = new RegExp(`<details(?: open)?><summary>${pkg.version.replace(/\./g, "\\.")}</summary>[\\s\\S]*?</details>`);
+    if (existing.test(html)) {
+      html = html.replace(existing, () => block);
+    } else {
+      html = html.replace("<details open><summary>", "<details><summary>");
+      html = replaceOnce(html, "<h2>Changelog</h2>\n", `<h2>Changelog</h2>\n${block}\n`, "changelog heading");
+    }
   }
 
   fs.writeFileSync(file, html);
